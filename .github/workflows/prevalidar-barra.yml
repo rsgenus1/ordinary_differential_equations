@@ -1,0 +1,26 @@
+name: Precompilar corrección de barra temporal
+on:
+  push:
+    branches: [revision-barra-final]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern
+      - name: Compilar y revisar
+        run: |
+          bash scripts/compilar.sh
+          if grep -E 'Overfull|Missing character' .build/c*/c*.log; then exit 1; fi
+      - name: Publicar PDFs precompilados en rama técnica
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones
+          git commit -m "Compilar las 12 presentaciones con barra completa [skip ci]"
+          git push origin HEAD:revision-barra-final

@@ -1,3 +1,35 @@
 # Ecuaciones Diferenciales
 
-Material docente en preparación. Curso de 18 sesiones: 12 clases, 3 talleres y 3 evaluaciones regulares. Presentaciones pendientes de auditoría matemática docente.
+Curso para ingeniería: 18 sesiones, 12 presentaciones Beamer, tres talleres y tres evaluaciones regulares. Material **en revisión docente**, no aprobado todavía.
+
+## Presentaciones
+
+Los PDF se generan con `bash scripts/compilar.sh` desde la raíz. La compilación automatizada, si está habilitada, guarda los PDF como artefactos y publica los resultados en `material_compilado/presentaciones/`. Los enlaces PDF pueden no existir hasta completar la compilación.
+
+| Clase | Tema | Fuente | PDF |
+|---|---|---|---|
+| 01 | Introducción y variables separables | [TeX](clases/unidad_01/c01/presentacion.tex) | [PDF](material_compilado/presentaciones/c01.pdf) |
+| 02 | Homogéneas, exactas y lineales | [TeX](clases/unidad_01/c02/presentacion.tex) | [PDF](material_compilado/presentaciones/c02.pdf) |
+| 03 | Leibniz, Bernoulli y reducción de orden | [TeX](clases/unidad_01/c03/presentacion.tex) | [PDF](material_compilado/presentaciones/c03.pdf) |
+| 04 | Reducción de orden y crecimiento | [TeX](clases/unidad_01/c04/presentacion.tex) | [PDF](material_compilado/presentaciones/c04.pdf) |
+| 07 | EDO de orden superior y Wronskiano | [TeX](clases/unidad_02/c07/presentacion.tex) | [PDF](material_compilado/presentaciones/c07.pdf) |
+| 08 | Abel y polinomio característico | [TeX](clases/unidad_02/c08/presentacion.tex) | [PDF](material_compilado/presentaciones/c08.pdf) |
+| 09 | Coeficientes indeterminados y anuladores | [TeX](clases/unidad_02/c09/presentacion.tex) | [PDF](material_compilado/presentaciones/c09.pdf) |
+| 10 | Variación de parámetros y resorte | [TeX](clases/unidad_02/c10/presentacion.tex) | [PDF](material_compilado/presentaciones/c10.pdf) |
+| 13 | Transformada de Laplace | [TeX](clases/unidad_03/c13/presentacion.tex) | [PDF](material_compilado/presentaciones/c13.pdf) |
+| 14 | Inversa y PVI | [TeX](clases/unidad_03/c14/presentacion.tex) | [PDF](material_compilado/presentaciones/c14.pdf) |
+| 15 | Series y recurrencias | [TeX](clases/unidad_03/c15/presentacion.tex) | [PDF](material_compilado/presentaciones/c15.pdf) |
+| 16 | Puesta al día de Laplace | [TeX](clases/unidad_03/c16/presentacion.tex) | [PDF](material_compilado/presentaciones/c16.pdf) |
+
+Talleres: 5, 11, 17. Evaluaciones regulares: 6, 12, 18. Controles: 3, 9, 14.
+
+## Auditoría y desarrollo
+
+- [Checklist por presentación](planificacion/AUDITORIA_BEAMER.md)
+- [Planificación y diferencias con el syllabus](planificacion/contenidos.md)
+- [Bibliografía y originales](referencias/README.md)
+- [Instrucciones de producción](AGENTS.md)
+
+Requisitos locales: TeX Live con Beamer, AMS, Latin Modern, Babel español y TikZ. Ejecutar `bash scripts/compilar.sh`.
+
+El libro de Zill no se incluye en esta repo pública. Los apuntes, talleres, controles, pruebas y ampliación de guías se desarrollarán en etapas separadas.

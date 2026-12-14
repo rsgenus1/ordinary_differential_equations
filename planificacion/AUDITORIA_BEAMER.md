@@ -1,0 +1,370 @@
+# Checklist de auditoría docente de los Beamer
+
+**Estado inicial:** todos pendientes de revisión por el profesor. Compilación exitosa no equivale a validación matemática.
+
+**Cómo auditar:** abrir el PDF indicado y marcar cada criterio solo si se cumple. Registrar página/frame y corrección en observaciones. Clasificar hallazgos como crítico (error matemático, enunciado irresoluble o contenido obligatorio ausente), mayor (hipótesis incompleta, ejemplo o tiempo inadecuado) o menor (estilo/legibilidad). No aprobar mientras haya críticos o mayores abiertos. Registrar commit/versión auditada. En cada lista, marcar no aplicable en observaciones si corresponde.
+
+## Índice de revisión
+
+| Clase | PDF | Aprobación docente |
+|---|---|---|
+| 01 | [Introducción y variables separables](../material_compilado/presentaciones/c01.pdf) | Pendiente |
+| 02 | [Homogéneas, exactas y lineales](../material_compilado/presentaciones/c02.pdf) | Pendiente |
+| 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Pendiente |
+| 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Pendiente |
+| 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Pendiente |
+| 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Pendiente |
+| 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Pendiente |
+| 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Pendiente |
+| 13 | [Transformada de Laplace](../material_compilado/presentaciones/c13.pdf) | Pendiente |
+| 14 | [Inversa y PVI](../material_compilado/presentaciones/c14.pdf) | Pendiente |
+| 15 | [Series y recurrencias](../material_compilado/presentaciones/c15.pdf) | Pendiente |
+| 16 | [Puesta al día de Laplace](../material_compilado/presentaciones/c16.pdf) | Pendiente |
+
+## Clase 01 — Introducción y variables separables
+
+[PDF](../material_compilado/presentaciones/c01.pdf) · [Fuente](../clases/unidad_01/c01/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Orden, grado y linealidad no se confunden; precisar cuándo existe grado y cuándo una reformulación conserva soluciones.
+- [ ] La definición de solución exige un intervalo y la regularidad suficiente; distinguir solución general exhaustiva de familia de soluciones y solución singular.
+- [ ] Verificar el ejemplo de solución singular de (y')²=4y, ramas implícitas y soluciones por tramos del ejemplo de no unicidad.
+- [ ] Verificar separación, soluciones constantes y los intervalos máximos de los PVI, en especial tan(x²/2).
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 02 — Homogéneas, exactas y lineales
+
+[PDF](../material_compilado/presentaciones/c02.pdf) · [Fuente](../clases/unidad_01/c02/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] La homogeneidad de M y N es del mismo grado y no significa L[y]=0; revisar dominios y semiplanos de signo fijo de x.
+- [ ] Comprobar traslación de rectas afines, el caso paralelo opcional y los denominadores excluidos; comprobar la integral de (1-u)/(1+u²).
+- [ ] Exactitud: distinguir necesidad de M_y=N_x de suficiencia en dominio simplemente conexo; verificar potencial y ramas de nivel.
+- [ ] Verificar signos de ambos criterios de factor integrante, no anulación y la normalización de ecuaciones lineales.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 03 — Leibniz, Bernoulli y reducción de orden
+
+[PDF](../material_compilado/presentaciones/c03.pdf) · [Fuente](../clases/unidad_01/c03/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Comprobar fórmula de Leibniz con integrales definidas, signos del factor integrante y condición inicial.
+- [ ] Verificar transformación u=y^(1-n) con dominio real y casos n=0,1 excluidos de la definición habitual; revisar solución cero.
+- [ ] Verificar las soluciones particulares, denominadores e intervalos, y la recuperación de dos constantes en reducción de orden.
+- [ ] Confirmar que el Control 1 dura 30 min y solo evalúa contenidos previamente impartidos.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 04 — Reducción de orden y crecimiento
+
+[PDF](../material_compilado/presentaciones/c04.pdf) · [Fuente](../clases/unidad_01/c04/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Comprobar los dos tipos de reducción; la sustitución u(y)=y' es local en tramos con y'≠0.
+- [ ] Verificar soluciones constantes, posibles puntos de retorno, condiciones iniciales y dominio de -ln(1-x) y tan x.
+- [ ] La integral de exp(t²/2) no elemental es deliberada; verificar que la solución definida por integral es analítica y válida.
+- [ ] Revisar modelo exponencial, unidades de k, calibración, vida media, supuestos y gráfico.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 07 — EDO de orden superior y Wronskiano
+
+[PDF](../material_compilado/presentaciones/c07.pdf) · [Fuente](../clases/unidad_02/c07/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Revisar hipótesis del teorema lineal de existencia y unicidad en un intervalo; distinguir intervalo garantizado de intervalo máximo real de una solución.
+- [ ] Verificar linealidad, superposición, isomorfismo de datos iniciales y dimensión n del núcleo.
+- [ ] Wronskiano: verificar implicación general, recíproco restringido a soluciones de la misma EDO regular, y contraejemplo x², x|x|.
+- [ ] Comprobar bases, determinantes y PVI.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 08 — Abel y polinomio característico
+
+[PDF](../material_compilado/presentaciones/c08.pdf) · [Fuente](../clases/unidad_02/c08/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Identidad de Abel: signo de p, hipótesis de continuidad y derivación W'=-pW.
+- [ ] Fórmula de segunda solución: y₁ no nula en subintervalo; verificar independencia y libertad de sumar múltiplos de y₁.
+- [ ] Distinguir reducción de orden de Unidad I frente a Abel; verificar operadores con coeficientes constantes y relación P(D)e^(rx).
+- [ ] Comprobar raíces, multiplicidades, bases reales, pares complejos y justificación de independencia en orden superior.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 09 — Coeficientes indeterminados y anuladores
+
+[PDF](../material_compilado/presentaciones/c09.pdf) · [Fuente](../clases/unidad_02/c09/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Verificar estructura afín y diferencia de soluciones particulares; revisar que el espacio homogéneo sea el núcleo.
+- [ ] Comprobar ensayos completos, coeficientes, resonancia y ejemplos trigonométricos.
+- [ ] El anulador da condición necesaria, no suficiente; verificar corrección x^s para raíces reales y complejas y limitaciones del método.
+- [ ] Confirmar alcance y duración del Control 2; comprobar que no se introducen contenidos que se evalúan por primera vez.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 10 — Variación de parámetros y resorte
+
+[PDF](../material_compilado/presentaciones/c10.pdf) · [Fuente](../clases/unidad_02/c10/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Comprobar la normalización g/a₂, sistema auxiliar, signos de Cramer, W no nulo y deducción.
+- [ ] Recalcular y sustituir la solución para sec x; verificar dominio, constantes e integrales.
+- [ ] Revisar fuerzas, convención desde equilibrio, unidades SI, condiciones iniciales y supuestos del resorte.
+- [ ] Verificar regímenes de amortiguamiento, raíces, frecuencia, gráfico y resonancia opcional; juzgar si caben en tiempo.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 13 — Transformada de Laplace
+
+[PDF](../material_compilado/presentaciones/c13.pdf) · [Fuente](../clases/unidad_03/c13/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Definición unilateral, convergencia, continuidad a trozos y orden exponencial como condiciones suficientes; dominio de s.
+- [ ] Verificar las transformadas elementales, factoriales y condiciones sobre s.
+- [ ] Distinguir dF/ds=-L{tf} y L{f'}=sF-f(0); revisar hipótesis para derivación bajo integral e integración por partes.
+- [ ] Recalcular los ejemplos y comprobar la imposibilidad de transformar exp(t²) en el caso opcional.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 14 — Inversa y PVI
+
+[PDF](../material_compilado/presentaciones/c14.pdf) · [Fuente](../clases/unidad_03/c14/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Precisar unicidad de la inversa en funciones continuas o casi en todas partes; comprobar linealidad.
+- [ ] Verificar descomposiciones en fracciones parciales, factores repetidos y tablas.
+- [ ] Comprobar ecuación algebraica del PVI, condiciones iniciales, inversa y sustitución.
+- [ ] Control 3 en clase 14 y 30 min (duración provisional); primera traslación opcional, trasladable a clase 16.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 15 — Series y recurrencias
+
+[PDF](../material_compilado/presentaciones/c15.pdf) · [Fuente](../clases/unidad_03/c15/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Radio por Cauchy-Hadamard, uso del cociente, casos extremos y análisis separado de extremos del intervalo.
+- [ ] Comprobar gráfica del intervalo [-1,5), derivación término a término, índices y radio de las derivadas.
+- [ ] Punto ordinario: analiticidad de coeficientes normalizados; precisar existencia local de soluciones analíticas y alcance del teorema.
+- [ ] Recalcular recurrencias, coeficientes y convergencia de las series; verificar los datos iniciales.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.
+
+## Clase 16 — Puesta al día de Laplace
+
+[PDF](../material_compilado/presentaciones/c16.pdf) · [Fuente](../clases/unidad_03/c16/presentacion.tex)
+
+### Revisión transversal
+
+- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
+- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
+- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
+- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
+- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Secuencia repaso → teoría → ejemplo → ejercicio autónomo → retroalimentación → cierre; dificultad y cantidad razonables.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
+
+### Revisión matemática específica
+
+- [ ] Revisar ambas traslaciones y signos; distinguir H(t-a)f(t-a) de H(t-a)f(t).
+- [ ] Convolución: hipótesis para Fubini, límites, producto de transformadas y ejemplos.
+- [ ] Delta como distribución o medida puntual, no función ordinaria; comprobar saltos, continuidad y validez clásica por tramos.
+- [ ] Comprobar que se prioriza Laplace y que el repaso de series es opcional; evaluar si la carga cabe en 90 min de ciclos.
+
+### Observaciones
+
+- Commit / fecha:
+- Páginas o frames / hallazgos / correcciones:
+- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
+- [ ] Aprobación docente.

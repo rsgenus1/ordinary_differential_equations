@@ -1,0 +1,45 @@
+name: Compilar Beamer
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'clases/**'
+      - 'plantillas/beamer/**'
+      - 'scripts/compilar.sh'
+      - '.github/workflows/beamer.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: beamer-main
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern
+      - name: Compilar
+        run: bash scripts/compilar.sh
+      - name: Guardar PDFs y logs
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: beamer-auditoria
+          path: |
+            material_compilado/presentaciones/*.pdf
+            .build/**/*.log
+          if-no-files-found: warn
+      - name: Publicar PDFs de borrador
+        if: github.ref == 'refs/heads/main' && success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones
+          if ! git diff --cached --quiet; then
+            git commit -m "Compilar presentaciones Beamer para auditoría"
+            git push origin HEAD:main
+          fi

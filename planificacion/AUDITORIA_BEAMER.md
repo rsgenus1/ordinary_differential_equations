@@ -9,7 +9,7 @@
 | Clase | PDF | Aprobación docente |
 |---|---|---|
 | 01 | [Introducción y variables separables](../material_compilado/presentaciones/c01.pdf) | Aprobada; ajustes de idioma por el docente |
-| 02 | [Homogéneas, exactas y lineales](../material_compilado/presentaciones/c02.pdf) | Pendiente |
+| 02 | [Homogéneas, exactas y lineales](../material_compilado/presentaciones/c02.pdf) | Aprobada |
 | 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Pendiente |
 | 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Pendiente |
 | 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Pendiente |
@@ -33,9 +33,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -65,9 +65,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -79,10 +79,10 @@
 
 ### Observaciones
 
-- Commit / fecha:
-- Páginas o frames / hallazgos / correcciones:
+- Commit / fecha: `1f3a043`, 2026-12-14.
+- Aprobación explícita del docente: clases 1 y 2 validadas, incluido el estilo y la barra temporal.
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 03 — Leibniz, Bernoulli y reducción de orden
 
@@ -96,14 +96,14 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
-- [ ] Comprobar fórmula de Leibniz con integrales definidas, signos del factor integrante y condición inicial.
+- [ ] Comprobar deducción de la fórmula de Leibniz a partir del factor integrante, primitivas, constante arbitraria y condición inicial.
 - [ ] Verificar transformación u=y^(1-n) con dominio real y casos n=0,1 excluidos de la definición habitual; revisar solución cero.
 - [ ] Verificar las soluciones particulares, denominadores e intervalos, y la recuperación de dos constantes en reducción de orden.
 - [ ] Confirmar que el Control 1 dura 30 min y solo evalúa contenidos previamente impartidos.
@@ -127,9 +127,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -158,9 +158,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -189,9 +189,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -220,9 +220,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -251,9 +251,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -282,9 +282,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -313,9 +313,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -344,9 +344,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
@@ -375,9 +375,9 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
+- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
+- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, soluciones en black!80 y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica

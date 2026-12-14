@@ -1,126 +1,374 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 03]{Clase 03: Leibniz, Bernoulli y reducción de orden}
 \begin{document}
-\Actividad{0}{tema}
+\Actividad{30}{tema}
 \begin{frame}\titlepage\end{frame}
-\Actividad{0}{tema}
-\begin{frame}{Control 1}
-Evaluación individual sobre contenidos de las clases 1 y 2. El instrumento se entrega por separado.
-\end{frame}
 
 \Actividad{30}{tema}
-\begin{frame}{Repaso}
-¿Qué función \(\mu\) permite escribir \(y'+p(x)y=q(x)\) como derivada de un producto?
+\begin{frame}{Repaso y objetivos}
+En la clase anterior aprendimos a resolver ecuaciones lineales de primer orden mediante un factor integrante.
 \[
-(\mu y)'=\mu y'+\mu' y.
+y'+p(x)y=q(x).
 \]
-Objetivos: deducir la fórmula de Leibniz, reducir Bernoulli a lineal e iniciar la reducción de orden.
+\textbf{Repaso.} ¿Por qué, al multiplicar por \(\mu(x)=e^{\int p(x)\,\dd x}\), podemos escribir la ecuación como
+\[
+(\mu y)'=\mu q?
+\]
+\textbf{Objetivos.} Obtener una fórmula directa para la solución de una EDO lineal, transformar una ecuación de Bernoulli en una lineal e introducir la reducción de orden.
 \end{frame}
 
-% Tiempo previsto: Fórmula de Leibniz (25 min)
+% Fórmula de Leibniz: 25 minutos
 \Actividad{35}{tema}
-\begin{frame}{Fórmula de Leibniz}
-Sean \(p,q\) continuas en \(I\) y \(x_0\in I\).
+\begin{frame}{Motivación: resolver una ecuación lineal}
+Queremos resolver una EDO lineal de primer orden,
 \[
-A(x)=\int_{x_0}^x p(t)\,\dd t,\qquad \mu(x)=e^{A(x)}.
+y'+p(x)y=q(x),
 \]
-De \((\mu y)'=\mu q\), integramos desde \(x_0\):
-\[
-\boxed{y(x)=e^{-A(x)}\left(y_0+\int_{x_0}^x e^{A(t)}q(t)\,\dd t\right).}
-\]
-Esta es la fórmula de solución lineal por factor integrante, llamada aquí fórmula de Leibniz.
+donde \(p,q\) son continuas en un intervalo \(I\).
+\par\medskip
+Ya sabemos encontrar su factor integrante y convertirla en una ecuación que podemos integrar.
+\par\medskip
+\textbf{Problema.} ¿Podemos reunir todos esos pasos en una sola fórmula, válida para cualquier ecuación de esta forma?
+\par\medskip
+Esto nos permitirá obtener directamente la familia general y, si se solicita, resolver un PVI.
 \end{frame}
 
-\Actividad{42}{ejemplo}
-\begin{frame}{Ejemplo: ecuación lineal con PVI}
+\Actividad{37}{tema}
+\begin{frame}{Deducción de la fórmula de Leibniz}
+Elegimos una primitiva \(P(x)\) de \(p(x)\), es decir, \(P'=p\).
+El factor integrante es
 \[
-y'+\frac{2}{x}y=x,\quad y(1)=1,\quad x>0.
+\mu(x)=e^{P(x)}.
 \]
-\(\mu=x^2\); por tanto \((x^2y)'=x^3\).
+Multiplicando la EDO por \(\mu\) y usando la regla del producto,
 \[
-x^2y=x^4/4+C,\quad C=3/4,
-\quad y=x^2/4+3/(4x^2).
+(e^{P(x)}y)'=e^{P(x)}q(x).
 \]
-La ecuación está definida en \((0,\infty)\), intervalo máximo del PVI.
+Integramos respecto de \(x\):
+\[
+e^{P(x)}y=\int e^{P(x)}q(x)\,\dd x+C.
+\]
+Despejamos \(y\):
+\[
+\boxed{y=e^{-P(x)}\left(\int e^{P(x)}q(x)\,\dd x+C\right).}
+\]
+Esta expresión se conoce aquí como \textbf{fórmula de Leibniz}.
+\end{frame}
+
+\Actividad{40}{tema}
+\begin{frame}{Cómo aplicar la fórmula de Leibniz}
+\begin{enumerate}
+\item \textbf{Normalizar.} Escribir \(y'+p(x)y=q(x)\), dividiendo por el coeficiente de \(y'\) cuando sea necesario.
+\item \textbf{Identificar.} Determinar \(p(x)\) y \(q(x)\).
+\item \textbf{Integrar.} Elegir una primitiva \(P(x)=\int p(x)\,\dd x\).
+\item \textbf{Aplicar la fórmula.} Calcular
+\[
+y=e^{-P(x)}\left(\int e^{P(x)}q(x)\,\dd x+C\right).
+\]
+\item \textbf{Concluir.} Expresar la familia de soluciones en el intervalo donde \(p,q\) sean continuas. Si se plantea un PVI, determinar \(C\) con el dato inicial.
+\end{enumerate}
+\end{frame}
+
+\Actividad{43}{ejemplo}
+\begin{frame}{Ejemplo: aplicar la fórmula de Leibniz}
+\textbf{Objetivo.} Resolver la ecuación lineal
+\[
+xy'+2y=x^2,\qquad x>0.
+\]
+\textbf{Resolución.}
+\begin{enumerate}
+\item Dividimos por \(x\): \(y'+\dfrac{2}{x}y=x\).
+\item \(p(x)=2/x,\ q(x)=x\).
+\item \(P(x)=2\ln x\), de modo que \(e^{P(x)}=x^2\).
+\item Aplicamos la fórmula:
+\[
+y=x^{-2}\left(\int x^3\,\dd x+C\right)
+=\frac{x^2}{4}+\frac{C}{x^2}.
+\]
+\end{enumerate}
+\textbf{Conclusión.} Esta es la familia general para \(x>0\).
+\end{frame}
+
+\Actividad{46}{ejemplo}
+\begin{frame}{Ejemplo: resolver el problema de valor inicial}
+\textbf{Objetivo.} Utilizar la familia anterior para resolver
+\[
+\begin{cases}
+xy'+2y=x^2,\\
+y(1)=1.
+\end{cases}
+\]
+\textbf{Resolución.} Ya obtuvimos
+\[
+y(x)=\frac{x^2}{4}+\frac{C}{x^2}.
+\]
+Imponemos el dato inicial:
+\[
+1=\frac14+C\quad\Rightarrow\quad C=\frac34.
+\]
+\textbf{Conclusión.} La solución es
+\[
+\boxed{y(x)=\frac{x^2}{4}+\frac{3}{4x^2},\quad x>0.}
+\]
 \end{frame}
 
 \Actividad{48}{ejercicio}
-\begin{frame}{Ejercicio: fórmula de leibniz}
-\E{Resuelva \(y'-2y=e^{2x}\), \(y(0)=3\).}
-\pause
-\Solu{\((e^{-2x}y)'=1\), luego \(y=(x+3)e^{2x}\). Sustitución: \(y'-2y=e^{2x}\), \(y(0)=3\).}
+\begin{frame}{Ejercicio: fórmula de Leibniz}
+\E{Resuelva mediante la fórmula de Leibniz:
+\[
+y'-2y=e^{2x}.
+\]
+A partir de la familia general, determine la solución del PVI con \(y(0)=3\).}
 \end{frame}
 
-% Tiempo previsto: Bernoulli (25 min)
+\Actividad{56}{solucion}
+\begin{frame}{Solución del ejercicio: fórmula de Leibniz}
+Identificamos \(p(x)=-2,\ q(x)=e^{2x}\). Entonces \(P(x)=-2x\).
+\[
+y=e^{2x}\left(\int e^{-2x}e^{2x}\,\dd x+C\right)
+=(x+C)e^{2x}.
+\]
+Esta es la familia general en \(\R\).
+\par\medskip
+Para el PVI, \(y(0)=C=3\).
+\par\medskip
+\textbf{Conclusión.}
+\[
+\boxed{y(x)=(x+3)e^{2x},\quad x\in\R.}
+\]
+\end{frame}
+
+% Bernoulli: 25 minutos
 \Actividad{60}{tema}
-\begin{frame}{Bernoulli}
+\begin{frame}{Ecuación de Bernoulli: motivación y definición}
+Consideremos
 \[
-y'+p(x)y=q(x)y^n,\quad n\notin\{0,1\}.
+y'+y=xy^2.
 \]
-En una rama donde las potencias sean reales y la sustitución esté definida, sea \(u=y^{1-n}\).
+No es lineal, debido al término \(y^2\). Tampoco es directamente separable.
+\par\medskip
+\textbf{Objetivo.} Encontrar una sustitución que transforme esta ecuación en una lineal, para utilizar el método que ya conocemos.
+\par\medskip
+Una \textbf{ecuación de Bernoulli} tiene la forma
 \[
-u'=(1-n)y^{-n}y',\qquad
-u'+(1-n)pu=(1-n)q.
+\boxed{y'+p(x)y=q(x)y^n,\qquad n\ne0,1,}
 \]
-Se resuelve una ecuación lineal para \(u\) y se recupera \(y\). Comprobar \(y=0\) por separado si está definida.
+con \(n\) constante. Si \(n=0\) o \(n=1\), se obtiene directamente una ecuación lineal.
 \end{frame}
 
-\Actividad{67}{ejemplo}
-\begin{frame}{Ejemplo: Bernoulli}
+\Actividad{62}{tema}
+\begin{frame}{Cómo resolver una ecuación de Bernoulli}
+\begin{enumerate}
+\item \textbf{Identificar.} Escribir en la forma
+\(y'+p(x)y=q(x)y^n\) y determinar \(p,q,n\).
+\item \textbf{Casos excluidos.} Considerar \(y=0\) si la ecuación original está definida en ese valor.
+\item \textbf{Sustituir.} En una rama no nula donde las potencias estén definidas, hacer \(u=y^{1-n}\).
+\item \textbf{Transformar.} Obtener la ecuación lineal
 \[
-y'+y=xy^2,\quad y\ne0.
+\boxed{u'+(1-n)p(x)u=(1-n)q(x).}
 \]
-\(u=1/y\) da \(u'-u=-x\).
-\[
-(e^{-x}u)'=-xe^{-x},\qquad u=x+1+Ce^x.
-\]
-\[
-y=\frac1{x+1+Ce^x}.
-\]
-También \(y=0\). Cada rama vale donde el denominador no sea cero.
+\item \textbf{Resolver.} Aplicar Leibniz a la ecuación de \(u\).
+\item \textbf{Recuperar.} Deshacer \(u=y^{1-n}\), incluir los casos excluidos y precisar los intervalos y ramas admisibles.
+\end{enumerate}
 \end{frame}
 
-\Actividad{73}{ejercicio}
-\begin{frame}{Ejercicio: bernoulli}
-\E{Resuelva \(y'+2y=y^2\) con \(y(0)=1\). ¿Qué solución se perdió al dividir?}
-\pause
-\Solu{\(u'-2u=-1\), \(u=1/2+Ce^{2x}\), \(C=1/2\).
+\Actividad{65}{tema}
+\begin{frame}{Por qué funciona la sustitución de Bernoulli}
+En una rama donde podamos dividir por \(y^n\), partimos de
 \[
-y=\frac{2}{1+e^{2x}}\quad(x\in\R).
+y'+p(x)y=q(x)y^n
+\quad\Rightarrow\quad
+y^{-n}y'+p(x)y^{1-n}=q(x).
 \]
-La ecuación también admite \(y=0\), que no satisface el PVI.}
+Si \(u=y^{1-n}\), por la regla de la cadena,
+\[
+u'=(1-n)y^{-n}y'.
+\]
+Sustituimos ambas expresiones y multiplicamos por \(1-n\):
+\[
+\boxed{u'+(1-n)p(x)u=(1-n)q(x).}
+\]
+La ecuación es lineal respecto de \(u\). Esta es la razón de elegir el exponente \(1-n\).
 \end{frame}
 
-% Tiempo previsto: Reducción de orden (15 min)
+\Actividad{68}{ejemplo}
+\begin{frame}{Ejemplo: transformar una ecuación de Bernoulli}
+\textbf{Objetivo.} Resolver
+\[
+y'+y=xy^2.
+\]
+\textbf{Resolución.}
+\begin{enumerate}
+\item \(p=1,\ q=x,\ n=2\).
+\item La ecuación admite \(y=0\).
+\item Para \(y\ne0\), usamos \(u=y^{1-2}=1/y\).
+\item La ecuación lineal transformada es
+\[
+u'-u=-x.
+\]
+\end{enumerate}
+Ahora podemos utilizar la fórmula de Leibniz.
+\end{frame}
+
+\Actividad{71}{ejemplo}
+\begin{frame}{Ejemplo: resolver y recuperar \(y\)}
+\textbf{Resolución (continuación).}
+\begin{enumerate}
+\setcounter{enumi}{4}
+\item En \(u'-u=-x\), una primitiva del coeficiente de \(u\) es \(P(x)=-x\).
+\[
+u=e^x\left(\int -xe^{-x}\,\dd x+C\right)
+=x+1+Ce^x.
+\]
+\item Como \(y=1/u\), recuperamos \(y\) y agregamos la solución cero.
+\end{enumerate}
+\textbf{Conclusión.}
+\[
+\boxed{y=0\qquad\text{o}\qquad y=\frac{1}{x+1+Ce^x}.}
+\]
+Las soluciones no nulas se definen en los intervalos donde el denominador no se anula.
+\end{frame}
+
+\Actividad{74}{ejercicio}
+\begin{frame}{Ejercicio: ecuación de Bernoulli}
+\E{Resuelva la ecuación
+\[
+y'+2y=y^2
+\]
+mediante la sustitución de Bernoulli. Luego determine la solución que satisface \(y(0)=1\).}
+\end{frame}
+
+\Actividad{82}{solucion}
+\begin{frame}{Solución del ejercicio: ecuación de Bernoulli}
+Para \(y\ne0\), \(n=2\) y \(u=1/y\). Resulta \(u'-2u=-1\).
+Por Leibniz,
+\[
+u=e^{2x}\left(\int -e^{-2x}\,\dd x+C\right)
+=\frac12+Ce^{2x}.
+\]
+La familia es \(y=0\) o
+\[
+y=\frac1{1/2+Ce^{2x}}
+\]
+en los intervalos admisibles.
+\par\medskip
+Al imponer \(y(0)=1\), obtenemos \(C=1/2\).
+\[
+\boxed{y(x)=\frac{2}{1+e^{2x}},\quad x\in\R.}
+\]
+\end{frame}
+
+% Reducción de orden: 15 minutos
 \Actividad{85}{tema}
-\begin{frame}{Reducción de orden}
-Si \(y''=F(x,y')\), la variable \(y\) no aparece explícitamente.
+\begin{frame}{Motivación: reducir el orden de una EDO}
+Queremos resolver una ecuación de segundo orden, por ejemplo,
 \[
-u(x)=y'(x),\quad u'=F(x,u),\quad y=\int u\,\dd x+C.
+y''=2y'.
 \]
-Ejemplo: \(y''=2y'\). Entonces \(u'=2u\),
+Hasta ahora conocemos métodos para resolver ecuaciones de primer orden.
+\par\medskip
+Observemos que aquí no aparece \(y\) directamente, sino solo sus derivadas.
+\par\medskip
+Si consideramos \(u=y'\), entonces \(y''=u'\) y el problema se transforma en
 \[
-u=C_1e^{2x},\qquad y=C_2+C_1e^{2x}/2.
+u'=2u,
 \]
-Se obtienen dos constantes independientes.
+una EDO de primer orden que ya sabemos resolver.
+\Clave{Podemos resolver primero para \(y'\) y después integrar para recuperar \(y\).}
 \end{frame}
 
-\Actividad{90}{ejercicio}
+\Actividad{87}{tema}
+\begin{frame}{Cómo reducir el orden cuando no aparece \(y\)}
+Consideremos una ecuación de segundo orden de la forma
+\[
+y''=F(x,y').
+\]
+\begin{enumerate}
+\item \textbf{Reconocer.} La variable dependiente \(y\) no aparece explícitamente.
+\item \textbf{Sustituir.} Hacer \(u(x)=y'(x)\), de modo que \(u'=y''\).
+\item \textbf{Resolver.} Obtener la EDO de primer orden \(u'=F(x,u)\) y resolverla por un método conocido.
+\item \textbf{Recuperar.} Como \(y'=u\), integrar:
+\[
+y(x)=\int u(x)\,\dd x+C.
+\]
+\end{enumerate}
+Si se plantea un PVI, utilizar sus datos para determinar las constantes.
+\end{frame}
+
+\Actividad{89}{ejemplo}
+\begin{frame}{Ejemplo: reducción de orden}
+\textbf{Objetivo.} Resolver \(y''=2y'\).
+\par\medskip
+\textbf{Resolución.} Hacemos \(u=y'\), por lo que \(u'=2u\).
+La familia de esta ecuación separable es
+\[
+u=C_1e^{2x}.
+\]
+Volvemos a la variable original:
+\[
+y'=C_1e^{2x}\quad\Rightarrow\quad
+y=\frac{C_1}{2}e^{2x}+C_2.
+\]
+\textbf{Conclusión.} La familia general es
+\[
+\boxed{y=Ae^{2x}+B,\qquad A,B\in\R,}
+\]
+definida en todo \(\R\).
+\end{frame}
+
+\Actividad{92}{ejercicio}
 \begin{frame}{Ejercicio: reducción de orden}
-\E{Resuelva \(y''=x\), \(y(0)=1\), \(y'(0)=2\).}
-\pause
-\Solu{\(y'=x^2/2+2\), \(y=x^3/6+2x+1\).}
+\E{Resuelva mediante la sustitución \(u=y'\):
+\[
+\begin{cases}
+y''=x,\\
+y(0)=1,\\
+y'(0)=2.
+\end{cases}
+\]}
+\end{frame}
+
+\Actividad{98}{solucion}
+\begin{frame}{Solución del ejercicio: reducción de orden}
+Sustituimos \(u=y'\), de modo que \(u'=x\).
+Integrando,
+\[
+u=\frac{x^2}{2}+C_1.
+\]
+Como \(u(0)=y'(0)=2\), tenemos \(C_1=2\).
+\[
+y'=u=\frac{x^2}{2}+2
+\quad\Rightarrow\quad
+y=\frac{x^3}{6}+2x+C_2.
+\]
+La condición \(y(0)=1\) determina \(C_2=1\).
+\par\medskip
+\textbf{Conclusión.}
+\[
+\boxed{y(x)=\frac{x^3}{6}+2x+1,\quad x\in\R.}
+\]
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item Leibniz: ecuación lineal y factor integrante.
-\item Bernoulli: sustituir, resolver, recuperar las ramas.
-\item Reducción de orden: una variable ausente permite bajar el orden.
+\item \textbf{Leibniz:} una fórmula directa para resolver una EDO lineal de primer orden.
+\item \textbf{Bernoulli:} una sustitución que transforma una EDO no lineal en una lineal.
+\item \textbf{Reducción de orden:} una sustitución que permite resolver una EDO de menor orden.
 \end{itemize}
-\Clave{La elección de la sustitución depende de la estructura de la EDO.}
+\Clave{Antes de calcular, reconocer la estructura de la EDO y elegir el método que la transforma en un problema conocido.}
 \end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto}
+\EjercicioPropuesto{Resuelva:
+\begin{enumerate}
+\item \(y'+3y=6\), mediante Leibniz.
+\item \(y'-y=e^x y^2\), mediante Bernoulli.
+\item \(y''+3y'=0\), mediante reducción de orden.
+\end{enumerate}}
+\end{frame}
+
 \Actividad{110}{tema}
 \begin{frame}{Referencia}
 Zill \S \S 2.3 (pp. 56–64), 2.5 (pp. 73–76), 4.10 (pp. 188–192).

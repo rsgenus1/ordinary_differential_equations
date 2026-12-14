@@ -24,17 +24,18 @@ Esta solución analítica es válida en \(\R\); la integral no es elemental. Es 
 
 \begin{frame}{Ejemplo elemental}
 \[
-y''=2xy',\quad y'(0)=0,\quad y(0)=4.
+y''=\frac{2}{x}y',\quad y'(1)=3,\quad y(1)=4,\quad x>0.
 \]
-Para \(u=y'\), \(u'=2xu\) tiene solución general \(u=Ce^{x^2}\). La condición inicial obliga \(C=0\).
+Para \(u=y'\), \(u'=(2/x)u\) da \(u=Cx^2\). La condición inicial fija \(C=3\).
 \[
-y=4.
+y=x^3+3.
 \]
-No perder la solución \(u=0\) al separar.
+No perder \(u=0\) al separar: produce las soluciones constantes de la EDO sin los datos iniciales.
 \end{frame}
 
 \begin{frame}{Práctica y retroalimentación}
 \E{Resuelva \(y''=3x^2\), \(y(1)=0,\ y'(1)=2\).}
+\pause
 \Solu{\(y'=x^3+1\), \(y=x^4/4+x-5/4\), en \(\R\).}
 \end{frame}
 
@@ -66,6 +67,7 @@ Las funciones constantes también resuelven la EDO sin esas condiciones.
 
 \begin{frame}{Práctica y retroalimentación}
 \E{Resuelva \(y''=2yy'\), \(y(0)=0\), \(y'(0)=1\). Use \(u(y)=y'\).}
+\pause
 \Solu{\(u_y=2y\), \(u=y^2+1\). Luego \(\arctan y=x\), así \(y=\tan x\) en \((-\pi/2,\pi/2)\).}
 \end{frame}
 
@@ -110,6 +112,7 @@ Ambos comparten valor inicial, no la tasa de cambio.
 
 \begin{frame}{Práctica y retroalimentación}
 \E{Una sustancia pierde el 20\% de su masa en 3 días. Determine \(k\), la fracción restante a los 9 días y la vida media.}
+\pause
 \Solu{\(k=\ln(0.8)/3\), \(M(9)/M_0=0.8^3=0.512\), vida media \(=-3\ln2/\ln(0.8)\approx9.32\) días.}
 \end{frame}
 

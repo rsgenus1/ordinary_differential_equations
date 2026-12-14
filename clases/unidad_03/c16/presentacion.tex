@@ -64,6 +64,7 @@ En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
 
 \begin{frame}{Práctica y retroalimentación}
 \E{Invierta \(e^{-2s}/(s^2+1)\). Escriba en términos de escalones una entrada igual a \(3\) en \(1\le t<4\) y cero fuera.}
+\pause
 \Solu{\(H(t-2)\sin(t-2)\). La entrada es \(3[H(t-1)-H(t-4)]\), cuya transformada es \(3(e^{-s}-e^{-4s})/s\).}
 \end{frame}
 
@@ -97,6 +98,7 @@ El producto puntual de funciones no se transforma, en general, en el producto de
 
 \begin{frame}{Práctica y retroalimentación}
 \E{Calcule \(\Lap^{-1}\{1/[s(s-1)]\}\) por convolución y compruebe con fracciones parciales.}
+\pause
 \Solu{\((1*e^t)(t)=\int_0^t e^{t-u}\,\dd u=e^t-1\).
 \[
 \frac1{s(s-1)}=\frac1{s-1}-\frac1s.
@@ -147,6 +149,7 @@ No se exige que \(y''\) exista clásicamente en el instante del impulso.
 
 \begin{frame}{Práctica y retroalimentación}
 \E{Resuelva \(y'+3y=\delta(t-2)\), \(y(0)=0\). Determine el salto de \(y\).}
+\pause
 \Solu{\(Y=e^{-2s}/(s+3)\), por lo tanto
 \[
 y=H(t-2)e^{-3(t-2)}.

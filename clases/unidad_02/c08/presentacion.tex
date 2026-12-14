@@ -8,7 +8,8 @@ Calcule \(W(e^x,e^{-x})\). ¿Qué permite concluir si ambas funciones resuelven 
 Hoy: usar Abel para obtener otra solución y resolver ecuaciones de coeficientes constantes según el tipo y multiplicidad de sus raíces.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Identidad de Abel (30 min)}
+% Tiempo previsto: Identidad de Abel (30 min)
+\begin{frame}{Identidad de Abel}
 Sean \(y_1,y_2\) soluciones de
 \[
 y''+p(x)y'+q(x)y=0
@@ -49,13 +50,14 @@ W=e^{2x},\qquad y=(C_1+C_2x)e^x.
 Aquí reducción de orden significa construir otra solución a partir de una conocida, no buscar una variable ausente.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: identidad de abel}
 \E{En \(y''-4y=0\), use \(y_1=e^{2x}\) y Abel para encontrar una segunda solución independiente.}
 \pause
 \Solu{\(p=0\), \(v' =e^{-4x}\). Una primitiva es \(-e^{-4x}/4\), por lo que \(y_2=-e^{-2x}/4\). Puede reescalarse a \(e^{-2x}\).}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Operador y polinomio característico (30 min)}
+% Tiempo previsto: Operador y polinomio característico (30 min)
+\begin{frame}{Operador y polinomio característico}
 Para coeficientes constantes:
 \[
 P(D)y=0,\qquad P(r)=a_nr^n+\cdots+a_0.
@@ -67,7 +69,7 @@ P(D)e^{rx}=P(r)e^{rx}.
 Una raíz de \(P\) produce una solución exponencial. La factorización de polinomios corresponde a la composición de operadores de coeficientes constantes.
 \end{frame}
 
-\begin{frame}{Raíces reales distintas}
+\begin{frame}{Ejemplo: raíces reales distintas}
 \[
 y''-5y'+6y=0,\quad P(r)=(r-2)(r-3).
 \]
@@ -96,7 +98,7 @@ Ejemplo: \(P(r)=(r+2)^2\) da
 \(y=(C_1+C_2x)e^{-2x}\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: operador y polinomio característico}
 \E{Resuelva \(y''-y'-6y=0\) y \(y'''-3y''+3y'-y=0\).}
 \pause
 \Solu{Primera: raíces \(3,-2\), \(y=C_1e^{3x}+C_2e^{-2x}\).
@@ -104,7 +106,8 @@ Ejemplo: \(P(r)=(r+2)^2\) da
 Segunda: \(P(r)=(r-1)^3\), \(y=e^x(C_1+C_2x+C_3x^2)\).}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Raíces complejas (30 min)}
+% Tiempo previsto: Raíces complejas (30 min)
+\begin{frame}{Raíces complejas}
 Si los coeficientes son reales y \(r=\alpha+i\beta\) (\(\beta\ne0\)) es raíz, también lo es su conjugada.
 \[
 e^{(\alpha+i\beta)x}=e^{\alpha x}(\cos\beta x+i\sin\beta x).
@@ -138,7 +141,7 @@ x^je^{\alpha x}\sin\beta x,\quad 0\le j<m.
 Estas funciones forman una base; la independencia sigue de la independencia de exponenciales polinómicas con exponentes distintos. El número total es el grado de \(P\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: raíces complejas}
 \E{Para \(P(r)=(r-1)^2(r^2+4)\), escriba la solución general real de \(P(D)y=0\).}
 \pause
 \Solu{\(y=(C_1+C_2x)e^x+C_3\cos 2x+C_4\sin 2x\). Hay cuatro parámetros; se incluyen las multiplicidades.}

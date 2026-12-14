@@ -8,7 +8,8 @@ Resuelva mentalmente \(y'=xy\). ¿Dónde se divide por \(y\)? ¿Qué solución p
 Hoy: reconocer homogeneidad de funciones, exactitud y linealidad; elegir un método y verificar el resultado.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Homogeneidad de funciones (30 min)}
+% Tiempo previsto: Homogeneidad de funciones (30 min)
+\begin{frame}{Homogeneidad de funciones}
 \(M,N\) son homogéneas del mismo grado \(k\) si
 \[
 M(tx,ty)=t^kM(x,y),\quad N(tx,ty)=t^kN(x,y)
@@ -33,7 +34,7 @@ u=2\ln|x|+C,\quad y=x(2\ln|x|+C).
 Este ejemplo es también lineal. Los métodos no son categorías excluyentes.
 \end{frame}
 
-\begin{frame}{Reducible a homogénea}
+\begin{frame}{Ejemplo: ecuación reducible a homogénea}
 \[
 y'=\frac{x+y-3}{x-y+1}.
 \]
@@ -48,19 +49,20 @@ Con \(Y=Xu\): \(Xu'=(1+u^2)/(1-u)\).
 Se trabaja donde los denominadores no se anulan.
 \end{frame}
 
-\begin{frame}{Práctica del ciclo 1}
+\begin{frame}{Ejercicio: ecuaciones homogéneas}
 \E{Resuelva \(y'=1+y/x\) en \(x>0\).
 \par\medskip
 Indique una traslación que convierta
 \(y'=(2x+y-4)/(x-y-2)\) en homogénea.}
 \end{frame}
 
-\begin{frame}{Retroalimentación del ciclo 1}
+\begin{frame}{Solución del ejercicio: ecuaciones homogéneas}
 \Solu{\(y=x(\ln x+C)\). Para el segundo, las rectas se cortan en \((2,0)\); \(X=x-2\), \(Y=y\) da \(Y'=(2X+Y)/(X-Y)\).}
 Si \(F(u)=u\) tiene raíces, comprobar las rectas \(y=ux\) antes de dividir.
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Exactitud (35 min)}
+% Tiempo previsto: Exactitud (35 min)
+\begin{frame}{Exactitud}
 En un dominio abierto, una forma \(M\,\dd x+N\,\dd y\) es exacta si existe \(\Phi\) con \(\Phi_x=M,\ \Phi_y=N\).
 \[
 \dd\Phi=M\,\dd x+N\,\dd y.
@@ -111,13 +113,14 @@ Tomamos \(\mu=x\):
 Así \(y=C/x^2\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación del ciclo 2}
+\begin{frame}{Ejercicio: exactitud y factor integrante}
 \E{Halle el potencial de \((y+2x)\,\dd x+(x+3y^2)\,\dd y=0\). Luego resuelva \(3y\,\dd x+x\,\dd y=0\) para \(x>0\) por factor integrante.}
 \pause
 \Solu{\(\Phi=xy+x^2+y^3\). En la segunda, \((M_y-N_x)/N=2/x\), \(\mu=x^2\) y \(x^3y=C\).}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Ecuación lineal de primer orden (25 min)}
+% Tiempo previsto: Ecuación lineal de primer orden (25 min)
+\begin{frame}{Ecuación lineal de primer orden}
 \[
 a(x)y'+b(x)y=c(x),\quad a(x)\ne0.
 \]
@@ -145,7 +148,7 @@ y=3+Ce^{-2x}.
 Para \(y(0)=5\) se obtiene \(C=2\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación del ciclo 3}
+\begin{frame}{Ejercicio: ecuación lineal de primer orden}
 \E{Resuelva \(y'+y=x\) con \(y(0)=0\). Compruebe por derivación.}
 \pause
 \Solu{\((e^xy)'=xe^x\). Por partes, \(e^xy=(x-1)e^x+C\); \(C=1\). Así \(y=x-1+e^{-x}\), en \(\R\).}
@@ -160,7 +163,7 @@ Para \(y(0)=5\) se obtiene \(C=2\).
 ¿Qué métodos podrían aplicarse simultáneamente a \(y'=-2y/x\)?
 \end{frame}
 
-\begin{frame}{Extensión: rectas paralelas}
+\begin{frame}{Ejemplo: rectas paralelas}
 \opcional
 Si las partes lineales son proporcionales, las rectas afines podrían no cortarse. En \(y'=(x+y+1)/(2x+2y-3)\), use \(u=x+y\); \(u'=1+(u+1)/(2u-3)\) es separable. Revise las soluciones constantes de \(u\).
 \end{frame}

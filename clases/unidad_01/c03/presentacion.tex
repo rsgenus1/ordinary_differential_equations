@@ -5,7 +5,7 @@
 \begin{frame}{Control 1 — 30 min}
 Evaluación individual sobre contenidos de las clases 1 y 2. El instrumento se entrega por separado.
 \par\medskip
-Después del control: 5 min de repaso, 65 min de ciclos, 10 min de síntesis. Se reservan 10 min de margen.
+Después del control: 5 min de repaso, 65 min de contenidos y ejercicios, 10 min de síntesis. Se reservan 10 min de margen.
 \end{frame}
 
 \begin{frame}{Repaso — 5 min}
@@ -16,7 +16,8 @@ Después del control: 5 min de repaso, 65 min de ciclos, 10 min de síntesis. Se
 Objetivos: deducir la fórmula de Leibniz, reducir Bernoulli a lineal e iniciar la reducción de orden.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Fórmula de Leibniz (25 min)}
+% Tiempo previsto: Fórmula de Leibniz (25 min)
+\begin{frame}{Fórmula de Leibniz}
 Sean \(p,q\) continuas en \(I\) y \(x_0\in I\).
 \[
 A(x)=\int_{x_0}^x p(t)\,\dd t,\qquad \mu(x)=e^{A(x)}.
@@ -28,7 +29,7 @@ De \((\mu y)'=\mu q\), integramos desde \(x_0\):
 Esta es la fórmula de solución lineal por factor integrante, llamada aquí fórmula de Leibniz.
 \end{frame}
 
-\begin{frame}{Ejemplo lineal con PVI}
+\begin{frame}{Ejemplo: ecuación lineal con PVI}
 \[
 y'+\frac{2}{x}y=x,\quad y(1)=1,\quad x>0.
 \]
@@ -40,13 +41,14 @@ x^2y=x^4/4+C,\quad C=3/4,
 La ecuación está definida en \((0,\infty)\), intervalo máximo del PVI.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: fórmula de leibniz}
 \E{Resuelva \(y'-2y=e^{2x}\), \(y(0)=3\).}
 \pause
 \Solu{\((e^{-2x}y)'=1\), luego \(y=(x+3)e^{2x}\). Sustitución: \(y'-2y=e^{2x}\), \(y(0)=3\).}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Bernoulli (25 min)}
+% Tiempo previsto: Bernoulli (25 min)
+\begin{frame}{Bernoulli}
 \[
 y'+p(x)y=q(x)y^n,\quad n\notin\{0,1\}.
 \]
@@ -72,7 +74,7 @@ y=\frac1{x+1+Ce^x}.
 También \(y=0\). Cada rama vale donde el denominador no sea cero.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: bernoulli}
 \E{Resuelva \(y'+2y=y^2\) con \(y(0)=1\). ¿Qué solución se perdió al dividir?}
 \pause
 \Solu{\(u'-2u=-1\), \(u=1/2+Ce^{2x}\), \(C=1/2\).
@@ -82,7 +84,8 @@ y=\frac{2}{1+e^{2x}}\quad(x\in\R).
 La ecuación también admite \(y=0\), que no satisface el PVI.}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Reducción de orden (15 min)}
+% Tiempo previsto: Reducción de orden (15 min)
+\begin{frame}{Reducción de orden}
 Si \(y''=F(x,y')\), la variable \(y\) no aparece explícitamente.
 \[
 u(x)=y'(x),\quad u'=F(x,u),\quad y=\int u\,\dd x+C.
@@ -94,7 +97,7 @@ u=C_1e^{2x},\qquad y=C_2+C_1e^{2x}/2.
 Se obtienen dos constantes independientes.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: reducción de orden}
 \E{Resuelva \(y''=x\), \(y(0)=1\), \(y'(0)=2\).}
 \pause
 \Solu{\(y'=x^2/2+2\), \(y=x^3/6+2x+1\).}

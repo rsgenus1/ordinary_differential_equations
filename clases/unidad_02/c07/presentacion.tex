@@ -8,7 +8,8 @@ Resuelva \(y''=0\) y describa el conjunto de soluciones. ¿Qué estructura algeb
 Hoy: interpretar existencia y unicidad, caracterizar la independencia de soluciones y construir una base del espacio de soluciones.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — EDO lineal de orden superior (30 min)}
+% Tiempo previsto: EDO lineal de orden superior (30 min)
+\begin{frame}{EDO lineal de orden superior}
 \[
 a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y=g(x).
 \]
@@ -39,13 +40,14 @@ Tras normalizar, los coeficientes son continuos en \((-\infty,2)\).
 El teorema garantiza existencia y unicidad en dicho intervalo. No afirma que toda solución sea imposible de extender más allá de \(2\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: edo lineal de orden superior}
 \E{Para \(x(x-1)y''+y'+y=e^x\), \(y(2)=0,\ y'(2)=3\), indique el intervalo máximo garantizado por el teorema. ¿Y si \(x_0=1/2\)?}
 \pause
 \Solu{Respectivamente \((1,\infty)\) y \((0,1)\), pues los ceros del coeficiente principal son \(0,1\).}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Independencia y superposición (30 min)}
+% Tiempo previsto: Independencia y superposición (30 min)
+\begin{frame}{Independencia y superposición}
 \(L\) es lineal:
 \[
 L[c_1f+c_2h]=c_1L[f]+c_2L[h].
@@ -86,13 +88,14 @@ Con \(y(0)=3,\ y'(0)=-2\):
 \(y=3\cos x-2\sin x\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: independencia y superposición}
 \E{Compruebe que \(1,x,x^2\) forman una base de soluciones de \(y'''=0\). Resuelva el PVI \(y(0)=1,\ y'(0)=2,\ y''(0)=6\).}
 \pause
 \Solu{Las tres terceras derivadas son cero; una combinación polinómica idénticamente nula tiene coeficientes cero. La dimensión es tres, de modo que \(y=1+2x+3x^2\).}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Wronskiano (30 min)}
+% Tiempo previsto: Wronskiano (30 min)
+\begin{frame}{Wronskiano}
 Para \(f_j\in C^{m-1}(I)\), definimos
 \[
 W(f_1,\dots,f_m)(x)=
@@ -117,7 +120,7 @@ W(x_0)\ne0\ \text{para todo }x_0\in I.
 La equivalencia requiere las hipótesis de soluciones de la misma EDO regular.
 \end{frame}
 
-\begin{frame}{Ejemplo y advertencia}
+\begin{frame}{Ejemplo: Wronskiano y sus limitaciones}
 \[
 W(e^{2x},e^{-x})=
 \det\begin{pmatrix}e^{2x}&e^{-x}\\2e^{2x}&-e^{-x}\end{pmatrix}
@@ -128,7 +131,7 @@ Ambas resuelven \(y''-y'-2y=0\).
 El recíproco general es falso: \(f=x^2\), \(g=x|x|\) son \(C^1\), independientes en \((-1,1)\), pero su Wronskiano es cero en todo punto.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: wronskiano}
 \E{Calcule \(W(e^x,xe^x)\). Verifique que son soluciones de \(y''-2y'+y=0\). ¿Forman una base?}
 \pause
 \Solu{\(W=e^{2x}\), nunca cero. Ambas satisfacen la ecuación por derivación; forman una base. Solución general \(y=(C_1+C_2x)e^x\).}

@@ -33,6 +33,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -64,6 +65,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -94,6 +96,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -124,6 +127,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -154,6 +158,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -184,6 +189,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -214,6 +220,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -244,6 +251,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -274,6 +282,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -304,6 +313,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -334,6 +344,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -364,6 +375,7 @@
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
 - [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
+- [ ] Cada método nuevo tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y verificación. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.

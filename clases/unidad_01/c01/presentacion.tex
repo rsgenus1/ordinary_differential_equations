@@ -31,7 +31,6 @@ Los coeficientes \(a_0,\ldots,a_n\) y el término \(g\) son funciones dadas de \
 \item \(y\) y sus derivadas aparecen linealmente, sin productos entre ellas, potencias distintas de uno ni funciones no lineales de ellas.
 \item Los coeficientes pueden depender de \(x\), pero no de \(y\) ni de sus derivadas.
 \end{itemize}
-Para despejar \(y^{(n)}\), trabajamos en intervalos donde \(a_n(x)\ne0\).
 \end{frame}
 
 \begin{frame}{Ejemplo: orden y linealidad}
@@ -149,30 +148,121 @@ Una ecuación puede admitir más soluciones que una familia obtenida por un proc
 \end{frame}
 
 \begin{frame}{Ecuaciones de variables separables}
+Una EDO de primer orden es de variables separables si puede escribirse en la forma
 \[
-y'=g(x)h(y).
+\frac{\dd y}{\dd x}=g(x)h(y),
 \]
-En una región donde \(h(y)\ne0\), si \(H'=1/h\) y \(G'=g\),
+donde \(g\) depende solo de \(x\) y \(h\) depende solo de \(y\).
+\par\medskip
+\textbf{Objetivo del método.} Obtener una ecuación que podamos integrar, dejando las expresiones que dependen de \(y\) a un lado y las que dependen de \(x\) al otro.
+\par\medskip
+\textbf{Ejemplo de reconocimiento.}
 \[
-H(y)=G(x)+C.
+y'=x(1+y^2)
+\quad\Rightarrow\quad
+g(x)=x,\qquad h(y)=1+y^2.
 \]
-Antes de dividir, identificar las raíces \(h(c)=0\), pues \(y=c\) son soluciones constantes cuando la ecuación está definida.
+En cambio, \(y'=x+y\) no es directamente de variables separables.
 \end{frame}
 
-\begin{frame}{Ejemplo: PVI separable}
-\textbf{Objetivo.} Separar variables y usar el dato inicial para determinar una solución.
+\begin{frame}{Cómo resolver una EDO de variables separables}
+\begin{enumerate}
+\item \textbf{Identificar.} Escribir la ecuación como
+\(\frac{\dd y}{\dd x}=g(x)h(y)\).
+\item \textbf{Buscar soluciones constantes.} Resolver \(h(c)=0\) y comprobar si \(y=c\) satisface la EDO en el dominio considerado.
+\item \textbf{Separar las variables.} En un tramo donde \(h(y)\ne0\), dividir por \(h(y)\) y escribir
+\[
+\frac{1}{h(y)}\,\dd y=g(x)\,\dd x.
+\]
+\item \textbf{Integrar ambos lados.}
+\[
+\int\frac{1}{h(y)}\,\dd y=\int g(x)\,\dd x+C.
+\]
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Cómo obtener y verificar las soluciones}
+\begin{enumerate}
+\setcounter{enumi}{4}
+\item \textbf{Obtener la solución.} Despejar \(y\) si es posible; en caso contrario, conservar la relación implícita. Considerar las ramas admisibles.
+\item \textbf{Completar.} Incluir las soluciones constantes del paso 2 y estudiar los posibles empalmes si corresponde. Si se plantea un PVI, imponer también su condición inicial.
+\item \textbf{Verificar.} Sustituir en la EDO original, comprobar los datos iniciales si existen e indicar los intervalos de validez.
+\end{enumerate}
+\Clave{No dividir por una expresión que pueda anularse sin tratar por separado ese caso.}
+\end{frame}
+
+\begin{frame}{¿Por qué funciona la separación de variables?}
+En un tramo donde \(h(y)\ne0\), la ecuación implica
+\[
+\frac{y'(x)}{h(y(x))}=g(x).
+\]
+Sea \(H\) una primitiva de \(1/h\) y \(G\) una primitiva de \(g\) en los intervalos respectivos. Por la regla de la cadena,
+\[
+\frac{\dd}{\dd x}H(y(x))
+=H'(y(x))y'(x)=g(x)=G'(x).
+\]
+Al integrar respecto de \(x\) se obtiene
+\[
+H(y(x))=G(x)+C.
+\]
+Esta es la justificación de la separación y de la integración del paso 4.
+\end{frame}
+
+\begin{frame}{Ejemplo: resolver una EDO separable}
+\textbf{Objetivo.} Aplicar el procedimiento completo sin condiciones iniciales.
+\par\medskip
+\textbf{Problema.} Resolver \(y'=2xy\).
+\par\medskip
+\textbf{Resolución.}
+\begin{enumerate}
+\item Identificar: \(g(x)=2x,\ h(y)=y\).
+\item Soluciones constantes: \(h(c)=c=0\); \(y=0\) satisface la EDO.
+\item Separar en la rama no nula:
+\[
+\frac{\dd y}{y}=2x\,\dd x.
+\]
+\item Integrar: \(\ln|y|=x^2+C_1\).
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Ejemplo: familia general de una EDO separable}
+\textbf{Resolución (continuación).}
+\begin{enumerate}
+\setcounter{enumi}{4}
+\item Despejar: \(|y|=e^{C_1}e^{x^2}\), luego
+\(y=Ce^{x^2}\), con \(C\ne0\).
+\item Incorporar \(y=0\), que corresponde a \(C=0\).
+\item Verificar: \(y'=2xCe^{x^2}=2xy\).
+\end{enumerate}
+\textbf{Conclusión.} La familia general es
+\[
+\boxed{y(x)=Ce^{x^2},\qquad C\in\R,}
+\]
+y cada miembro está definido en todo \(\R\).
+\par\medskip
+También es exhaustiva: para cualquier solución, \((e^{-x^2}y)'=0\), por lo que \(e^{-x^2}y\) es constante en su intervalo.
+\end{frame}
+
+\begin{frame}{Ejemplo: PVI de variables separables}
+\textbf{Objetivo.} Usar una familia de soluciones para resolver un PVI.
 \par\medskip
 \textbf{Problema.}
 \[
-y'=2xy,\quad y(0)=3.
+\begin{cases}
+y'=2xy,\\
+y(0)=3.
+\end{cases}
 \]
-\textbf{Resolución.} Para \(y\ne0\), separamos \(y'/y=2x\) e integramos: \(\ln|y|=x^2+C\). Como \(y(0)=3\), resulta
+\textbf{Resolución.} Ya conocemos la familia general
+\(y=Ce^{x^2}\). Imponemos la condición inicial:
 \[
-y=3e^{x^2}.
+y(0)=C=3.
 \]
-\textbf{Conclusión.} \(y'=6xe^{x^2}=2xy\) y \(y(0)=3\). La solución del PVI vale en todo \(\R\).
-\par\medskip
-La familia \(Ce^{x^2}\) incluye también \(y=0\).
+\textbf{Conclusión.} La solución del PVI es
+\[
+\boxed{y(x)=3e^{x^2},\quad x\in\R.}
+\]
+Se verifica \(y'=6xe^{x^2}=2xy\) y \(y(0)=3\).
 \end{frame}
 
 \begin{frame}{Ejemplo: el intervalo importa}

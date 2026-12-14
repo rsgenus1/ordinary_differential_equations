@@ -1,0 +1,34 @@
+name: Precompilar clase 03 y retirar controles de Beamer
+on:
+  push:
+    branches: [revision-c03-pedagogia]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern
+      - name: Compilar y revisar
+        run: |
+          for n in 03 09 14; do
+            src=$(find clases -path "*/c$n/presentacion.tex")
+            mkdir -p ".build/c$n"
+            for pass in 1 2; do
+              xelatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory=".build/c$n" -jobname="c$n" "$src" > ".build/c$n/pass-$pass.txt" || { tail -60 ".build/c$n/pass-$pass.txt"; exit 1; }
+            done
+            if grep -E 'Overfull|Missing character' ".build/c$n/c$n.log"; then exit 1; fi
+            cp ".build/c$n/c$n.pdf" "material_compilado/presentaciones/c$n.pdf"
+            echo "Compilado: c$n"
+          done
+      - name: Publicar precompilados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones/c03.pdf material_compilado/presentaciones/c09.pdf material_compilado/presentaciones/c14.pdf
+          git commit -m "Precompilar presentaciones corregidas [skip ci]"
+          git push origin HEAD:revision-c03-pedagogia

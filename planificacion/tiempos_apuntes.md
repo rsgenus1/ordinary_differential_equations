@@ -89,23 +89,33 @@ Minutos previstos: 10 + 30 + 35 + 25 + 10 + 10. El último bloque es reserva de 
 
 | Minuto de inicio | Actividad |
 |---:|---|
-| 0 | Portada |
-| 0 | Control 1 |
-| 30 | Repaso |
-| 35 | Fórmula de Leibniz |
-| 42 | Ejemplo: ecuación lineal con PVI |
-| 48 | Ejercicio: fórmula de leibniz |
-| 60 | Bernoulli |
-| 67 | Ejemplo: Bernoulli |
-| 73 | Ejercicio: bernoulli |
-| 85 | Reducción de orden |
-| 90 | Ejercicio: reducción de orden |
+| 0 | Control 1 (instrumento independiente, no aparece en Beamer) |
+| 30 | Portada |
+| 30 | Repaso y objetivos |
+| 35 | Motivación: resolver una ecuación lineal |
+| 37 | Deducción de la fórmula de Leibniz |
+| 40 | Cómo aplicar la fórmula de Leibniz |
+| 43 | Ejemplo: aplicar la fórmula de Leibniz |
+| 46 | Ejemplo: resolver el problema de valor inicial |
+| 48 | Ejercicio: fórmula de Leibniz |
+| 56 | Solución del ejercicio: fórmula de Leibniz |
+| 60 | Ecuación de Bernoulli: motivación y definición |
+| 62 | Cómo resolver una ecuación de Bernoulli |
+| 65 | Por qué funciona la sustitución de Bernoulli |
+| 68 | Ejemplo: transformar una ecuación de Bernoulli |
+| 71 | Ejemplo: resolver y recuperar \(y\) |
+| 74 | Ejercicio: ecuación de Bernoulli |
+| 82 | Solución del ejercicio: ecuación de Bernoulli |
+| 85 | Motivación: reducir el orden de una EDO |
+| 87 | Cómo reducir el orden cuando no aparece \(y\) |
+| 89 | Ejemplo: reducción de orden |
+| 92 | Ejercicio: reducción de orden |
+| 98 | Solución del ejercicio: reducción de orden |
 | 100 | Cierre |
+| 110 | Ejercicio propuesto |
 | 110 | Referencia |
 
-Después del control: 5 min de repaso, 65 min de contenidos y ejercicios, 10 min de síntesis. Se reservan 10 min de margen.
-
-Minutos previstos: 30 control + 5 + 25 + 25 + 15 + 10 + 10. El último bloque es reserva de seguridad.
+Control: 30 minutos; repaso: 5; Leibniz: 25; Bernoulli: 25; reducción de orden: 15; cierre: 10; reserva: 10. El Beamer comienza después del control.
 
 ## Clase 04
 
@@ -178,8 +188,8 @@ Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de 
 
 | Minuto de inicio | Actividad |
 |---:|---|
-| 0 | Portada |
-| 0 | Control 2 |
+| 0 | Control 2 (instrumento independiente, no aparece en Beamer) |
+| 30 | Portada |
 | 30 | Repaso y objetivos |
 | 35 | Solución general no homogénea |
 | 41 | Ejemplo: término polinómico |
@@ -251,8 +261,8 @@ Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de 
 
 | Minuto de inicio | Actividad |
 |---:|---|
-| 0 | Portada |
-| 0 | Control 3 |
+| 0 | Control 3 (instrumento independiente, no aparece en Beamer) |
+| 30 | Portada |
 | 30 | Repaso |
 | 35 | Transformada inversa |
 | 42 | Ejemplo: reconocer formas elementales |

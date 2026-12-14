@@ -174,3 +174,153 @@ Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de 
 
 Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
 
+## Clase 09
+
+| Minuto de inicio | Actividad |
+|---:|---|
+| 0 | Portada |
+| 0 | Control 2 |
+| 30 | Repaso y objetivos |
+| 35 | Solución general no homogénea |
+| 41 | Ejemplo: término polinómico |
+| 48 | Ejercicio: solución general no homogénea |
+| 55 | Ensayos y coeficientes |
+| 63 | Ejemplo: respuesta trigonométrica |
+| 70 | Ejercicio: ensayos y coeficientes |
+| 80 | Anuladores y resonancia |
+| 84 | Por qué multiplicar por \(x^s\) |
+| 88 | Ejemplo: resonancia |
+| 92 | Ejercicio: anuladores y resonancia |
+| 100 | Cierre |
+| 110 | Extensión: limitaciones |
+| 110 | Referencia |
+
+Después: 5 min de repaso, 65 min de contenidos y ejercicios y 10 min de cierre, con 10 min de reserva.
+
+Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.
+
+## Clase 10
+
+| Minuto de inicio | Actividad |
+|---:|---|
+| 0 | Portada |
+| 0 | Repaso y objetivos |
+| 10 | Variación de parámetros |
+| 17 | Resolver el sistema para los parámetros |
+| 23 | Ejemplo: fuera de coeficientes indeterminados |
+| 32 | Ejemplo: verificación de la solución particular |
+| 36 | Ejercicio: variación de parámetros |
+| 45 | Modelo masa-resorte |
+| 50 | Convención física y unidades |
+| 55 | Ejemplo: movimiento libre no amortiguado |
+| 62 | Ejercicio: modelo masa-resorte |
+| 70 | Amortiguamiento |
+| 78 | Comparar respuestas con los mismos datos |
+| 85 | Ejemplo y ejercicio: amortiguamiento |
+| 100 | Cierre |
+| 110 | Extensión: movimiento forzado |
+| 110 | Referencia |
+
+Minutos previstos: 10 + 35 + 25 + 30 + 10 + 10. El último bloque es reserva de seguridad.
+
+## Clase 13
+
+| Minuto de inicio | Actividad |
+|---:|---|
+| 0 | Portada |
+| 0 | Repaso y objetivos |
+| 10 | Definición y existencia |
+| 17 | Condiciones suficientes |
+| 23 | Ejemplo: cálculo desde la definición |
+| 30 | Linealidad y ejercicio |
+| 40 | Potencias y funciones trigonométricas |
+| 47 | Seno y coseno |
+| 53 | Tabla mínima de trabajo |
+| 58 | Ejercicio: potencias y funciones trigonométricas |
+| 70 | Derivada de la transformada |
+| 77 | Ejemplo: una multiplicación por \(t\) |
+| 84 | Transformada de una derivada |
+| 90 | Ejercicio: derivada de la transformada |
+| 100 | Cierre |
+| 110 | Extensión: existencia |
+| 110 | Referencia |
+
+Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
+
+## Clase 14
+
+| Minuto de inicio | Actividad |
+|---:|---|
+| 0 | Portada |
+| 0 | Control 3 |
+| 30 | Repaso |
+| 35 | Transformada inversa |
+| 42 | Ejemplo: reconocer formas elementales |
+| 48 | Ejercicio: transformada inversa |
+| 55 | Fracciones parciales |
+| 62 | Ejemplo: factores repetidos |
+| 69 | Ejercicio: fracciones parciales |
+| 80 | Resolver PVI por Laplace |
+| 86 | Ejemplo: ecuación de segundo orden |
+| 91 | Ejercicio: resolver pvi por laplace |
+| 100 | Cierre |
+| 110 | Primer teorema de traslación |
+| 110 | Referencia |
+
+Después: 5 min de repaso, 65 min de contenidos y ejercicios, 10 min de cierre y 10 min de reserva.
+
+Si no hay tiempo, se desarrolla al comenzar la clase 16.
+
+Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.
+
+## Clase 15
+
+| Minuto de inicio | Actividad |
+|---:|---|
+| 0 | Portada |
+| 0 | Repaso y objetivos |
+| 10 | Centro y convergencia |
+| 18 | Ejemplo: cálculo del radio |
+| 24 | Gráfico: distinguir radio e intervalo |
+| 29 | Ejercicio: centro y convergencia |
+| 40 | Derivación e índices |
+| 47 | Alinear potencias |
+| 54 | Ejercicio: derivación e índices |
+| 65 | Puntos ordinarios y recurrencias |
+| 72 | Ejemplo: obtener la recurrencia |
+| 77 | Ejemplo: calcular coeficientes |
+| 82 | Ejercicio: resolución mediante series |
+| 94 | Solución del ejercicio: resolución mediante series |
+| 100 | Cierre |
+| 110 | Extensión: centro distinto de cero |
+| 110 | Referencia |
+
+Minutos previstos: 10 + 30 + 25 + 35 + 10 + 10. El último bloque es reserva de seguridad.
+
+## Clase 16
+
+| Minuto de inicio | Actividad |
+|---:|---|
+| 0 | Portada |
+| 0 | Repaso y objetivos |
+| 10 | Traslación en \(s\) |
+| 17 | Heaviside: encender una entrada |
+| 24 | Traslación en \(t\) |
+| 30 | Ejercicio: traslación en \(s\) |
+| 40 | Convolución |
+| 49 | Ejemplo: producto de transformadas |
+| 55 | Ejercicio: convolución |
+| 70 | Impulsos y problemas integradores |
+| 77 | Ejemplo: ecuación con una fuerza escalón |
+| 84 | Ejemplo: impulso en un sistema de segundo orden |
+| 90 | Ejercicio: impulsos y problemas integradores |
+| 100 | Cierre |
+| 110 | Puesta al día: series de potencias |
+| 110 | Referencia |
+
+Si la clase 14 no alcanzó a introducir la primera traslación, se comienza por ella.
+
+Si algún tema de Laplace quedó pendiente, priorícelo sobre esta extensión. No utilizar el margen de seguridad para añadir contenido obligatorio.
+
+Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
+

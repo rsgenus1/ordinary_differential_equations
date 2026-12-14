@@ -8,7 +8,7 @@
 
 | Clase | PDF | Aprobación docente |
 |---|---|---|
-| 01 | [Introducción y variables separables](../material_compilado/presentaciones/c01.pdf) | Pendiente |
+| 01 | [Introducción y variables separables](../material_compilado/presentaciones/c01.pdf) | Aprobada; ajustes de idioma por el docente |
 | 02 | [Homogéneas, exactas y lineales](../material_compilado/presentaciones/c02.pdf) | Pendiente |
 | 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Pendiente |
 | 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Pendiente |
@@ -48,10 +48,10 @@
 
 ### Observaciones
 
-- Commit / fecha:
-- Páginas o frames / hallazgos / correcciones:
+- Commit / fecha: `8c38d82`, 2026-12-14.
+- Observación del docente: clase 1 OK; únicamente quedan ajustes manuales de idioma a cargo del docente. No se modificará el contenido aprobado sin indicación.
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 02 — Homogéneas, exactas y lineales
 

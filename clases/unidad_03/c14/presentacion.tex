@@ -1,0 +1,140 @@
+\input{plantillas/beamer/base.tex}
+\title[Clase 14]{Clase 14: Transformada inversa y problemas de valor inicial}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Control 3 — 30 min}
+Evaluación individual de los contenidos acordados para la clase 13. El instrumento se entrega por separado.
+\par\medskip
+Después: 5 min de repaso, 65 min de ciclos, 10 min de cierre y 10 min de reserva.
+\end{frame}
+
+\begin{frame}{Repaso — 5 min}
+¿Cuál es la diferencia entre \(\Lap\{y'\}\) y \(Y'(s)\)?
+\par\medskip
+Hoy: invertir transformadas por reconocimiento y fracciones parciales, y resolver problemas de valor inicial lineales.
+\end{frame}
+
+\begin{frame}{Ciclo 1 — Transformada inversa (20 min)}
+Si \(F=\Lap\{f\}\), escribimos \(f=\Lap^{-1}\{F\}\) en la clase de funciones consideradas.
+\par\medskip
+La transformada determina una función continua de orden exponencial de manera única. Para funciones continuas a trozos, la igualdad se entiende en puntos de continuidad (o casi en todas partes).
+\par\medskip
+\[
+\Lap^{-1}\{\alpha F+\beta G\}=\alpha f+\beta g.
+\]
+\end{frame}
+
+\begin{frame}{Reconocer formas elementales}
+\[
+\Lap^{-1}\left\{\frac{4}{s^3}+\frac{3s}{s^2+9}\right\}
+=2t^2+3\cos3t.
+\]
+Para \(\frac{5}{s^2+25}\), la inversa es \(\sin5t\).
+\par\medskip
+No confundir \(1/s^n\) con \(t^n\):
+\[
+\Lap^{-1}\{1/s^{n+1}\}=t^n/n!.
+\]
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Invierta \(F(s)=6/s^4-2/(s+3)+4/(s^2+4)\).}
+\Solu{\[
+f(t)=t^3-2e^{-3t}+2\sin2t.
+\]}
+\end{frame}
+
+\begin{frame}{Ciclo 2 — Fracciones parciales (25 min)}
+Cuando \(F(s)\) es racional propia, factorice el denominador y descomponga antes de aplicar la tabla.
+\[
+\frac{2s+1}{(s+1)(s+2)}
+=\frac{A}{s+1}+\frac{B}{s+2}.
+\]
+Por comparación: \(A+B=2,\ 2A+B=1\), luego \(A=-1,B=3\).
+\[
+f(t)=-e^{-t}+3e^{-2t}.
+\]
+\end{frame}
+
+\begin{frame}{Factores repetidos}
+Para un factor \((s+a)^m\), incluya todos los denominadores \((s+a)^j\), \(1\le j\le m\).
+\[
+\frac1{s(s+1)^2}=\frac1s-\frac1{s+1}-\frac1{(s+1)^2}.
+\]
+Como \(\Lap\{te^{-t}\}=1/(s+1)^2\), resulta
+\(f=1-e^{-t}-te^{-t}\).
+\par\medskip
+La última entrada se obtiene por integración por partes o derivando la transformada de \(e^{-t}\).
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Invierta \(F(s)=1/[s(s+2)]\) y \(G(s)=(s+1)/(s^2+4)\).}
+\Solu{\(F=\tfrac12(1/s-1/(s+2))\), por tanto \(f(t)=(1-e^{-2t})/2\).
+\par
+\(g(t)=\cos2t+\tfrac12\sin2t\).}
+\end{frame}
+
+\begin{frame}{Ciclo 3 — Resolver PVI por Laplace (20 min)}
+Para \(y''+ay'+by=g(t)\) con \(y(0)=y_0,\ y'(0)=v_0\),
+\[
+(s^2+as+b)Y(s)=G(s)+(s+a)y_0+v_0.
+\]
+\begin{enumerate}
+\item Transformar la ecuación y usar condiciones iniciales.
+\item Despejar \(Y(s)\).
+\item Invertir y verificar el PVI.
+\end{enumerate}
+Suponemos que las funciones y derivadas necesarias tienen transformada en un semieje común.
+\end{frame}
+
+\begin{frame}{Ejemplo: ecuación de segundo orden}
+\[
+y''+y=0,\quad y(0)=2,\ y'(0)=3.
+\]
+\[
+(s^2+1)Y=2s+3,\qquad
+Y=\frac{2s}{s^2+1}+\frac3{s^2+1}.
+\]
+\[
+y=2\cos t+3\sin t.
+\]
+Verificación: \(y''=-y\), los datos iniciales son \(2,3\).
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Resuelva \(y'+2y=1,\ y(0)=0\) por Laplace.}
+\Solu{\((s+2)Y=1/s\).
+\[
+Y=\frac1{s(s+2)},\quad y=\tfrac12(1-e^{-2t}).
+\]
+Se verifica \(y(0)=0\), \(y'+2y=1\).}
+\end{frame}
+
+\begin{frame}{Cierre — 10 min}
+\begin{itemize}
+\item Invertir significa identificar una función cuya transformada es \(F\).
+\item Las fracciones parciales transforman una expresión racional en formas conocidas.
+\item Laplace incorpora condiciones iniciales en la ecuación algebraica para \(Y\).
+\end{itemize}
+¿Qué ventaja ofrece este procedimiento respecto del método de la ecuación característica?
+\end{frame}
+
+\begin{frame}{Primer teorema de traslación}
+\opcional
+Si \(\Lap\{f\}=F(s)\), entonces, donde exista,
+\[
+\Lap\{e^{at}f(t)\}=F(s-a).
+\]
+Se deduce reemplazando \(e^{-st}e^{at}\) por \(e^{-(s-a)t}\).
+\par\medskip
+Ejemplo: \(\Lap^{-1}\{1/[(s-2)^2+9]\}=e^{2t}\sin(3t)/3\).
+\par\medskip
+Si no hay tiempo, se desarrolla al comenzar la clase 16.
+\end{frame}
+\begin{frame}{Referencia y planificación}
+Zill, 12.ª ed. métrica, \S 7.2, pp. 293–301; \S 7.3.1, pp. 302–304 (traslación opcional).
+\par\medskip
+Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
+\end{frame}
+\end{document}

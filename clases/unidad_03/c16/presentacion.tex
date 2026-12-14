@@ -1,0 +1,179 @@
+\input{plantillas/beamer/base.tex}
+\title[Clase 16]{Clase 16: Puesta al día: traslaciones, convolución e impulsos}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Repaso y objetivos — 10 min}
+Invierta \(1/(s^2+4)\) y exprese \(\Lap\{y''\}\) en función de \(Y,y(0),y'(0)\).
+\par\medskip
+Hoy: completar las propiedades de Laplace, resolver problemas con entradas no suaves y repasar dudas de la unidad.
+\par\medskip
+Si la clase 14 no alcanzó a introducir la primera traslación, se comienza por ella.
+\end{frame}
+
+\begin{frame}{Ciclo 1 — Traslación en \(s\) (30 min, junto con Heaviside)}
+Si \(\Lap\{f(t)\}=F(s)\),
+\[
+\boxed{\Lap\{e^{at}f(t)\}=F(s-a)}
+\]
+donde exista la integral.
+\[
+e^{-st}e^{at}f(t)=e^{-(s-a)t}f(t).
+\]
+Ejemplo:
+\[
+\Lap^{-1}\left\{\frac{s+1}{(s+1)^2+4}\right\}
+=e^{-t}\cos2t.
+\]
+\end{frame}
+
+\begin{frame}{Heaviside: encender una entrada}
+Para \(a>0\),
+\[
+H(t-a)=
+\begin{cases}0,&t<a,\\1,&t\ge a.\end{cases}
+\]
+El valor en \(t=a\) no cambia la transformada.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1.1cm]
+\draw[->] (0,0)--(6,0) node[right]{\(t\)};
+\draw[->] (0,0)--(0,1.6) node[above]{\(H\)};
+\draw[teal,very thick] (0,0)--(2,0);
+\draw[teal,very thick] (2,1)--(5.5,1);
+\draw[teal,fill=white,thick] (2,0) circle (2pt);
+\fill[teal] (2,1) circle (2pt);
+\node[below] at (2,0){\(a\)};
+\node[left] at (0,1){1};
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{Traslación en \(t\)}
+Para \(a>0\),
+\[
+\Lap\{H(t-a)f(t-a)\}
+=\int_a^\infty e^{-st}f(t-a)\,\dd t.
+\]
+Con \(u=t-a\), resulta
+\[
+\boxed{\Lap\{H(t-a)f(t-a)\}=e^{-as}F(s)}.
+\]
+No confundir \(H(t-a)f(t-a)\) con \(H(t-a)f(t)\).
+\par\medskip
+En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Invierta \(e^{-2s}/(s^2+1)\). Escriba en términos de escalones una entrada igual a \(3\) en \(1\le t<4\) y cero fuera.}
+\Solu{\(H(t-2)\sin(t-2)\). La entrada es \(3[H(t-1)-H(t-4)]\), cuya transformada es \(3(e^{-s}-e^{-4s})/s\).}
+\end{frame}
+
+\begin{frame}{Ciclo 2 — Convolución (30 min)}
+Para funciones localmente integrables con la regularidad suficiente, definimos
+\[
+(f*g)(t)=\int_0^t f(u)g(t-u)\,\dd u.
+\]
+Si ambas son continuas a trozos y de orden exponencial,
+\[
+\boxed{\Lap\{f*g\}(s)=F(s)G(s)}
+\]
+para \(s\) suficientemente grande.
+\par\medskip
+La demostración usa Fubini con convergencia absoluta y el cambio de variables \(v=t-u\).
+\end{frame}
+
+\begin{frame}{Ejemplo: producto de transformadas}
+\[
+\Lap^{-1}\left\{\frac{1}{s(s^2+4)}\right\}
+=(1*\tfrac12\sin2t)(t).
+\]
+\[
+=\frac12\int_0^t\sin(2(t-u))\,\dd u
+=\frac{1-\cos2t}{4}.
+\]
+El resultado coincide con el método de fracciones parciales.
+\par\medskip
+El producto puntual de funciones no se transforma, en general, en el producto de sus transformadas.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Calcule \(\Lap^{-1}\{1/[s(s-1)]\}\) por convolución y compruebe con fracciones parciales.}
+\Solu{\((1*e^t)(t)=\int_0^t e^{t-u}\,\dd u=e^t-1\).
+\[
+\frac1{s(s-1)}=\frac1{s-1}-\frac1s.
+\]}
+\end{frame}
+
+\begin{frame}{Ciclo 3 — Impulsos y problemas integradores (30 min)}
+La delta de Dirac \(\delta_a\), \(a>0\), es una distribución, no una función ordinaria infinita en \(a\).
+\[
+\langle\delta_a,\varphi\rangle=\varphi(a)
+\]
+para funciones de prueba suaves.
+\par\medskip
+Interpretada como medida puntual de masa uno en \(a\), su transformada es
+\[
+\boxed{\Lap\{\delta(t-a)\}=e^{-as}}.
+\]
+Una fuerza impulsiva puede producir un salto en la velocidad.
+\end{frame}
+
+\begin{frame}{Ejemplo: ecuación con una fuerza escalón}
+\[
+y'+2y=H(t-1),\quad y(0)=0.
+\]
+\[
+(s+2)Y=\frac{e^{-s}}s,\quad
+Y=\frac{e^{-s}}{s(s+2)}.
+\]
+Por traslación,
+\[
+y=\tfrac12 H(t-1)(1-e^{-2(t-1)}).
+\]
+Es continua en \(1\), y satisface la ecuación clásica en ambos lados del punto de salto.
+\end{frame}
+
+\begin{frame}{Ejemplo: impulso en un sistema de segundo orden}
+\[
+y''+4y=\delta(t-1),\quad y(0)=y'(0)=0.
+\]
+\[
+(s^2+4)Y=e^{-s},\quad
+y=\tfrac12H(t-1)\sin(2(t-1)).
+\]
+La posición es continua, pero \(y'(1^+)-y'(1^-)=1\). El salto produce la delta en la segunda derivada distribucional.
+\par\medskip
+No se exige que \(y''\) exista clásicamente en el instante del impulso.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Resuelva \(y'+3y=\delta(t-2)\), \(y(0)=0\). Determine el salto de \(y\).}
+\Solu{\(Y=e^{-2s}/(s+3)\), por lo tanto
+\[
+y=H(t-2)e^{-3(t-2)}.
+\]
+El salto en \(t=2\) es uno; fuera del impulso \(y'+3y=0\).}
+\end{frame}
+
+\begin{frame}{Cierre — 10 min}
+\begin{itemize}
+\item Traslación en \(s\): multiplicación por exponencial.
+\item Traslación en \(t\): retardo con Heaviside.
+\item Convolución: producto de transformadas.
+\item Delta: impulso distribucional.
+\end{itemize}
+En el taller habrá que elegir el método y verificar el resultado, no solo aplicar una tabla.
+\end{frame}
+
+\begin{frame}{Puesta al día: series de potencias}
+\opcional
+Repase la recurrencia de \(y''+xy=0\) y la distinción entre radio e intervalo de convergencia.
+\par\medskip
+Si algún tema de Laplace quedó pendiente, priorícelo sobre esta extensión. No utilizar el margen de seguridad para añadir contenido obligatorio.
+\end{frame}
+\begin{frame}{Referencia y planificación}
+Zill, 12.ª ed. métrica, \S 7.3, pp. 302–314; \S 7.4.2, pp. 317–322; \S 7.5, pp. 328–331.
+\par\medskip
+Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
+\end{frame}
+\end{document}

@@ -1,0 +1,161 @@
+\input{plantillas/beamer/base.tex}
+\title[Clase 15]{Clase 15: Series de potencias y resolución de EDO}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Repaso y objetivos — 10 min}
+Recuerde la serie geométrica: ¿para qué valores de \(x\) converge \(\sum_{n\ge0}x^n\)? ¿Qué ocurre en \(x=\pm1\)?
+\par\medskip
+Hoy: calcular intervalos de convergencia, derivar series, ajustar índices y resolver EDO por recurrencias.
+\end{frame}
+
+\begin{frame}{Ciclo 1 — Centro y convergencia (30 min)}
+Una serie de potencias centrada en \(a\) tiene forma
+\[
+\sum_{n=0}^\infty c_n(x-a)^n.
+\]
+Existe \(R\in[0,\infty]\) tal que converge absolutamente para \(|x-a|<R\) y diverge si \(|x-a|>R\).
+\par\medskip
+Si \(0<R<\infty\), los extremos \(a-R\) y \(a+R\) se estudian por separado.
+\[
+\frac1R=\limsup_{n\to\infty}|c_n|^{1/n}.
+\]
+\end{frame}
+
+\begin{frame}{Cálculo del radio}
+Si existe el límite de \(|c_{n+1}/c_n|\) (coeficientes no nulos eventualmente), el criterio del cociente determina \(R\).
+\[
+\sum_{n=1}^\infty\frac{(x-2)^n}{n3^n}:
+\quad \lim\left|\frac{u_{n+1}}{u_n}\right|=\frac{|x-2|}{3}.
+\]
+Entonces \(R=3\). En \(x=5\) aparece la armónica y diverge. En \(x=-1\), la armónica alternante converge.
+\[
+\text{Intervalo: }[-1,5).
+\]
+\end{frame}
+
+\begin{frame}{Gráfico: distinguir radio e intervalo}
+\centering
+\begin{tikzpicture}[x=1.1cm,y=1cm]
+\draw[->] (-2,0)--(6,0) node[right]{\(x\)};
+\draw[teal,very thick] (-1,0)--(5,0);
+\fill[teal] (-1,0) circle (2.4pt);
+\draw[teal,fill=white,thick] (5,0) circle (2.4pt);
+\foreach \x/\lab in {-1/-1,2/2,5/5}{\draw (\x,.13)--(\x,-.13) node[below]{\(\lab\)};}
+\draw[<->] (2,.55)--(5,.55) node[midway,above]{\(R=3\)};
+\node at (2,-.65) {centro \(a=2\)};
+\end{tikzpicture}
+\par\medskip
+Los extremos no se deciden solo con el radio.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Halle centro, radio e intervalo de
+\(\sum_{n=1}^\infty (x+1)^n/(n^2 2^n)\).}
+\Solu{Centro \(-1\), \(R=2\). En ambos extremos hay convergencia absoluta por comparación con \(\sum 1/n^2\). Intervalo \([-3,1]\).}
+\end{frame}
+
+\begin{frame}{Ciclo 2 — Derivación e índices (25 min)}
+Dentro del intervalo abierto de convergencia, una serie de potencias define una función analítica y puede derivarse término a término:
+\[
+y=\sum_{n=0}^\infty a_n(x-a)^n,\qquad
+y'=\sum_{n=1}^\infty na_n(x-a)^{n-1}.
+\]
+\[
+y''=\sum_{n=2}^\infty n(n-1)a_n(x-a)^{n-2}.
+\]
+Las series derivadas tienen el mismo radio de convergencia; el comportamiento en los extremos puede cambiar.
+\end{frame}
+
+\begin{frame}{Alinear potencias}
+Reindexando para comenzar en potencia cero:
+\[
+y'=\sum_{n=0}^\infty(n+1)a_{n+1}(x-a)^n,
+\]
+\[
+y''=\sum_{n=0}^\infty(n+2)(n+1)a_{n+2}(x-a)^n.
+\]
+Si una serie de potencias es cero en un entorno de \(a\), todos sus coeficientes son cero, por unicidad de Taylor.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Escriba \(xy'\) como serie en potencias de \(x\), si \(y=\sum_{n\ge0}a_nx^n\). Determine el coeficiente de \(x^n\) en \(y''+xy'\).}
+\Solu{\(xy'=\sum_{n\ge1}na_nx^n\); el término para \(n=0\) es cero.
+\[
+[x^n](y''+xy')=(n+2)(n+1)a_{n+2}+na_n.
+\]}
+\end{frame}
+
+\begin{frame}{Ciclo 3 — Puntos ordinarios y recurrencias (35 min)}
+Para \(A(x)y''+B(x)y'+C(x)y=0\), un punto ordinario es aquel donde los coeficientes normalizados \(B/A,C/A\) son analíticos en un entorno.
+\par\medskip
+Si \(A,B,C\) son polinomios y \(A(a)\ne0\), \(a\) es ordinario.
+\par\medskip
+En un punto ordinario, existen soluciones analíticas locales para cualquier dato inicial \(y(a),y'(a)\). Las recurrencias de coeficientes se obtienen al sustituir una serie convergente.
+\end{frame}
+
+\begin{frame}{Ejemplo: obtener la recurrencia}
+Resolvamos \(y''+xy=0\) alrededor de \(0\).
+\[
+y''=\sum_{n=0}^\infty(n+2)(n+1)a_{n+2}x^n,
+\quad xy=\sum_{n=1}^\infty a_{n-1}x^n.
+\]
+El término constante exige \(2a_2=0\).
+\[
+\boxed{a_{n+2}=-\frac{a_{n-1}}{(n+2)(n+1)},\quad n\ge1.}
+\]
+\(a_0,a_1\) son libres y fijan las condiciones iniciales.
+\end{frame}
+
+\begin{frame}{Ejemplo: calcular coeficientes}
+\[
+a_2=0,\quad a_3=-a_0/6,\quad a_4=-a_1/12,
+\quad a_5=0.
+\]
+\[
+a_6=a_0/180,\quad a_7=a_1/504.
+\]
+Por tanto,
+\[
+y=a_0(1-x^3/6+x^6/180+\cdots)
++a_1(x-x^4/12+x^7/504+\cdots).
+\]
+Para \(y(0)=2,\ y'(0)=0\), use \(a_0=2,a_1=0\).
+La recurrencia, con saltos de tres, da convergencia para todo \(x\) por el criterio del cociente en cada subsecuencia.
+\end{frame}
+
+\begin{frame}{Práctica de resolución}
+\E{Resuelva por series \(y''+4y=0\), \(y(0)=1,\ y'(0)=0\). Obtenga la recurrencia y los primeros cuatro términos no nulos.}
+\end{frame}
+
+\begin{frame}{Retroalimentación}
+\Solu{\[
+a_{n+2}=-\frac{4a_n}{(n+2)(n+1)},\quad a_0=1,\ a_1=0.
+\]
+Todos los impares se anulan y
+\[
+y=1-2x^2+\frac23x^4-\frac4{45}x^6+\cdots.
+\]
+En general \(a_{2k}=(-1)^k4^k/(2k)!\), de modo que \(y=\cos2x\).}
+\end{frame}
+
+\begin{frame}{Cierre — 10 min}
+\begin{itemize}
+\item Radio e intervalo no son sinónimos.
+\item Derivar término a término es válido dentro del radio.
+\item Reindexar permite comparar coeficientes de la misma potencia.
+\item Una recurrencia determina los coeficientes desde los datos iniciales.
+\end{itemize}
+¿Una solución analítica tiene necesariamente una expresión elemental?
+\end{frame}
+
+\begin{frame}{Extensión: centro distinto de cero}
+\opcional
+En \(y''+(x-1)y=0\), centre en \(a=1\). Con \(z=x-1\), la recurrencia coincide con la del ejemplo \(y''+xy=0\) centrado en cero.
+\end{frame}
+\begin{frame}{Referencia y planificación}
+Zill, 12.ª ed. métrica, \S \S 6.1–6.2, pp. 241–255.
+\par\medskip
+Minutos previstos: 10 + 30 + 25 + 35 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
+\end{frame}
+\end{document}

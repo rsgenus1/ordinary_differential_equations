@@ -19,8 +19,16 @@
 \newcommand{\dd}{\mathrm d}
 \newcommand{\Lap}{\mathcal L}
 \newcommand{\E}[1]{\begin{block}{Ejercicio}#1\end{block}}
-\newcommand{\Solu}[1]{\begin{block}{Solución}#1\end{block}}
+\newcommand{\Solu}[1]{%
+  \begingroup
+  \setbeamercolor{block title}{fg=GrisSolucion,bg=white}%
+  \setbeamercolor{block body}{fg=GrisSolucion,bg=white}%
+  \setbeamercolor{local structure}{fg=GrisSolucion}%
+  \begin{block}{Solución}\color{GrisSolucion}#1\end{block}%
+  \endgroup}
+% Marcadores explícitos de tiempo y tipo; no dependen del número de página.
+\newcommand{\Actividad}[2]{\MinutoClase{#1}\TipoFrame{#2}}
 \newcommand{\Clave}[1]{\begin{block}{Idea clave}#1\end{block}}
-\newcommand{\opcional}{\textcolor{Acento}{\textbf{Opcional: solo si sobra tiempo.}}\par\medskip}
+\newcommand{\opcional}{\textcolor{Acento}{\textbf{Contenido complementario.}}\par\medskip}
 \newcommand{\Ejemplo}[1]{\begin{block}{Ejemplo}#1\end{block}}
 \newcommand{\EjercicioPropuesto}[1]{\begin{block}{Ejercicio propuesto}#1\end{block}}

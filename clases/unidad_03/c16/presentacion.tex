@@ -1,16 +1,17 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 16]{Clase 16: Puesta al día: traslaciones, convolución e impulsos}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
-\begin{frame}{Repaso y objetivos — 10 min}
+\Actividad{0}{tema}
+\begin{frame}{Repaso y objetivos}
 Invierta \(1/(s^2+4)\) y exprese \(\Lap\{y''\}\) en función de \(Y,y(0),y'(0)\).
 \par\medskip
 Hoy: completar las propiedades de Laplace, resolver problemas con entradas no suaves y repasar dudas de la unidad.
-\par\medskip
-Si la clase 14 no alcanzó a introducir la primera traslación, se comienza por ella.
 \end{frame}
 
 % Tiempo previsto: Traslación en \(s\) (30 min, junto con Heaviside)
+\Actividad{10}{tema}
 \begin{frame}{Traslación en \(s\)}
 Si \(\Lap\{f(t)\}=F(s)\),
 \[
@@ -27,6 +28,7 @@ Ejemplo:
 \]
 \end{frame}
 
+\Actividad{17}{tema}
 \begin{frame}{Heaviside: encender una entrada}
 Para \(a>0\),
 \[
@@ -48,6 +50,7 @@ El valor en \(t=a\) no cambia la transformada.
 \end{center}
 \end{frame}
 
+\Actividad{24}{tema}
 \begin{frame}{Traslación en \(t\)}
 Para \(a>0\),
 \[
@@ -63,6 +66,7 @@ No confundir \(H(t-a)f(t-a)\) con \(H(t-a)f(t)\).
 En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
 \end{frame}
 
+\Actividad{30}{ejercicio}
 \begin{frame}{Ejercicio: traslación en \(s\)}
 \E{Invierta \(e^{-2s}/(s^2+1)\). Escriba en términos de escalones una entrada igual a \(3\) en \(1\le t<4\) y cero fuera.}
 \pause
@@ -70,6 +74,7 @@ En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
 \end{frame}
 
 % Tiempo previsto: Convolución (30 min)
+\Actividad{40}{tema}
 \begin{frame}{Convolución}
 Para funciones localmente integrables con la regularidad suficiente, definimos
 \[
@@ -84,6 +89,7 @@ para \(s\) suficientemente grande.
 La demostración usa Fubini con convergencia absoluta y el cambio de variables \(v=t-u\).
 \end{frame}
 
+\Actividad{49}{ejemplo}
 \begin{frame}{Ejemplo: producto de transformadas}
 \[
 \Lap^{-1}\left\{\frac{1}{s(s^2+4)}\right\}
@@ -98,6 +104,7 @@ El resultado coincide con el método de fracciones parciales.
 El producto puntual de funciones no se transforma, en general, en el producto de sus transformadas.
 \end{frame}
 
+\Actividad{55}{ejercicio}
 \begin{frame}{Ejercicio: convolución}
 \E{Calcule \(\Lap^{-1}\{1/[s(s-1)]\}\) por convolución y compruebe con fracciones parciales.}
 \pause
@@ -108,6 +115,7 @@ El producto puntual de funciones no se transforma, en general, en el producto de
 \end{frame}
 
 % Tiempo previsto: Impulsos y problemas integradores (30 min)
+\Actividad{70}{tema}
 \begin{frame}{Impulsos y problemas integradores}
 La delta de Dirac \(\delta_a\), \(a>0\), es una distribución, no una función ordinaria infinita en \(a\).
 \[
@@ -122,6 +130,7 @@ Interpretada como medida puntual de masa uno en \(a\), su transformada es
 Una fuerza impulsiva puede producir un salto en la velocidad.
 \end{frame}
 
+\Actividad{77}{ejemplo}
 \begin{frame}{Ejemplo: ecuación con una fuerza escalón}
 \[
 y'+2y=H(t-1),\quad y(0)=0.
@@ -137,6 +146,7 @@ y=\tfrac12 H(t-1)(1-e^{-2(t-1)}).
 Es continua en \(1\), y satisface la ecuación clásica en ambos lados del punto de salto.
 \end{frame}
 
+\Actividad{84}{ejemplo}
 \begin{frame}{Ejemplo: impulso en un sistema de segundo orden}
 \[
 y''+4y=\delta(t-1),\quad y(0)=y'(0)=0.
@@ -150,6 +160,7 @@ La posición es continua, pero \(y'(1^+)-y'(1^-)=1\). El salto produce la delta 
 No se exige que \(y''\) exista clásicamente en el instante del impulso.
 \end{frame}
 
+\Actividad{90}{ejercicio}
 \begin{frame}{Ejercicio: impulsos y problemas integradores}
 \E{Resuelva \(y'+3y=\delta(t-2)\), \(y(0)=0\). Determine el salto de \(y\).}
 \pause
@@ -160,7 +171,8 @@ y=H(t-2)e^{-3(t-2)}.
 El salto en \(t=2\) es uno; fuera del impulso \(y'+3y=0\).}
 \end{frame}
 
-\begin{frame}{Cierre — 10 min}
+\Actividad{100}{tema}
+\begin{frame}{Cierre}
 \begin{itemize}
 \item Traslación en \(s\): multiplicación por exponencial.
 \item Traslación en \(t\): retardo con Heaviside.
@@ -170,16 +182,15 @@ El salto en \(t=2\) es uno; fuera del impulso \(y'+3y=0\).}
 En el taller habrá que elegir el método y verificar el resultado, no solo aplicar una tabla.
 \end{frame}
 
+\Actividad{110}{tema}
 \begin{frame}{Puesta al día: series de potencias}
 \opcional
 Repase la recurrencia de \(y''+xy=0\) y la distinción entre radio e intervalo de convergencia.
-\par\medskip
-Si algún tema de Laplace quedó pendiente, priorícelo sobre esta extensión. No utilizar el margen de seguridad para añadir contenido obligatorio.
 \end{frame}
-\begin{frame}{Referencia y planificación}
+\Actividad{110}{tema}
+\begin{frame}{Referencia}
 Zill, 12.ª ed. métrica, \S 7.3, pp. 302–314; \S 7.4.2, pp. 317–322; \S 7.5, pp. 328–331.
 \par\medskip
-Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
 Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
 \end{frame}
 \end{document}

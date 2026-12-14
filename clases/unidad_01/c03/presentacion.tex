@@ -1,14 +1,15 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 03]{Clase 03: Leibniz, Bernoulli y reducción de orden}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
-\begin{frame}{Control 1 — 30 min}
+\Actividad{0}{tema}
+\begin{frame}{Control 1}
 Evaluación individual sobre contenidos de las clases 1 y 2. El instrumento se entrega por separado.
-\par\medskip
-Después del control: 5 min de repaso, 65 min de contenidos y ejercicios, 10 min de síntesis. Se reservan 10 min de margen.
 \end{frame}
 
-\begin{frame}{Repaso — 5 min}
+\Actividad{30}{tema}
+\begin{frame}{Repaso}
 ¿Qué función \(\mu\) permite escribir \(y'+p(x)y=q(x)\) como derivada de un producto?
 \[
 (\mu y)'=\mu y'+\mu' y.
@@ -17,6 +18,7 @@ Objetivos: deducir la fórmula de Leibniz, reducir Bernoulli a lineal e iniciar 
 \end{frame}
 
 % Tiempo previsto: Fórmula de Leibniz (25 min)
+\Actividad{35}{tema}
 \begin{frame}{Fórmula de Leibniz}
 Sean \(p,q\) continuas en \(I\) y \(x_0\in I\).
 \[
@@ -29,6 +31,7 @@ De \((\mu y)'=\mu q\), integramos desde \(x_0\):
 Esta es la fórmula de solución lineal por factor integrante, llamada aquí fórmula de Leibniz.
 \end{frame}
 
+\Actividad{42}{ejemplo}
 \begin{frame}{Ejemplo: ecuación lineal con PVI}
 \[
 y'+\frac{2}{x}y=x,\quad y(1)=1,\quad x>0.
@@ -41,6 +44,7 @@ x^2y=x^4/4+C,\quad C=3/4,
 La ecuación está definida en \((0,\infty)\), intervalo máximo del PVI.
 \end{frame}
 
+\Actividad{48}{ejercicio}
 \begin{frame}{Ejercicio: fórmula de leibniz}
 \E{Resuelva \(y'-2y=e^{2x}\), \(y(0)=3\).}
 \pause
@@ -48,6 +52,7 @@ La ecuación está definida en \((0,\infty)\), intervalo máximo del PVI.
 \end{frame}
 
 % Tiempo previsto: Bernoulli (25 min)
+\Actividad{60}{tema}
 \begin{frame}{Bernoulli}
 \[
 y'+p(x)y=q(x)y^n,\quad n\notin\{0,1\}.
@@ -60,6 +65,7 @@ u'+(1-n)pu=(1-n)q.
 Se resuelve una ecuación lineal para \(u\) y se recupera \(y\). Comprobar \(y=0\) por separado si está definida.
 \end{frame}
 
+\Actividad{67}{ejemplo}
 \begin{frame}{Ejemplo: Bernoulli}
 \[
 y'+y=xy^2,\quad y\ne0.
@@ -74,6 +80,7 @@ y=\frac1{x+1+Ce^x}.
 También \(y=0\). Cada rama vale donde el denominador no sea cero.
 \end{frame}
 
+\Actividad{73}{ejercicio}
 \begin{frame}{Ejercicio: bernoulli}
 \E{Resuelva \(y'+2y=y^2\) con \(y(0)=1\). ¿Qué solución se perdió al dividir?}
 \pause
@@ -85,6 +92,7 @@ La ecuación también admite \(y=0\), que no satisface el PVI.}
 \end{frame}
 
 % Tiempo previsto: Reducción de orden (15 min)
+\Actividad{85}{tema}
 \begin{frame}{Reducción de orden}
 Si \(y''=F(x,y')\), la variable \(y\) no aparece explícitamente.
 \[
@@ -97,13 +105,15 @@ u=C_1e^{2x},\qquad y=C_2+C_1e^{2x}/2.
 Se obtienen dos constantes independientes.
 \end{frame}
 
+\Actividad{90}{ejercicio}
 \begin{frame}{Ejercicio: reducción de orden}
 \E{Resuelva \(y''=x\), \(y(0)=1\), \(y'(0)=2\).}
 \pause
 \Solu{\(y'=x^2/2+2\), \(y=x^3/6+2x+1\).}
 \end{frame}
 
-\begin{frame}{Cierre — 10 min}
+\Actividad{100}{tema}
+\begin{frame}{Cierre}
 \begin{itemize}
 \item Leibniz: ecuación lineal y factor integrante.
 \item Bernoulli: sustituir, resolver, recuperar las ramas.
@@ -111,10 +121,10 @@ Se obtienen dos constantes independientes.
 \end{itemize}
 \Clave{La elección de la sustitución depende de la estructura de la EDO.}
 \end{frame}
-\begin{frame}{Referencia y planificación}
+\Actividad{110}{tema}
+\begin{frame}{Referencia}
 Zill \S \S 2.3 (pp. 56–64), 2.5 (pp. 73–76), 4.10 (pp. 188–192).
 \par\medskip
-Minutos previstos: 30 control + 5 + 25 + 25 + 15 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
 Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
 \end{frame}
 \end{document}

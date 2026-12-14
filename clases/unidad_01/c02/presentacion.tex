@@ -1,15 +1,18 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 02]{Clase 02: Métodos de primer orden}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
 
-\begin{frame}{Repaso y objetivos — 10 min}
+\Actividad{0}{tema}
+\begin{frame}{Repaso y objetivos}
 Resuelva \(y'=xy\) por separación de variables. ¿Qué solución se perdería al dividir por \(y\)?
 \par\medskip
 Hoy aprenderemos a reconocer y resolver ecuaciones homogéneas, exactas y lineales de primer orden, y a transformar ciertas ecuaciones para poder aplicar esos métodos.
 \end{frame}
 
 % Homogeneidad y reducción: 30 min
+\Actividad{10}{tema}
 \begin{frame}{Funciones homogéneas}
 Sea \(f(x,y)\) una función definida en un dominio estable por escalamiento positivo.
 \par\medskip
@@ -24,6 +27,7 @@ f(tx,ty)=t^2x^2+t^2xy=t^2f(x,y).
 En cambio, \(g(x,y)=x^2+y\) no es homogénea: \(g(tx,ty)=t^2x^2+ty\) y no existe un único exponente \(k\) válido para todos los puntos y \(t>0\).
 \end{frame}
 
+\Actividad{12}{tema}
 \begin{frame}{Ecuaciones homogéneas de primer orden}
 \textbf{Forma estándar (forma diferencial):}
 \[
@@ -36,6 +40,7 @@ En cambio, \(g(x,y)=x^2+y\) no es homogénea: \(g(tx,ty)=t^2x^2+ty\) y no existe
 En cambio, \(x^2\,\dd x+y\,\dd y=0\) no es homogénea en esta forma: los grados son \(2\) y \(1\).
 \end{frame}
 
+\Actividad{14}{tema}
 \begin{frame}{Reconocer una homogénea en otra forma}
 Una EDO no tiene por qué estar escrita inicialmente en forma estándar. Podemos reordenarla para identificar \(M,N\).
 \par\medskip
@@ -52,6 +57,7 @@ Los coeficientes son homogéneos de grado \(1\).
 La forma \(y'=F(y/x)\) es otra manera de reconocer una homogénea; no la llamaremos forma estándar.
 \end{frame}
 
+\Actividad{16}{tema}
 \begin{frame}{Cómo resolver una EDO homogénea}
 \begin{enumerate}
 \item \textbf{Identificar.} Escribir \(M\,\dd x+N\,\dd y=0\) y comprobar que \(M,N\) son homogéneas del mismo grado.
@@ -64,6 +70,7 @@ La forma \(y'=F(y/x)\) es otra manera de reconocer una homogénea; no la llamare
 \end{enumerate}
 \end{frame}
 
+\Actividad{18}{tema}
 \begin{frame}{Cómo recuperar la solución original}
 \begin{enumerate}
 \setcounter{enumi}{4}
@@ -78,6 +85,7 @@ Al sustituir y cancelar \(x^k\), queda
 La dependencia en \(x\) y \(u\) se puede separar en los tramos donde corresponde. Para \(x<0\) se usa el escalamiento positivo \(|x|\).
 \end{frame}
 
+\Actividad{20}{ejemplo}
 \begin{frame}{Ejemplo: resolver en forma estándar}
 \textbf{Objetivo.} Resolver por sustitución homogénea
 \[
@@ -97,6 +105,7 @@ La dependencia en \(x\) y \(u\) se puede separar en los tramos donde corresponde
 \end{enumerate}
 \end{frame}
 
+\Actividad{22}{ejemplo}
 \begin{frame}{Ejemplo: separar y recuperar \(y\)}
 \textbf{Resolución (continuación).}
 \begin{enumerate}
@@ -113,6 +122,7 @@ Por tanto, \(u=1+Cx\), con \(C\ne0\).
 \textbf{Conclusión.} \(\boxed{y=x+Cx^2,\ C\in\R,\ x>0.}\)
 \end{frame}
 
+\Actividad{24}{ejemplo}
 \begin{frame}{Ejemplo: otra ecuación en forma estándar}
 \textbf{Objetivo.} Resolver
 \[
@@ -129,6 +139,7 @@ Cancelamos \(x^2\): \(x\,\dd u=u^2\,\dd x\). La solución constante es \(u=0\). 
 \textbf{Conclusión.} \(y=0\) o \(\boxed{y=-x/(\ln x+C)}\), en intervalos donde el denominador no se anula.
 \end{frame}
 
+\Actividad{26}{ejemplo}
 \begin{frame}{Ejemplo: ecuación en otra forma}
 \textbf{Objetivo.} Llevar \(y'=1+y/x\) a forma estándar y resolverla para \(x>0\).
 \par\medskip
@@ -146,6 +157,7 @@ Integramos: \(u=\ln x+C\).
 \textbf{Conclusión.} \(\boxed{y=x(\ln x+C),\ C\in\R,\ x>0.}\)
 \end{frame}
 
+\Actividad{28}{ejercicio}
 \begin{frame}{Ejercicio: ecuaciones en forma estándar}
 \E{Resuelva las siguientes EDO para \(x>0\):
 \[
@@ -157,6 +169,7 @@ Integramos: \(u=\ln x+C\).
 Identifique \(M,N\), su grado común y las posibles soluciones constantes de la ecuación transformada.}
 \end{frame}
 
+\Actividad{33}{solucion}
 \begin{frame}{Solución del ejercicio: ecuaciones homogéneas}
 \textbf{a)} Grado \(1\). Con \(y=xu\), queda
 \(x\,\dd u=(u+1)\,\dd x\).
@@ -177,6 +190,7 @@ No hay solución constante de \(u\). Por tanto,
 \]
 \end{frame}
 
+\Actividad{35}{tema}
 \begin{frame}{Ecuaciones reducibles a homogéneas}
 Consideremos una ecuación de la forma
 \[
@@ -196,6 +210,7 @@ Los términos constantes pueden impedir la homogeneidad.
 \end{enumerate}
 \end{frame}
 
+\Actividad{37}{ejemplo}
 \begin{frame}{Ejemplo: trasladar el origen}
 \textbf{Objetivo.} Resolver
 \[
@@ -214,6 +229,7 @@ da \((x_0,y_0)=(1,2)\). Con \(X=x-1,\ Y=y-2\), obtenemos
 Ambos coeficientes son homogéneos de grado \(1\).
 \end{frame}
 
+\Actividad{39}{ejemplo}
 \begin{frame}{Ejemplo: resolver la ecuación trasladada}
 En tramos con \(X\ne0\), hacemos \(Y=Xu\), \(\dd Y=u\,\dd X+X\,\dd u\). Simplificando,
 \[
@@ -230,6 +246,7 @@ No hay soluciones constantes de \(u\). Separamos e integramos:
 \end{frame}
 
 % Exactas y factor integrante: 35 min
+\Actividad{40}{tema}
 \begin{frame}{Ecuaciones exactas}
 Consideremos la forma diferencial
 \[
@@ -249,6 +266,7 @@ Por tanto, las curvas de solución satisfacen
 \(\boxed{\Phi(x,y)=C.}\)
 \end{frame}
 
+\Actividad{42}{tema}
 \begin{frame}{Cómo reconocer una ecuación exacta}
 \textbf{Criterio.} Si \(M,N\) tienen derivadas parciales continuas, la exactitud implica
 \[
@@ -263,6 +281,7 @@ M_y=\Phi_{xy}=\Phi_{yx}=N_x.
 \textbf{Ejemplo.} \(M=2xy+1,\ N=x^2+2y\) cumplen \(M_y=N_x=2x\). En cambio, \(M=2y,\ N=x\) no cumplen el criterio: \(M_y=2\ne1=N_x\).
 \end{frame}
 
+\Actividad{44}{tema}
 \begin{frame}{Cómo resolver una ecuación exacta}
 \begin{enumerate}
 \item \textbf{Identificar} \(M,N\) y comparar \(M_y\) con \(N_x\).
@@ -276,6 +295,7 @@ M_y=\Phi_{xy}=\Phi_{yx}=N_x.
 También se puede comenzar integrando \(N\) respecto de \(y\).
 \end{frame}
 
+\Actividad{47}{ejemplo}
 \begin{frame}{Ejemplo: construir una función potencial}
 \textbf{Objetivo.} Resolver
 \[
@@ -299,6 +319,7 @@ x^2+h'(y)=x^2+2y
 Se consideran las ramas que definen una función \(y(x)\).
 \end{frame}
 
+\Actividad{49}{ejercicio}
 \begin{frame}{Ejercicio: ecuación exacta}
 \E{Resuelva por el método de ecuaciones exactas
 \[
@@ -307,6 +328,7 @@ Se consideran las ramas que definen una función \(y(x)\).
 Determine la función potencial y escriba la solución implícita.}
 \end{frame}
 
+\Actividad{53}{solucion}
 \begin{frame}{Solución del ejercicio: ecuación exacta}
 \[
 M_y=1=N_x.
@@ -322,6 +344,7 @@ x+h'(y)=x+3y^2\quad\Rightarrow\quad h(y)=y^3.
 \textbf{Conclusión.} \(\boxed{xy+x^2+y^3=C}\), considerando las ramas admisibles.
 \end{frame}
 
+\Actividad{55}{tema}
 \begin{frame}{¿Para qué sirve un factor integrante?}
 \textbf{Problema.} Consideremos
 \[
@@ -339,6 +362,7 @@ La ecuación es exacta y podemos resolverla con el método conocido.
 Como \(x>0\), multiplicar por \(x\) no cambia las soluciones.
 \end{frame}
 
+\Actividad{57}{tema}
 \begin{frame}{Factor integrante: definición y propósito}
 Un \textbf{factor integrante} es una función \(\mu(x,y)\) que no se anula en el dominio considerado y que convierte
 \[
@@ -353,6 +377,7 @@ en una ecuación exacta:
 ¿Cómo encontrar \(\mu\)? Estudiaremos dos casos sencillos: factores que dependen solo de \(x\) o solo de \(y\).
 \end{frame}
 
+\Actividad{59}{tema}
 \begin{frame}{Cómo encontrar un factor que depende de \(x\)}
 Supongamos que \(\mu=\mu(x)\). Para que la nueva ecuación sea exacta, necesitamos
 \[
@@ -371,6 +396,7 @@ Si el cociente de la derecha depende solo de \(x\), es decir, vale \(r(x)\), pod
 Trabajamos donde el cociente esté definido y sea continuo.
 \end{frame}
 
+\Actividad{61}{tema}
 \begin{frame}{Cómo encontrar un factor que depende de \(y\)}
 Si \(\mu=\mu(y)\), la misma condición de exactitud da
 \[
@@ -386,6 +412,7 @@ Si este cociente depende solo de \(y\), digamos \(s(y)\),
 Los dos criterios son suficientes para construir factores en los dominios donde se pueden aplicar. Si ninguno funciona, no significa que la ecuación no tenga solución ni que no exista otro factor integrante.
 \end{frame}
 
+\Actividad{63}{tema}
 \begin{frame}{Cómo resolver usando un factor integrante}
 \begin{enumerate}
 \item \textbf{Identificar} \(M,N\) y comprobar que la ecuación no sea exacta.
@@ -401,6 +428,7 @@ Si \(r\) depende solo de \(x\), tomar \(\mu=e^{\int r(x)\dd x}\). Si \(s\) depen
 \end{enumerate}
 \end{frame}
 
+\Actividad{65}{ejemplo}
 \begin{frame}{Ejemplo: factor integrante en \(x\)}
 \textbf{Objetivo.} Encontrar sistemáticamente el factor de
 \(2y\,\dd x+x\,\dd y=0\), para \(x>0\).
@@ -419,6 +447,7 @@ Al igualar \(\Phi_y=x^2+h'(y)\) a \(x^2\), resulta \(h'=0\).
 \textbf{Conclusión.} \(x^2y=C\), o \(\boxed{y=C/x^2,\ x>0.}\)
 \end{frame}
 
+\Actividad{68}{ejemplo}
 \begin{frame}{Ejemplo: factor integrante en \(y\)}
 \textbf{Objetivo.} Resolver \( (y+1)\,\dd x+2x\,\dd y=0\), en \(y>-1\).
 \par\medskip
@@ -436,10 +465,12 @@ La función potencial es \(\Phi=x(y+1)^2\).
 \textbf{Conclusión.} \(\boxed{x(y+1)^2=C}\), en las ramas admisibles con \(y>-1\).
 \end{frame}
 
+\Actividad{70}{ejercicio}
 \begin{frame}{Ejercicio: factor integrante}
 \E{Resuelva \(3y\,\dd x+x\,\dd y=0\), para \(x>0\), mediante un factor integrante que dependa de \(x\). Determine el factor y la familia de soluciones.}
 \end{frame}
 
+\Actividad{73}{solucion}
 \begin{frame}{Solución del ejercicio: factor integrante}
 \[
 M_y=3,\quad N_x=1,\quad r(x)=\frac2x.
@@ -457,6 +488,7 @@ Como \(\Phi_y=x^3+h'(y)=x^3\), tomamos \(h=0\).
 \end{frame}
 
 % Lineales de primer orden: 25 min
+\Actividad{75}{tema}
 \begin{frame}{Ecuaciones lineales de primer orden}
 Una EDO lineal de primer orden tiene la forma
 \[
@@ -471,6 +503,7 @@ Si \(q=0\), se llama \textbf{lineal homogénea}. No confundir esta definición c
 \textbf{Objetivo.} Encontrar un factor que permita reconocer la derivada de un producto e integrar directamente.
 \end{frame}
 
+\Actividad{78}{tema}
 \begin{frame}{Por qué aparece el factor integrante lineal}
 Multipliquemos \(y'+p(x)y=q(x)\) por una función \(\mu(x)\):
 \[
@@ -487,6 +520,7 @@ Si elegimos \(\mu'=p\mu\), el lado izquierdo se convierte en una sola derivada. 
 Así, \(\boxed{(\mu y)'=\mu q}\) es una ecuación que podemos integrar.
 \end{frame}
 
+\Actividad{82}{tema}
 \begin{frame}{Cómo resolver una EDO lineal de primer orden}
 \begin{enumerate}
 \item Escribir la ecuación en forma normal \(y'+p(x)y=q(x)\) e identificar \(p,q\).
@@ -501,6 +535,7 @@ Así, \(\boxed{(\mu y)'=\mu q}\) es una ecuación que podemos integrar.
 Se trabaja en intervalos donde \(p,q\) son continuas. En la próxima clase consolidaremos la fórmula de Leibniz.
 \end{frame}
 
+\Actividad{86}{ejemplo}
 \begin{frame}{Ejemplo: ecuación lineal de primer orden}
 \textbf{Objetivo.} Resolver \(y'+2y=6\) usando el factor integrante lineal.
 \par\medskip
@@ -515,6 +550,7 @@ Se trabaja en intervalos donde \(p,q\) son continuas. En la próxima clase conso
 \textbf{Conclusión.} \(\boxed{y=3+Ce^{-2x},\ C\in\R,\ x\in\R.}\)
 \end{frame}
 
+\Actividad{89}{ejercicio}
 \begin{frame}{Ejercicio: ecuación lineal de primer orden}
 \E{Resuelva el PVI
 \[
@@ -523,6 +559,7 @@ y'+y=x,\qquad y(0)=0.
 Utilice el procedimiento de ecuaciones lineales de primer orden.}
 \end{frame}
 
+\Actividad{97}{solucion}
 \begin{frame}{Solución del ejercicio: ecuación lineal}
 La forma normal tiene \(p=1,\ q=x\); luego \(\mu=e^x\).
 \[
@@ -537,7 +574,8 @@ Al imponer \(y(0)=0\), resulta \(C=1\).
 \textbf{Conclusión.} \(\boxed{y=x-1+e^{-x},\quad x\in\R.}\)
 \end{frame}
 
-\begin{frame}{Cierre — 10 min}
+\Actividad{100}{tema}
+\begin{frame}{Cierre}
 \begin{itemize}
 \item Homogénea: reconocer \(M\,\dd x+N\,\dd y=0\), con \(M,N\) del mismo grado, sustituir \(y=xu\) y separar variables.
 \item Exacta: comparar \(M_y,N_x\) y construir \(\Phi(x,y)=C\).
@@ -547,6 +585,7 @@ Al imponer \(y(0)=0\), resulta \(C=1\).
 ¿Qué métodos podrían aplicarse simultáneamente a \(y'=-2y/x\)?
 \end{frame}
 
+\Actividad{110}{tarea}
 \begin{frame}{Ejercicio propuesto: elegir el método}
 \EjercicioPropuesto{Resuelva, con el método indicado:
 \begin{enumerate}
@@ -556,6 +595,7 @@ Al imponer \(y(0)=0\), resulta \(C=1\).
 \end{enumerate}}
 \end{frame}
 
+\Actividad{110}{ejemplo}
 \begin{frame}{Ejemplo: rectas paralelas}
 \opcional
 \textbf{Objetivo.} Reducir \(y'=(x+y+1)/(2x+2y-3)\) cuando las rectas no se cortan.
@@ -573,10 +613,10 @@ Para los demás tramos, separamos:
 \(\frac23u-\frac59\ln|3u-2|=x+C\), con \(u=x+y\), donde \(2u-3\ne0\).
 \end{frame}
 
-\begin{frame}{Referencia y planificación}
+\Actividad{110}{tema}
+\begin{frame}{Referencia}
 Zill \S \S 2.3–2.5 (pp. 56–76); traslación de expresiones afines: extensión algebraica.
 \par\medskip
-Minutos previstos: 10 + 30 + 35 + 25 + 10 + 10. El último bloque es reserva de seguridad.
 \par\medskip
 Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
 \end{frame}

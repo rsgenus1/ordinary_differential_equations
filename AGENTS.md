@@ -8,3 +8,9 @@
 - Compilar desde la raíz y revisar desbordamientos y páginas. No introducir Frobenius/EDP sin decisión docente: diferencia registrada frente al syllabus.
 
 - Conservar identidad visual de CSInference: estilo original, logo, portada institucional, formato 16:9 de 10 pt, Latin Modern Sans y XeLaTeX. No rediseñar el tema sin indicación docente.
+
+## Convenciones docentes obligatorias
+
+- Ejemplo: problema resuelto y desarrollado por el docente. Ejercicio: problema para resolver durante la clase, con solución posterior cuando corresponda. Ejercicio propuesto: problema para resolver en casa. No usar otras etiquetas para estos tres tipos de actividad.
+- No mostrar la terminología interna «ciclo» ni numerar ciclos en títulos o texto de diapositivas. Usar títulos relativos al contenido o a la actividad concreta. La organización cíclica se mantiene solo para planificación interna.
+- Clasificar EDO por orden (mayor índice de derivación, no exponente) y linealidad, sin introducir grado de una EDO. Esto no elimina el grado de homogeneidad de funciones ni el grado de polinomios característicos. Definir linealidad mediante L[y]=g, con coeficientes dados dependientes solo de x; el coeficiente principal no es idénticamente nulo. La no anulación puntual en todo el intervalo es una hipótesis adicional de regularidad para normalizar o aplicar teoremas.

@@ -9,45 +9,57 @@ Calcule \( (e^{2x})'\), \(\int 2x\,\dd x\) y la derivada implícita de \(x^2+y^2
 Al finalizar: clasificar EDO, verificar soluciones y resolver ecuaciones separables con condiciones iniciales.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Definición y orden (30 min)}
-Una EDO para \(y:I\to\R\) relaciona \(x,y\) y derivadas ordinarias de \(y\):
+\begin{frame}{Ecuación diferencial ordinaria y orden}
+Una ecuación diferencial ordinaria (EDO) es una ecuación que relaciona una función desconocida de una variable independiente con una o más de sus derivadas ordinarias. Para \(y:I\to\R\), puede escribirse como
 \[
-F(x,y,y',\dots,y^{(n)})=0.
+F(x,y,y',\ldots,y^{(n)})=0.
 \]
-El orden es el de la derivada de mayor orden que aparece efectivamente.
+\textbf{Orden.} Es el mayor índice \(n\) de derivación del cual depende efectivamente la ecuación.
 \par\medskip
-El grado, cuando la expresión se presenta como polinomio en las derivadas, es la potencia de la derivada de mayor orden. Si no es polinómica, no se asigna grado sin precisar una reformulación equivalente.
+\textbf{Ejemplo.} \((y'')^3+y=0\) es de orden \(2\), no de orden \(3\): el exponente no determina el orden.
 \end{frame}
 
-\begin{frame}{Clasificación y linealidad}
-Una ecuación lineal de orden \(n\) tiene forma
+\begin{frame}{Ecuaciones diferenciales lineales}
+Una EDO de orden \(n\) es lineal si puede escribirse en la forma
 \[
-\sum_{j=0}^n a_j(x)y^{(j)}=g(x),\quad a_n(x)\ne0.
+L[y](x)=g(x),\qquad
+L[y](x)=\sum_{j=0}^{n} a_j(x)y^{(j)}(x),
+\quad y^{(0)}=y,
 \]
-\[
-xy''+3y'=e^x \quad\text{orden 2, grado 1, lineal;}
-\]
-\[
-(y'')^3+y=0 \quad\text{orden 2, grado 3, no lineal.}
-\]
-Linealidad no significa grado uno: \(yy'+x=0\) tiene grado uno y no es lineal.
+donde \(a_0,\ldots,a_n,g\) son funciones dadas de \(x\) y \(a_n\) no es idénticamente nula en el intervalo considerado.
+\par\medskip
+El operador \(L\) es lineal:
+\(L[\alpha u+\beta v]=\alpha L[u]+\beta L[v]\).
+\par\medskip
+Para escribir la ecuación en forma normal de orden \(n\), se restringe a intervalos donde \(a_n(x)\ne0\). Esta última condición es de regularidad, no de linealidad.
 \end{frame}
 
-\begin{frame}{Clasificar sin resolver}
-\E{Determine orden, grado si está definido y linealidad:
+\begin{frame}{Ejemplo: orden y linealidad}
+\[
+xy''+3y'=e^x \quad\text{orden 2, lineal;}
+\]
+\[
+(y'')^3+y=0 \quad\text{orden 2, no lineal;}
+\]
+\[
+yy'+x=0 \quad\text{orden 1, no lineal.}
+\]
+En la primera ecuación, \(x=0\) es un cero del coeficiente principal, pero la ecuación sigue siendo lineal. En la última, el producto \(yy'\) impide que el operador diferencial sea lineal.
+\end{frame}
+
+\begin{frame}{Ejercicio: orden y linealidad}
+\E{Determine el orden y si cada EDO es lineal:
 \[
 y''+xy=0,\quad (y')^2+x=0,\quad \sin(y')=y.
 \]}
-\medskip
-No eleve al cuadrado una ecuación sin controlar las soluciones adicionales.
 \end{frame}
 
-\begin{frame}{Retroalimentación del ciclo 1}
-\Solu{Primera: orden 2, grado 1, lineal. Segunda: orden 1, grado 2, no lineal. Tercera: orden 1, no lineal y grado no definido en la expresión dada.}
-\Clave{La clasificación depende de cuál sea la función desconocida y de la forma de la ecuación.}
+\begin{frame}{Solución del ejercicio: orden y linealidad}
+\Solu{Primera: orden 2, lineal. Segunda: orden 1, no lineal. Tercera: orden 1, no lineal.}
+\Clave{El orden depende del índice de derivación; la linealidad, de cómo aparecen la función desconocida y sus derivadas.}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Qué significa resolver (25 min)}
+\begin{frame}{Soluciones de una EDO}
 Una solución de orden \(n\) en un intervalo \(I\) es una función \(y\in C^n(I)\) que satisface la ecuación en cada punto de \(I\).
 \par\medskip
 Una familia es general en un intervalo si contiene todas las soluciones consideradas. Una solución particular es un miembro fijado de la familia. Una solución singular, respecto de una familia paramétrica usual, no puede obtenerse fijando sus parámetros. Si la familia no incluye todas las soluciones, no es general en sentido exhaustivo.
@@ -55,7 +67,7 @@ Una familia es general en un intervalo si contiene todas las soluciones consider
 Una relación implícita puede definir localmente una o varias ramas de solución.
 \end{frame}
 
-\begin{frame}{Familias, intervalos y PVI}
+\begin{frame}{Ejemplo: familias, intervalos y PVI}
 Para \(xy'+y=0\), en un intervalo que no contiene cero,
 \[
 (xy)'=0\Rightarrow y=C/x.
@@ -67,21 +79,24 @@ Un PVI de primer orden prescribe \(y(x_0)=y_0\).
 La ecuación original también admite \(y=0\) en todo \(\R\); no todas las expresiones tienen el mismo dominio.
 \end{frame}
 
-\begin{frame}{Una solución no incluida en la familia}
+\begin{frame}{Ejemplo: solución singular}
 Para \((y')^2=4y\), la familia \(y=(x-C)^2\) satisface la ecuación.
 \[
 (y')^2=4(x-C)^2=4y.
 \]
 Pero \(y=0\) es también solución y no es miembro de dicha familia en un intervalo abierto.
+\end{frame}
+
+\begin{frame}{Ejercicio: verificación y condición inicial}
 \E{Verifique si \(y=Ce^{-x}\) resuelve \(y'+y=0\). Determine el miembro con \(y(0)=4\).}
 \end{frame}
 
-\begin{frame}{Retroalimentación del ciclo 2}
+\begin{frame}{Solución del ejercicio: verificación y condición inicial}
 \Solu{\(y'=-Ce^{-x}\), por lo que \(y'+y=0\). La condición inicial fija \(C=4\). El intervalo máximo es \(\R\).}
 Una ecuación puede admitir más soluciones que una familia obtenida por un procedimiento formal.
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Variables separables (35 min)}
+\begin{frame}{Ecuaciones de variables separables}
 \[
 y'=g(x)h(y).
 \]
@@ -92,7 +107,7 @@ H(y)=G(x)+C.
 Antes de dividir, identificar las raíces \(h(c)=0\), pues \(y=c\) son soluciones constantes cuando la ecuación está definida.
 \end{frame}
 
-\begin{frame}{Ejemplo resuelto: PVI separable}
+\begin{frame}{Ejemplo: PVI separable}
 \[
 y'=2xy,\quad y(0)=3.
 \]
@@ -115,13 +130,13 @@ y'=y^2,\quad y(0)=2.
 Intervalo máximo que contiene cero: \((-\infty,1/2)\). La solución constante cero no cumple el PVI.
 \end{frame}
 
-\begin{frame}{Práctica de variables separables}
+\begin{frame}{Ejercicio: variables separables}
 \E{Resuelva \(y'=x(1+y^2)\), \(y(0)=0\). Determine el intervalo máximo.}
 \medskip
 \E{Resuelva \(y'=3(y-1)\). Incluya todas las soluciones constantes.}
 \end{frame}
 
-\begin{frame}{Retroalimentación del ciclo 3}
+\begin{frame}{Solución del ejercicio: variables separables}
 \Solu{\(\arctan y=x^2/2\), de modo que \(y=\tan(x^2/2)\) en \((-\sqrt\pi,\sqrt\pi)\).
 \par\medskip
 En el segundo problema, \(y=1+Ce^{3x}\) en \(\R\), incluido \(C=0\).}
@@ -129,14 +144,14 @@ En el segundo problema, \(y=1+Ce^{3x}\) en \(\R\), incluido \(C=0\).}
 
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
-\item ¿Qué distingue orden, grado y linealidad?
+\item ¿Qué distingue el orden de la linealidad de una EDO?
 \item ¿Por qué una expresión válida no determina por sí sola el intervalo máximo?
 \item ¿Qué se debe verificar antes de dividir por una función de \(y\)?
 \end{itemize}
 \Clave{Resolver significa obtener y verificar funciones en un intervalo, no solo manipular símbolos.}
 \end{frame}
 
-\begin{frame}{Extensión: no unicidad}
+\begin{frame}{Ejemplo: no unicidad}
 \opcional
 Para \(y'=\sqrt{|y|}\), \(y(0)=0\), tanto \(y=0\) como \(y=x^2/4\) para \(x\ge0\) (prolongada por cero para \(x<0\)) resuelven el PVI. La continuidad por sí sola no garantiza unicidad.
 \end{frame}

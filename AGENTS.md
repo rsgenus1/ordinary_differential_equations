@@ -17,3 +17,5 @@
 
 - En la Unidad I, no presuponer notación de operadores diferenciales: usar ecuaciones explícitas. Introducir la notación de operadores gradualmente en la Unidad II, cuando sea necesaria para el polinomio característico y los anuladores.
 - Cada ejemplo debe presentar un objetivo concreto, un enunciado del problema, una explicación de qué se busca, el desarrollo de la resolución y una conclusión que responda al objetivo, con verificación y dominio cuando corresponda. No presentar cálculos aislados sin explicar su propósito. Distribuir en varias diapositivas si hace falta, respetando el tiempo previsto.
+
+- Introducir el problema de valor inicial (PVI) mediante una definición explícita antes de resolverlo. Distinguir resolver una EDO (determinar su conjunto de soluciones en el dominio considerado) de resolver un PVI (satisfacer también los datos iniciales). En la introducción, resolver primero una EDO sin datos iniciales, concluir su familia de soluciones y, solo después de definir PVI, plantear un ejemplo separado con condiciones iniciales. No suponer existencia ni unicidad sin justificación.

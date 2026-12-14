@@ -41,6 +41,7 @@
 
 - [ ] Orden como mayor índice de derivación, no exponente; no clasificar por grado de EDO. Linealidad mediante la ecuación explícita con coeficientes dependientes solo de x, sin operadores en la Unidad I; distinguir regularidad del coeficiente principal de linealidad.
 - [ ] La definición de solución exige un intervalo y la regularidad suficiente; distinguir solución general exhaustiva de familia de soluciones y solución singular.
+- [ ] La EDO sin datos iniciales se resuelve y concluye antes de definir PVI; la definición precede al ejemplo de PVI, que se plantea como problema separado. Revisar que la unicidad no se presuponga y que el dominio de las soluciones se indique.
 - [ ] Verificar el ejemplo de solución singular de (y')²=4y, ramas implícitas y soluciones por tramos del ejemplo de no unicidad.
 - [ ] Verificar separación, soluciones constantes y los intervalos máximos de los PVI, en especial tan(x²/2).
 

@@ -6,7 +6,7 @@
 Calcule \( (e^{2x})'\), \(\int 2x\,\dd x\) y la derivada implícita de \(x^2+y^2=4\). ¿Qué cambia si \(y\) es una función desconocida?
 \medskip
 
-Al finalizar: clasificar EDO, verificar soluciones y resolver ecuaciones separables con condiciones iniciales.
+Al finalizar: clasificar EDO, distinguir sus soluciones de las de un problema de valor inicial y resolver ecuaciones de variables separables.
 \end{frame}
 
 \begin{frame}{Ecuación diferencial ordinaria y orden}
@@ -67,36 +67,65 @@ Una familia es general en un intervalo si contiene todas las soluciones consider
 Una relación implícita puede definir localmente una o varias ramas de solución.
 \end{frame}
 
-\begin{frame}{Ejemplo: familias, intervalos y PVI}
-\textbf{Objetivo.} Encontrar una familia de soluciones, elegir una que cumpla una condición inicial y determinar su intervalo de validez.
+\begin{frame}{Ejemplo: familia de soluciones de una EDO}
+\textbf{Objetivo.} Encontrar todas las soluciones de una EDO en un intervalo que no contiene cero.
 \par\medskip
-\textbf{Problema.} Resolver
+\textbf{Problema.} Resolver la ecuación diferencial
 \[
-xy'+y=0,\qquad y(2)=3.
+xy'+y=0.
 \]
-La ecuación describe una relación entre \(y\) y su tasa de cambio. La condición inicial exige que la gráfica pase por \((2,3)\). Esto es un problema de valor inicial (PVI).
-\par\medskip
 \textbf{Resolución.} Reconocemos la derivada de un producto:
 \[
-(xy)'=xy'+y=0\quad\Rightarrow\quad xy=C.
+(xy)'=xy'+y=0\quad\Rightarrow\quad xy=C,\qquad C\in\R.
 \]
-En un intervalo que no contiene cero, \(y=C/x\).
+Si \(x\ne0\), podemos despejar \(y\).
+\[
+\boxed{y(x)=\frac{C}{x},\quad C\in\R.}
+\]
 \end{frame}
 
-\begin{frame}{Ejemplo: condición inicial e intervalo de validez}
-\textbf{Resolución (continuación).} Usamos \(y(2)=3\):
+\begin{frame}{Ejemplo: soluciones particulares e intervalos}
+\textbf{Verificación.} Para cualquier constante \(C\),
 \[
-\frac C2=3\quad\Rightarrow\quad C=6,\qquad y(x)=\frac6x.
+xy'+y=x\left(-\frac{C}{x^2}\right)+\frac{C}{x}=0
+\qquad(x\ne0).
 \]
-\textbf{Verificación.} Para \(x>0\),
-\[
-xy'+y=x\left(-\frac6{x^2}\right)+\frac6x=0,\qquad y(2)=3.
-\]
-\textbf{Conclusión.} La familia \(C/x\) contiene una única solución del PVI en el intervalo máximo \((0,\infty)\): \(y=6/x\).
+\textbf{Conclusión.} En cada intervalo que no contiene cero, \(y=C/x\) es la familia general de soluciones. Al fijar \(C\), por ejemplo \(C=2\), obtenemos una solución particular \(y=2/x\).
 \par\medskip
-No se puede prolongar esta solución a través de \(0\). En cambio, \(y=0\) satisface la EDO en todo \(\R\), aunque no el PVI.
+Para \(C\ne0\), los intervalos máximos son \((-\infty,0)\) y \((0,\infty)\). La función \(y=0\) sí resuelve la ecuación original en todo \(\R\).
 \end{frame}
 
+\begin{frame}{Problema de valor inicial (PVI)}
+Una EDO por sí sola impone una relación entre una función desconocida y sus derivadas. Resolverla significa determinar sus soluciones en el dominio considerado.
+\par\medskip
+Un \textbf{problema de valor inicial} de primer orden consiste en una EDO junto con una condición que fija el valor de la función en un punto \(x_0\):
+\[
+\begin{cases}
+F(x,y,y')=0,\\
+y(x_0)=y_0.
+\end{cases}
+\]
+Se busca una solución de la EDO, definida en un intervalo que contiene a \(x_0\), que además satisfaga esa condición.
+\par\medskip
+Geométricamente, su gráfica debe pasar por \((x_0,y_0)\). La existencia y la unicidad no están garantizadas para cualquier PVI.
+\end{frame}
+
+\begin{frame}{Ejemplo: resolver un problema de valor inicial}
+\textbf{Objetivo.} Encontrar, entre las soluciones de la EDO anterior, aquella que satisface un dato inicial.
+\par\medskip
+\textbf{Problema.}
+\[
+\begin{cases}
+xy'+y=0,\\
+y(2)=3.
+\end{cases}
+\]
+\textbf{Resolución.} En un intervalo que contiene a \(2\) y no a \(0\), ya sabemos que las soluciones son \(y=C/x\). Imponemos la condición inicial:
+\[
+y(2)=\frac C2=3\quad\Rightarrow\quad C=6.
+\]
+\textbf{Conclusión.} La única solución del PVI en su intervalo máximo es \(y=6/x\), para \(x\in(0,\infty)\). Satisface la EDO y \(y(2)=3\); no se puede prolongar a través de \(0\).
+\end{frame}
 
 \begin{frame}{Ejemplo: solución singular}
 \textbf{Objetivo.} Reconocer que una familia de soluciones puede no contener todas las soluciones de una EDO.
@@ -175,7 +204,8 @@ En el segundo problema, \(y=1+Ce^{3x}\) en \(\R\), incluido \(C=0\).}
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
 \item ¿Qué distingue el orden de la linealidad de una EDO?
-\item ¿Por qué una expresión válida no determina por sí sola el intervalo máximo?
+\item ¿Qué añade un problema de valor inicial a una EDO?
+\item ¿Por qué debemos especificar el intervalo de validez?
 \item ¿Qué se debe verificar antes de dividir por una función de \(y\)?
 \end{itemize}
 \Clave{Resolver significa obtener y verificar funciones en un intervalo, no solo manipular símbolos.}

@@ -1,6 +1,6 @@
 # Checklist de auditoría docente de los Beamer
 
-**Estado inicial:** todos pendientes de revisión por el profesor. Compilación exitosa no equivale a validación matemática.
+**Estado:** clases 01, 02 y 03 aprobadas por el profesor para una clase real; restantes pendientes. Compilación exitosa no equivale a validación matemática.
 
 **Cómo auditar:** abrir el PDF indicado y marcar cada criterio solo si se cumple. Registrar página/frame y corrección en observaciones. Clasificar hallazgos como crítico (error matemático, enunciado irresoluble o contenido obligatorio ausente), mayor (hipótesis incompleta, ejemplo o tiempo inadecuado) o menor (estilo/legibilidad). No aprobar mientras haya críticos o mayores abiertos. Registrar commit/versión auditada. En cada lista, marcar no aplicable en observaciones si corresponde.
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | 01 | [Introducción y variables separables](../material_compilado/presentaciones/c01.pdf) | Aprobada; ajustes de idioma por el docente |
 | 02 | [Homogéneas, exactas y lineales](../material_compilado/presentaciones/c02.pdf) | Aprobada |
-| 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Pendiente |
+| 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Aprobada |
 | 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Pendiente |
 | 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Pendiente |
 | 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Pendiente |
@@ -110,10 +110,10 @@
 
 ### Observaciones
 
-- Commit / fecha:
-- Páginas o frames / hallazgos / correcciones:
+- Commit / fecha: `dff73fd`, 2026-12-14.
+- Aprobación explícita del docente: clase 3 aprobada para una clase real, después del cambio de notación de Leibniz.
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 04 — Reducción de orden y crecimiento
 
@@ -393,3 +393,7 @@
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
 - [ ] Aprobación docente.
+
+## Apuntes en pocas palabras
+
+- Clase 01: [PDF](../material_compilado/apuntes/c01.pdf) y [fuente](../clases/unidad_01/c01/apunte.tex). Pendiente de revisión docente independiente del Beamer.

@@ -1,6 +1,6 @@
 # Ecuaciones Diferenciales
 
-Curso para ingeniería: 18 sesiones, 12 presentaciones Beamer, tres talleres y tres evaluaciones regulares. Material **en revisión docente**, no aprobado todavía.
+Curso para ingeniería: 18 sesiones, 12 presentaciones Beamer, tres talleres y tres evaluaciones regulares. Material **en revisión docente**: presentaciones 01, 02 y 03 aprobadas para uso en clase; las restantes pendientes.
 
 ## Presentaciones
 
@@ -23,6 +23,14 @@ Los PDF se generan con `bash scripts/compilar.sh` desde la raíz. La compilació
 
 Talleres: 5, 11, 17. Evaluaciones regulares: 6, 12, 18. Controles: 3, 9, 14.
 
+## Apuntes en pocas palabras (uso docente)
+
+| Clase | Tema | Fuente | PDF | Estado |
+|---|---|---|---|---|
+| 01 | Introducción y variables separables | [TeX](clases/unidad_01/c01/apunte.tex) | [PDF](material_compilado/apuntes/c01.pdf) | Pendiente de revisión docente |
+
+Compilar los apuntes disponibles con `bash scripts/compilar_apuntes.sh` desde la raíz. Los tiempos de enseñanza se incluyen en estos apuntes, no en las diapositivas estudiantiles.
+
 ## Auditoría y desarrollo
 
 - [Checklist por presentación](planificacion/AUDITORIA_BEAMER.md)
@@ -32,7 +40,7 @@ Talleres: 5, 11, 17. Evaluaciones regulares: 6, 12, 18. Controles: 3, 9, 14.
 
 Requisitos locales: TeX Live con XeLaTeX, Beamer, AMS, Latin Modern, Polyglossia español y TikZ. Ejecutar `bash scripts/compilar.sh`.
 
-El libro de Zill no se incluye en esta repo pública. Los apuntes, talleres, controles, pruebas y ampliación de guías se desarrollarán en etapas separadas.
+El libro de Zill no se incluye en esta repo pública. Los demás apuntes, talleres, controles, pruebas y ampliación de guías se desarrollarán en etapas separadas.
 
 ## Identidad visual
 

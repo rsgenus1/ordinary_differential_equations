@@ -1,8 +1,10 @@
 # Planificación temporal para los apuntes en pocas palabras
 
-Material exclusivo para el profesor. Se integrará en la sección de planificación de cada apunte docente cuando se elaboren los apuntes completos. Los minutos son orientativos, referidos al inicio de la sesión de 120 minutos. Los últimos 10 minutos son reserva. La barra mide únicamente los 110 minutos planificados y queda completa al finalizar estos. Las marcas se mantienen en el código de las presentaciones únicamente para calcular la barra sin cifras ni etiquetas. Las indicaciones de duración de un control se comunican por separado.
+Material exclusivo para el profesor. Integrado en el apunte de C01; se conserva como referencia para elaborar los demás apuntes. Los minutos son orientativos, referidos al inicio de la sesión de 120 minutos. Los últimos 10 minutos son reserva. La barra mide únicamente los 110 minutos planificados y queda completa al finalizar estos. Las marcas se mantienen en el código de las presentaciones únicamente para calcular la barra sin cifras ni etiquetas. Las indicaciones de duración de un control se comunican por separado.
 
 ## Clase 01
+
+Planificación integrada en [el apunte de C01](../material_compilado/apuntes/c01.pdf).
 
 | Minuto de inicio | Actividad |
 |---:|---|

@@ -79,13 +79,13 @@
     \setlength{\AvanceTiempo}{\dimexpr\AnchoTiempo*\MinutoActual/\DuracionClase\relax}
     \setlength{\ReservaTiempo}{\dimexpr\AnchoTiempo*110/\DuracionClase\relax}
     \fill[black!9] (0,0) rectangle (\AnchoTiempo,1.4);
-    \fill[Acento!75] (0,0) rectangle (\AvanceTiempo,1.4);
-    \draw[black!28,line width=.3pt] (\ReservaTiempo,0) -- (\ReservaTiempo,1.4);
+    \fill[Acento!55] (0,0) rectangle (\AvanceTiempo,1.4);
+    
   \end{tikzpicture}%
 }
 \setbeamertemplate{footline}{%
   \begin{beamercolorbox}[wd=\paperwidth,ht=3ex,dp=1.5ex,leftskip=.9cm,rightskip=.9cm]{pie}
-    \insertshorttitle\hfill{\scriptsize\color{black!60}\MinutoActual/\DuracionClase\ min previstos}\hspace{1em}\insertframenumber
+    \insertshorttitle\hfill\insertframenumber
   \end{beamercolorbox}%
   \begin{beamercolorbox}[wd=\paperwidth,ht=2.5pt,dp=2pt,leftskip=.9cm,rightskip=.9cm]{pie}
     \BarraTiempoClase

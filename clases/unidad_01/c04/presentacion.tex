@@ -1,7 +1,9 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 04]{Clase 04: Reducción de orden y modelación}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+\Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos — 10 min}
 En \(y''=3y'\), ¿qué variable falta? ¿Cuántas constantes esperamos en una solución general regular de orden dos?
 \par\medskip
@@ -9,6 +11,7 @@ Hoy: resolver dos casos de reducción de orden, construir modelos de crecimiento
 \end{frame}
 
 % Tiempo previsto: Ausencia de la variable dependiente (30 min)
+\Actividad{10}{tema}
 \begin{frame}{Ausencia de la variable dependiente}
 \[
 y''=F(x,y')\Rightarrow u'=F(x,u),\quad u=y'.
@@ -23,6 +26,7 @@ u=2e^{x^2/2},\qquad y=1+2\int_0^x e^{t^2/2}\,\dd t.
 Esta solución analítica es válida en \(\R\); la integral no es elemental. Es una excepción intencional, no un ejercicio de integración elemental.
 \end{frame}
 
+\Actividad{18}{ejemplo}
 \begin{frame}{Ejemplo: solución elemental}
 \[
 y''=\frac{2}{x}y',\quad y'(1)=3,\quad y(1)=4,\quad x>0.
@@ -34,6 +38,7 @@ y=x^3+3.
 No perder \(u=0\) al separar: produce las soluciones constantes de la EDO sin los datos iniciales.
 \end{frame}
 
+\Actividad{25}{ejercicio}
 \begin{frame}{Ejercicio: ausencia de la variable dependiente}
 \E{Resuelva \(y''=3x^2\), \(y(1)=0,\ y'(1)=2\).}
 \pause
@@ -41,6 +46,7 @@ No perder \(u=0\) al separar: produce las soluciones constantes de la EDO sin lo
 \end{frame}
 
 % Tiempo previsto: Ausencia de la variable independiente (30 min)
+\Actividad{40}{tema}
 \begin{frame}{Ausencia de la variable independiente}
 \[
 y''=F(y,y').
@@ -53,6 +59,7 @@ y''=\frac{\dd u}{\dd y}\frac{\dd y}{\dd x}
 Resuelva para \(u(y)\), luego \(y'=u(y)\). Las soluciones constantes y los puntos de retorno requieren tratamiento separado.
 \end{frame}
 
+\Actividad{48}{ejemplo}
 \begin{frame}{Ejemplo: ecuación autónoma de orden dos}
 \[
 y''=(y')^2,\quad y(0)=0,\quad y'(0)=1.
@@ -67,6 +74,7 @@ y=-\ln(1-x),\quad x<1.
 Las funciones constantes también resuelven la EDO sin esas condiciones.
 \end{frame}
 
+\Actividad{55}{ejercicio}
 \begin{frame}{Ejercicio: ausencia de la variable independiente}
 \E{Resuelva \(y''=2yy'\), \(y(0)=0\), \(y'(0)=1\). Use \(u(y)=y'\).}
 \pause
@@ -74,6 +82,7 @@ Las funciones constantes también resuelven la EDO sin esas condiciones.
 \end{frame}
 
 % Tiempo previsto: Crecimiento y decrecimiento (30 min)
+\Actividad{70}{tema}
 \begin{frame}{Crecimiento y decrecimiento}
 La hipótesis de tasa relativa constante da
 \[
@@ -87,6 +96,7 @@ t_d=\ln 2/k\ (k>0),\quad t_{1/2}=-\ln2/k\ (k<0).
 El modelo exige que la hipótesis de tasa relativa constante sea razonable.
 \end{frame}
 
+\Actividad{77}{ejemplo}
 \begin{frame}{Ejemplo aplicado}
 Una población inicial de 800 unidades aumenta a 1000 en 4 h. Bajo crecimiento exponencial:
 \[
@@ -98,6 +108,7 @@ P(8)=800(5/4)^2=1250.
 Interpretar la predicción como resultado condicionado al modelo.
 \end{frame}
 
+\Actividad{82}{tema}
 \begin{frame}{Comparación gráfica}
 \centering
 \begin{tikzpicture}[x=1.25cm,y=1.0cm]
@@ -113,12 +124,14 @@ Interpretar la predicción como resultado condicionado al modelo.
 Ambos comparten valor inicial, no la tasa de cambio.
 \end{frame}
 
+\Actividad{87}{ejercicio}
 \begin{frame}{Ejercicio: crecimiento y decrecimiento}
 \E{Una sustancia pierde el 20\% de su masa en 3 días. Determine \(k\), la fracción restante a los 9 días y la vida media.}
 \pause
 \Solu{\(k=\ln(0.8)/3\), \(M(9)/M_0=0.8^3=0.512\), vida media \(=-3\ln2/\ln(0.8)\approx9.32\) días.}
 \end{frame}
 
+\Actividad{100}{tema}
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
 \item Si falta \(y\), use \(u(x)=y'\).
@@ -127,6 +140,7 @@ Ambos comparten valor inicial, no la tasa de cambio.
 \end{itemize}
 ¿Una solución no elemental deja de ser solución? ¿Cuándo el crecimiento exponencial sería una mala aproximación?
 \end{frame}
+\Actividad{110}{tema}
 \begin{frame}{Referencia y planificación}
 Zill \S \S 4.10 (pp. 188–192), 3.1 (pp. 85–95); modelos exponenciales.
 \par\medskip

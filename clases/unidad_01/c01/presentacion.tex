@@ -1,7 +1,9 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 01]{Clase 01: Introducción y variables separables}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+\Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos — 10 min}
 Calcule \( (e^{2x})'\), \(\int 2x\,\dd x\) y la derivada implícita de \(x^2+y^2=4\). ¿Qué cambia si \(y\) es una función desconocida?
 \medskip
@@ -9,6 +11,7 @@ Calcule \( (e^{2x})'\), \(\int 2x\,\dd x\) y la derivada implícita de \(x^2+y^2
 Al finalizar: clasificar EDO, distinguir sus soluciones de las de un problema de valor inicial y resolver ecuaciones de variables separables.
 \end{frame}
 
+\Actividad{10}{tema}
 \begin{frame}{Ecuación diferencial ordinaria y orden}
 Una ecuación diferencial ordinaria (EDO) es una ecuación que relaciona una función desconocida de una variable independiente con una o más de sus derivadas ordinarias. Para \(y:I\to\R\), puede escribirse como
 \[
@@ -19,6 +22,7 @@ F(x,y,y',\ldots,y^{(n)})=0.
 \textbf{Ejemplo.} \((y'')^3+y=0\) es de orden \(2\), no de orden \(3\): el exponente no determina el orden.
 \end{frame}
 
+\Actividad{15}{tema}
 \begin{frame}{Ecuaciones diferenciales lineales}
 Una EDO de orden \(n\) es lineal si puede escribirse como
 \[
@@ -33,6 +37,7 @@ Los coeficientes \(a_0,\ldots,a_n\) y el término \(g\) son funciones dadas de \
 \end{itemize}
 \end{frame}
 
+\Actividad{20}{ejemplo}
 \begin{frame}{Ejemplo: orden y linealidad}
 \[
 xy''+3y'=e^x \quad\text{orden 2, lineal;}
@@ -46,6 +51,7 @@ yy'+x=0 \quad\text{orden 1, no lineal.}
 En la primera ecuación, \(x=0\) es un cero del coeficiente principal, pero la ecuación sigue siendo lineal. En la última, el producto \(yy'\) impide que la ecuación sea lineal.
 \end{frame}
 
+\Actividad{23}{ejercicio}
 \begin{frame}{Ejercicio: orden y linealidad}
 \E{Determine el orden y si cada EDO es lineal:
 \[
@@ -53,11 +59,13 @@ y''+xy=0,\quad (y')^2+x=0,\quad \sin(y')=y.
 \]}
 \end{frame}
 
+\Actividad{35}{solucion}
 \begin{frame}{Solución del ejercicio: orden y linealidad}
 \Solu{Primera: orden 2, lineal. Segunda: orden 1, no lineal. Tercera: orden 1, no lineal.}
 \Clave{El orden depende del índice de derivación; la linealidad, de cómo aparecen la función desconocida y sus derivadas.}
 \end{frame}
 
+\Actividad{40}{tema}
 \begin{frame}{Soluciones de una EDO}
 Una solución de orden \(n\) en un intervalo \(I\) es una función \(y\in C^n(I)\) que satisface la ecuación en cada punto de \(I\).
 \par\medskip
@@ -66,6 +74,7 @@ Una familia es general en un intervalo si contiene todas las soluciones consider
 Una relación implícita puede definir localmente una o varias ramas de solución.
 \end{frame}
 
+\Actividad{43}{ejemplo}
 \begin{frame}{Ejemplo: familia de soluciones de una EDO}
 \textbf{Objetivo.} Encontrar todas las soluciones de una EDO en un intervalo que no contiene cero.
 \par\medskip
@@ -83,6 +92,7 @@ Si \(x\ne0\), podemos despejar \(y\).
 \]
 \end{frame}
 
+\Actividad{46}{ejemplo}
 \begin{frame}{Ejemplo: soluciones particulares e intervalos}
 \textbf{Verificación.} Para cualquier constante \(C\),
 \[
@@ -94,6 +104,7 @@ xy'+y=x\left(-\frac{C}{x^2}\right)+\frac{C}{x}=0
 Para \(C\ne0\), los intervalos máximos son \((-\infty,0)\) y \((0,\infty)\). La función \(y=0\) sí resuelve la ecuación original en todo \(\R\).
 \end{frame}
 
+\Actividad{49}{tema}
 \begin{frame}{Problema de valor inicial (PVI)}
 Una EDO por sí sola impone una relación entre una función desconocida y sus derivadas. Resolverla significa determinar sus soluciones en el dominio considerado.
 \par\medskip
@@ -109,6 +120,7 @@ Se busca una solución de la EDO, definida en un intervalo que contiene a \(x_0\
 Geométricamente, su gráfica debe pasar por \((x_0,y_0)\). La existencia y la unicidad no están garantizadas para cualquier PVI.
 \end{frame}
 
+\Actividad{52}{ejemplo}
 \begin{frame}{Ejemplo: resolver un problema de valor inicial}
 \textbf{Objetivo.} Encontrar, entre las soluciones de la EDO anterior, aquella que satisface un dato inicial.
 \par\medskip
@@ -126,6 +138,7 @@ y(2)=\frac C2=3\quad\Rightarrow\quad C=6.
 \textbf{Conclusión.} La única solución del PVI en su intervalo máximo es \(y=6/x\), para \(x\in(0,\infty)\). Satisface la EDO y \(y(2)=3\); no se puede prolongar a través de \(0\).
 \end{frame}
 
+\Actividad{55}{ejemplo}
 \begin{frame}{Ejemplo: solución singular}
 \textbf{Objetivo.} Reconocer que una familia de soluciones puede no contener todas las soluciones de una EDO.
 \par\medskip
@@ -138,15 +151,18 @@ Para \((y')^2=4y\), la familia \(y=(x-C)^2\) satisface la ecuación.
 \textbf{Conclusión.} \(y=0\) también satisface la EDO, pero no pertenece a dicha familia en ningún intervalo abierto; es una solución singular respecto de ella.
 \end{frame}
 
+\Actividad{58}{ejercicio}
 \begin{frame}{Ejercicio: verificación y condición inicial}
 \E{Verifique si \(y=Ce^{-x}\) resuelve \(y'+y=0\). Determine el miembro con \(y(0)=4\).}
 \end{frame}
 
+\Actividad{63}{solucion}
 \begin{frame}{Solución del ejercicio: verificación y condición inicial}
 \Solu{\(y'=-Ce^{-x}\), por lo que \(y'+y=0\). La condición inicial fija \(C=4\). El intervalo máximo es \(\R\).}
 Una ecuación puede admitir más soluciones que una familia obtenida por un procedimiento formal.
 \end{frame}
 
+\Actividad{65}{tema}
 \begin{frame}{Ecuaciones de variables separables}
 Una EDO de primer orden es de variables separables si puede escribirse en la forma
 \[
@@ -165,6 +181,7 @@ g(x)=x,\qquad h(y)=1+y^2.
 En cambio, \(y'=x+y\) no es directamente de variables separables.
 \end{frame}
 
+\Actividad{68}{tema}
 \begin{frame}{Cómo resolver una EDO de variables separables}
 \begin{enumerate}
 \item \textbf{Identificar.} Escribir la ecuación como
@@ -181,6 +198,7 @@ En cambio, \(y'=x+y\) no es directamente de variables separables.
 \end{enumerate}
 \end{frame}
 
+\Actividad{72}{tema}
 \begin{frame}{Cómo obtener las soluciones}
 \begin{enumerate}
 \setcounter{enumi}{4}
@@ -191,6 +209,7 @@ En cambio, \(y'=x+y\) no es directamente de variables separables.
 \Clave{No dividir por una expresión que pueda anularse sin tratar por separado ese caso.}
 \end{frame}
 
+\Actividad{75}{tema}
 \begin{frame}{¿Por qué funciona la separación de variables?}
 En un tramo donde \(h(y)\ne0\), la ecuación implica
 \[
@@ -208,6 +227,7 @@ H(y(x))=G(x)+C.
 Esta es la justificación de la separación y de la integración del paso 4.
 \end{frame}
 
+\Actividad{78}{ejemplo}
 \begin{frame}{Ejemplo: resolver una EDO separable}
 \textbf{Objetivo.} Aplicar el procedimiento completo sin condiciones iniciales.
 \par\medskip
@@ -225,6 +245,7 @@ Esta es la justificación de la separación y de la integración del paso 4.
 \end{enumerate}
 \end{frame}
 
+\Actividad{81}{ejemplo}
 \begin{frame}{Ejemplo: familia general de una EDO separable}
 \textbf{Resolución (continuación).}
 \begin{enumerate}
@@ -243,6 +264,7 @@ y cada miembro está definido en todo \(\R\).
 También es exhaustiva: para cualquier solución, \((e^{-x^2}y)'=0\), por lo que \(e^{-x^2}y\) es constante en su intervalo.
 \end{frame}
 
+\Actividad{84}{ejemplo}
 \begin{frame}{Ejemplo: PVI de variables separables}
 \textbf{Objetivo.} Usar una familia de soluciones para resolver un PVI.
 \par\medskip
@@ -265,6 +287,7 @@ y(0)=C=3.
 
 \end{frame}
 
+\Actividad{87}{ejemplo}
 \begin{frame}{Ejemplo: el intervalo importa}
 \textbf{Objetivo.} Determinar hasta dónde se puede extender la solución de un PVI.
 \par\medskip
@@ -279,18 +302,21 @@ y'=y^2,\quad y(0)=2.
 \textbf{Conclusión.} El intervalo máximo de la solución es \((-\infty,1/2)\), pues diverge al acercarse a \(1/2\). La solución constante cero no cumple el PVI.
 \end{frame}
 
+\Actividad{90}{ejercicio}
 \begin{frame}{Ejercicio: variables separables}
 \E{Resuelva \(y'=x(1+y^2)\), \(y(0)=0\). Determine el intervalo máximo.}
 \medskip
 \E{Resuelva \(y'=3(y-1)\). Incluya todas las soluciones constantes.}
 \end{frame}
 
+\Actividad{97}{solucion}
 \begin{frame}{Solución del ejercicio: variables separables}
 \Solu{\(\arctan y=x^2/2\), de modo que \(y=\tan(x^2/2)\) en \((-\sqrt\pi,\sqrt\pi)\).
 \par\medskip
 En el segundo problema, \(y=1+Ce^{3x}\) en \(\R\), incluido \(C=0\).}
 \end{frame}
 
+\Actividad{100}{tema}
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
 \item ¿Qué distingue el orden de la linealidad de una EDO?
@@ -301,10 +327,12 @@ En el segundo problema, \(y=1+Ce^{3x}\) en \(\R\), incluido \(C=0\).}
 \Clave{Resolver significa determinar las soluciones de la ecuación y sus intervalos de validez.}
 \end{frame}
 
+\Actividad{110}{ejemplo}
 \begin{frame}{Ejemplo: no unicidad}
 \opcional
 Para \(y'=\sqrt{|y|}\), \(y(0)=0\), tanto \(y=0\) como \(y=x^2/4\) para \(x\ge0\) (prolongada por cero para \(x<0\)) resuelven el PVI. La continuidad por sí sola no garantiza unicidad.
 \end{frame}
+\Actividad{110}{tema}
 \begin{frame}{Referencia y planificación}
 Zill, 12.\textordfeminine{} ed. métrica, \S \S 1.1–1.2 (pp. 3–21), 2.2 (pp. 47–55).
 \par\medskip

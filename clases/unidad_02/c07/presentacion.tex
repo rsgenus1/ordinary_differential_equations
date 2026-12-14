@@ -1,7 +1,9 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 07]{Clase 07: Teoría lineal de orden superior y Wronskiano}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+\Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos — 10 min}
 Resuelva \(y''=0\) y describa el conjunto de soluciones. ¿Qué estructura algebraica tiene?
 \par\medskip
@@ -9,6 +11,7 @@ Hoy: interpretar existencia y unicidad, caracterizar la independencia de solucio
 \end{frame}
 
 % Tiempo previsto: EDO lineal de orden superior (30 min)
+\Actividad{10}{tema}
 \begin{frame}{EDO lineal de orden superior}
 \[
 a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y=g(x).
@@ -21,6 +24,7 @@ L[y]=g,\quad L=\sum_{j=0}^n a_j(x)D^j,\quad D=\frac{\dd}{\dd x}.
 \]
 \end{frame}
 
+\Actividad{15}{tema}
 \begin{frame}{Existencia y unicidad para el PVI lineal}
 \begin{block}{Teorema}
 Si \(a_j,g\) son continuas en el intervalo abierto \(I\) y \(a_n\) no se anula allí, dados \(x_0\in I\) y \(b_0,\dots,b_{n-1}\in\R\), existe una única solución en \(I\) de
@@ -31,6 +35,7 @@ L[y]=g,\qquad y^{(j)}(x_0)=b_j\ (0\le j<n).
 No se garantiza una solución en un intervalo que cruza un cero del coeficiente principal.
 \end{frame}
 
+\Actividad{20}{ejemplo}
 \begin{frame}{Ejemplo: intervalo garantizado}
 \[
 (x-2)y''+xy'+y=\cos x,\quad y(0)=1,\ y'(0)=0.
@@ -40,6 +45,7 @@ Tras normalizar, los coeficientes son continuos en \((-\infty,2)\).
 El teorema garantiza existencia y unicidad en dicho intervalo. No afirma que toda solución sea imposible de extender más allá de \(2\).
 \end{frame}
 
+\Actividad{25}{ejercicio}
 \begin{frame}{Ejercicio: edo lineal de orden superior}
 \E{Para \(x(x-1)y''+y'+y=e^x\), \(y(2)=0,\ y'(2)=3\), indique el intervalo máximo garantizado por el teorema. ¿Y si \(x_0=1/2\)?}
 \pause
@@ -47,6 +53,7 @@ El teorema garantiza existencia y unicidad en dicho intervalo. No afirma que tod
 \end{frame}
 
 % Tiempo previsto: Independencia y superposición (30 min)
+\Actividad{40}{tema}
 \begin{frame}{Independencia y superposición}
 \(L\) es lineal:
 \[
@@ -61,6 +68,7 @@ Las funciones \(f_1,\ldots,f_m\) son independientes en \(I\) si
 \]
 \end{frame}
 
+\Actividad{46}{tema}
 \begin{frame}{Dimensión del espacio de soluciones}
 Bajo las hipótesis de existencia y unicidad,
 \[
@@ -77,6 +85,7 @@ Inyectividad: unicidad para datos iniciales cero.
 \]
 \end{frame}
 
+\Actividad{51}{ejemplo}
 \begin{frame}{Ejemplo: una base de soluciones}
 Para \(y''+y=0\), \(\cos x\) y \(\sin x\) son soluciones. Si
 \(A\cos x+B\sin x=0\) para todo \(x\),
@@ -88,6 +97,7 @@ Con \(y(0)=3,\ y'(0)=-2\):
 \(y=3\cos x-2\sin x\).
 \end{frame}
 
+\Actividad{57}{ejercicio}
 \begin{frame}{Ejercicio: independencia y superposición}
 \E{Compruebe que \(1,x,x^2\) forman una base de soluciones de \(y'''=0\). Resuelva el PVI \(y(0)=1,\ y'(0)=2,\ y''(0)=6\).}
 \pause
@@ -95,6 +105,7 @@ Con \(y(0)=3,\ y'(0)=-2\):
 \end{frame}
 
 % Tiempo previsto: Wronskiano (30 min)
+\Actividad{70}{tema}
 \begin{frame}{Wronskiano}
 Para \(f_j\in C^{m-1}(I)\), definimos
 \[
@@ -109,6 +120,7 @@ f_1^{(m-1)}&\cdots&f_m^{(m-1)}
 Si \(W(x_0)\ne0\) en algún punto, las funciones son independientes en \(I\). Una dependencia implicaría dependencia de las columnas en todo punto.
 \end{frame}
 
+\Actividad{76}{tema}
 \begin{frame}{Wronskiano de soluciones de una misma EDO}
 Sean \(y_1,\dots,y_n\) soluciones de una EDO lineal homogénea de orden \(n\) con las hipótesis anteriores.
 \par\medskip
@@ -120,6 +132,7 @@ W(x_0)\ne0\ \text{para todo }x_0\in I.
 La equivalencia requiere las hipótesis de soluciones de la misma EDO regular.
 \end{frame}
 
+\Actividad{82}{ejemplo}
 \begin{frame}{Ejemplo: Wronskiano y sus limitaciones}
 \[
 W(e^{2x},e^{-x})=
@@ -131,12 +144,14 @@ Ambas resuelven \(y''-y'-2y=0\).
 El recíproco general es falso: \(f=x^2\), \(g=x|x|\) son \(C^1\), independientes en \((-1,1)\), pero su Wronskiano es cero en todo punto.
 \end{frame}
 
+\Actividad{87}{ejercicio}
 \begin{frame}{Ejercicio: wronskiano}
 \E{Calcule \(W(e^x,xe^x)\). Verifique que son soluciones de \(y''-2y'+y=0\). ¿Forman una base?}
 \pause
 \Solu{\(W=e^{2x}\), nunca cero. Ambas satisfacen la ecuación por derivación; forman una base. Solución general \(y=(C_1+C_2x)e^x\).}
 \end{frame}
 
+\Actividad{100}{tema}
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
 \item ¿Cuándo es válida la dimensión \(n\)?
@@ -145,6 +160,7 @@ El recíproco general es falso: \(f=x^2\), \(g=x|x|\) son \(C^1\), independiente
 \end{itemize}
 \Clave{Existencia y unicidad conectan los datos iniciales con el espacio de soluciones.}
 \end{frame}
+\Actividad{110}{tema}
 \begin{frame}{Referencia y planificación}
 Zill, 12.ª ed. métrica, \S 4.1, pp. 119–131.
 \par\medskip

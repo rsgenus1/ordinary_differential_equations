@@ -10,7 +10,8 @@ Hoy: completar las propiedades de Laplace, resolver problemas con entradas no su
 Si la clase 14 no alcanzó a introducir la primera traslación, se comienza por ella.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Traslación en \(s\) (30 min, junto con Heaviside)}
+% Tiempo previsto: Traslación en \(s\) (30 min, junto con Heaviside)
+\begin{frame}{Traslación en \(s\)}
 Si \(\Lap\{f(t)\}=F(s)\),
 \[
 \boxed{\Lap\{e^{at}f(t)\}=F(s-a)}
@@ -62,13 +63,14 @@ No confundir \(H(t-a)f(t-a)\) con \(H(t-a)f(t)\).
 En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: traslación en \(s\)}
 \E{Invierta \(e^{-2s}/(s^2+1)\). Escriba en términos de escalones una entrada igual a \(3\) en \(1\le t<4\) y cero fuera.}
 \pause
 \Solu{\(H(t-2)\sin(t-2)\). La entrada es \(3[H(t-1)-H(t-4)]\), cuya transformada es \(3(e^{-s}-e^{-4s})/s\).}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Convolución (30 min)}
+% Tiempo previsto: Convolución (30 min)
+\begin{frame}{Convolución}
 Para funciones localmente integrables con la regularidad suficiente, definimos
 \[
 (f*g)(t)=\int_0^t f(u)g(t-u)\,\dd u.
@@ -96,7 +98,7 @@ El resultado coincide con el método de fracciones parciales.
 El producto puntual de funciones no se transforma, en general, en el producto de sus transformadas.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: convolución}
 \E{Calcule \(\Lap^{-1}\{1/[s(s-1)]\}\) por convolución y compruebe con fracciones parciales.}
 \pause
 \Solu{\((1*e^t)(t)=\int_0^t e^{t-u}\,\dd u=e^t-1\).
@@ -105,7 +107,8 @@ El producto puntual de funciones no se transforma, en general, en el producto de
 \]}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Impulsos y problemas integradores (30 min)}
+% Tiempo previsto: Impulsos y problemas integradores (30 min)
+\begin{frame}{Impulsos y problemas integradores}
 La delta de Dirac \(\delta_a\), \(a>0\), es una distribución, no una función ordinaria infinita en \(a\).
 \[
 \langle\delta_a,\varphi\rangle=\varphi(a)
@@ -147,7 +150,7 @@ La posición es continua, pero \(y'(1^+)-y'(1^-)=1\). El salto produce la delta 
 No se exige que \(y''\) exista clásicamente en el instante del impulso.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: impulsos y problemas integradores}
 \E{Resuelva \(y'+3y=\delta(t-2)\), \(y(0)=0\). Determine el salto de \(y\).}
 \pause
 \Solu{\(Y=e^{-2s}/(s+3)\), por lo tanto

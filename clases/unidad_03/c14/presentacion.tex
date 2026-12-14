@@ -5,7 +5,7 @@
 \begin{frame}{Control 3 — 30 min}
 Evaluación individual de los contenidos acordados para la clase 13. El instrumento se entrega por separado.
 \par\medskip
-Después: 5 min de repaso, 65 min de ciclos, 10 min de cierre y 10 min de reserva.
+Después: 5 min de repaso, 65 min de contenidos y ejercicios, 10 min de cierre y 10 min de reserva.
 \end{frame}
 
 \begin{frame}{Repaso — 5 min}
@@ -14,7 +14,8 @@ Después: 5 min de repaso, 65 min de ciclos, 10 min de cierre y 10 min de reserv
 Hoy: invertir transformadas por reconocimiento y fracciones parciales, y resolver problemas de valor inicial lineales.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Transformada inversa (20 min)}
+% Tiempo previsto: Transformada inversa (20 min)
+\begin{frame}{Transformada inversa}
 Si \(F=\Lap\{f\}\), escribimos \(f=\Lap^{-1}\{F\}\) en la clase de funciones consideradas.
 \par\medskip
 La transformada determina una función continua de orden exponencial de manera única. Para funciones continuas a trozos, la igualdad se entiende en puntos de continuidad (o casi en todas partes).
@@ -24,7 +25,7 @@ La transformada determina una función continua de orden exponencial de manera �
 \]
 \end{frame}
 
-\begin{frame}{Reconocer formas elementales}
+\begin{frame}{Ejemplo: reconocer formas elementales}
 \[
 \Lap^{-1}\left\{\frac{4}{s^3}+\frac{3s}{s^2+9}\right\}
 =2t^2+3\cos3t.
@@ -37,7 +38,7 @@ No confundir \(1/s^n\) con \(t^n\):
 \]
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: transformada inversa}
 \E{Invierta \(F(s)=6/s^4-2/(s+3)+4/(s^2+4)\).}
 \pause
 \Solu{\[
@@ -45,7 +46,8 @@ f(t)=t^3-2e^{-3t}+2\sin2t.
 \]}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Fracciones parciales (25 min)}
+% Tiempo previsto: Fracciones parciales (25 min)
+\begin{frame}{Fracciones parciales}
 Cuando \(F(s)\) es racional propia, factorice el denominador y descomponga antes de aplicar la tabla.
 \[
 \frac{2s+1}{(s+1)(s+2)}
@@ -57,7 +59,7 @@ f(t)=-e^{-t}+3e^{-2t}.
 \]
 \end{frame}
 
-\begin{frame}{Factores repetidos}
+\begin{frame}{Ejemplo: factores repetidos}
 Para un factor \((s+a)^m\), incluya todos los denominadores \((s+a)^j\), \(1\le j\le m\).
 \[
 \frac1{s(s+1)^2}=\frac1s-\frac1{s+1}-\frac1{(s+1)^2}.
@@ -68,7 +70,7 @@ Como \(\Lap\{te^{-t}\}=1/(s+1)^2\), resulta
 La última entrada se obtiene por integración por partes o derivando la transformada de \(e^{-t}\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: fracciones parciales}
 \E{Invierta \(F(s)=1/[s(s+2)]\) y \(G(s)=(s+1)/(s^2+4)\).}
 \pause
 \Solu{\(F=\tfrac12(1/s-1/(s+2))\), por tanto \(f(t)=(1-e^{-2t})/2\).
@@ -76,7 +78,8 @@ La última entrada se obtiene por integración por partes o derivando la transfo
 \(g(t)=\cos2t+\tfrac12\sin2t\).}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Resolver PVI por Laplace (20 min)}
+% Tiempo previsto: Resolver PVI por Laplace (20 min)
+\begin{frame}{Resolver PVI por Laplace}
 Para \(y''+ay'+by=g(t)\) con \(y(0)=y_0,\ y'(0)=v_0\),
 \[
 (s^2+as+b)Y(s)=G(s)+(s+a)y_0+v_0.
@@ -103,7 +106,7 @@ y=2\cos t+3\sin t.
 Verificación: \(y''=-y\), los datos iniciales son \(2,3\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: resolver pvi por laplace}
 \E{Resuelva \(y'+2y=1,\ y(0)=0\) por Laplace.}
 \pause
 \Solu{\((s+2)Y=1/s\).

@@ -8,7 +8,8 @@ Recuerde la serie geométrica: ¿para qué valores de \(x\) converge \(\sum_{n\g
 Hoy: calcular intervalos de convergencia, derivar series, ajustar índices y resolver EDO por recurrencias.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Centro y convergencia (30 min)}
+% Tiempo previsto: Centro y convergencia (30 min)
+\begin{frame}{Centro y convergencia}
 Una serie de potencias centrada en \(a\) tiene forma
 \[
 \sum_{n=0}^\infty c_n(x-a)^n.
@@ -21,7 +22,7 @@ Si \(0<R<\infty\), los extremos \(a-R\) y \(a+R\) se estudian por separado.
 \]
 \end{frame}
 
-\begin{frame}{Cálculo del radio}
+\begin{frame}{Ejemplo: cálculo del radio}
 Si existe el límite de \(|c_{n+1}/c_n|\) (coeficientes no nulos eventualmente), el criterio del cociente determina \(R\).
 \[
 \sum_{n=1}^\infty\frac{(x-2)^n}{n3^n}:
@@ -48,14 +49,15 @@ Entonces \(R=3\). En \(x=5\) aparece la armónica y diverge. En \(x=-1\), la arm
 Los extremos no se deciden solo con el radio.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: centro y convergencia}
 \E{Halle centro, radio e intervalo de
 \(\sum_{n=1}^\infty (x+1)^n/(n^2 2^n)\).}
 \pause
 \Solu{Centro \(-1\), \(R=2\). En ambos extremos hay convergencia absoluta por comparación con \(\sum 1/n^2\). Intervalo \([-3,1]\).}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Derivación e índices (25 min)}
+% Tiempo previsto: Derivación e índices (25 min)
+\begin{frame}{Derivación e índices}
 Dentro del intervalo abierto de convergencia, una serie de potencias define una función analítica y puede derivarse término a término:
 \[
 y=\sum_{n=0}^\infty a_n(x-a)^n,\qquad
@@ -78,7 +80,7 @@ y''=\sum_{n=0}^\infty(n+2)(n+1)a_{n+2}(x-a)^n.
 Si una serie de potencias es cero en un entorno de \(a\), todos sus coeficientes son cero, por unicidad de Taylor.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: derivación e índices}
 \E{Escriba \(xy'\) como serie en potencias de \(x\), si \(y=\sum_{n\ge0}a_nx^n\). Determine el coeficiente de \(x^n\) en \(y''+xy'\).}
 \pause
 \Solu{\(xy'=\sum_{n\ge1}na_nx^n\); el término para \(n=0\) es cero.
@@ -87,7 +89,8 @@ Si una serie de potencias es cero en un entorno de \(a\), todos sus coeficientes
 \]}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Puntos ordinarios y recurrencias (35 min)}
+% Tiempo previsto: Puntos ordinarios y recurrencias (35 min)
+\begin{frame}{Puntos ordinarios y recurrencias}
 Para \(A(x)y''+B(x)y'+C(x)y=0\), un punto ordinario es aquel donde los coeficientes normalizados \(B/A,C/A\) son analíticos en un entorno.
 \par\medskip
 Si \(A,B,C\) son polinomios y \(A(a)\ne0\), \(a\) es ordinario.
@@ -125,11 +128,11 @@ Para \(y(0)=2,\ y'(0)=0\), use \(a_0=2,a_1=0\).
 La recurrencia, con saltos de tres, da convergencia para todo \(x\) por el criterio del cociente en cada subsecuencia.
 \end{frame}
 
-\begin{frame}{Práctica de resolución}
+\begin{frame}{Ejercicio: resolución mediante series}
 \E{Resuelva por series \(y''+4y=0\), \(y(0)=1,\ y'(0)=0\). Obtenga la recurrencia y los primeros cuatro términos no nulos.}
 \end{frame}
 
-\begin{frame}{Retroalimentación}
+\begin{frame}{Solución del ejercicio: resolución mediante series}
 \Solu{\[
 a_{n+2}=-\frac{4a_n}{(n+2)(n+1)},\quad a_0=1,\ a_1=0.
 \]

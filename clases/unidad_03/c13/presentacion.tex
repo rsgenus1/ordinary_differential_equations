@@ -8,7 +8,8 @@ Calcule \(\int_0^b e^{-st}\,\dd t\), para \(s>0\), y determine el límite cuando
 Hoy: definir la transformada, verificar cuándo existe, calcular transformadas elementales y distinguir dos operaciones de derivación.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Definición y existencia (30 min)}
+% Tiempo previsto: Definición y existencia (30 min)
+\begin{frame}{Definición y existencia}
 Para \(f:[0,\infty)\to\R\) localmente integrable, definimos la transformada unilateral
 \[
 \boxed{\Lap\{f\}(s)=F(s)=\int_0^\infty e^{-st}f(t)\,\dd t}
@@ -32,7 +33,7 @@ La estimación en la cola es
 Las condiciones son suficientes, no necesarias.
 \end{frame}
 
-\begin{frame}{Ejemplo desde la definición}
+\begin{frame}{Ejemplo: cálculo desde la definición}
 Para \(f(t)=e^{at}\),
 \[
 F(s)=\lim_{b\to\infty}
@@ -44,7 +45,7 @@ En particular, \(\Lap\{1\}=1/s\) para \(s>0\).
 La fórmula racional fuera de la región de convergencia no representa necesariamente la integral original.
 \end{frame}
 
-\begin{frame}{Linealidad y práctica}
+\begin{frame}{Linealidad y ejercicio}
 Si ambas transformadas existen en un valor de \(s\),
 \[
 \Lap\{\alpha f+\beta g\}=\alpha F+\beta G.
@@ -54,7 +55,8 @@ Si ambas transformadas existen en un valor de \(s\),
 \Solu{\(3/(s-2)-2/s\), para \(s>2\).}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Potencias y funciones trigonométricas (30 min)}
+% Tiempo previsto: Potencias y funciones trigonométricas (30 min)
+\begin{frame}{Potencias y funciones trigonométricas}
 Por integración por partes, para \(s>0\),
 \[
 I_n=\int_0^\infty t^ne^{-st}\,\dd t
@@ -93,7 +95,7 @@ e^{at}&1/(s-a)&s>a\\
 No es una tabla para memorizar sin comprender: cada entrada se obtiene de la integral.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: potencias y funciones trigonométricas}
 \E{Halle la transformada de \(f(t)=2t^3-4\sin(2t)+e^{-t}\) para \(s>0\).}
 \pause
 \Solu{\[
@@ -101,7 +103,8 @@ F(s)=\frac{12}{s^4}-\frac8{s^2+4}+\frac1{s+1}.
 \]}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Derivada de la transformada (30 min)}
+% Tiempo previsto: Derivada de la transformada (30 min)
+\begin{frame}{Derivada de la transformada}
 Bajo las hipótesis de continuidad a trozos y orden exponencial, para \(s>c\), se puede derivar bajo la integral:
 \[
 F'(s)=\int_0^\infty -t e^{-st}f(t)\,\dd t.
@@ -138,7 +141,7 @@ Con regularidad y crecimiento análogos para las derivadas,
 \(\Lap\{f''\}=s^2F-sf(0)-f'(0)\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: derivada de la transformada}
 \E{Determine \(\Lap\{t\cos2t\}\). Si \(y(0)=3\) y \(y'(0)=-1\), exprese \(\Lap\{y''+2y'\}\) en términos de \(Y(s)\).}
 \pause
 \Solu{\((s^2-4)/(s^2+4)^2\).

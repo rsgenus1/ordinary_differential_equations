@@ -5,7 +5,7 @@
 \begin{frame}{Control 2 — 30 min}
 Evaluación individual de las clases 7 y 8. El instrumento se entrega por separado.
 \par\medskip
-Después: 5 min de repaso, 65 min de ciclos y 10 min de cierre, con 10 min de reserva.
+Después: 5 min de repaso, 65 min de contenidos y ejercicios y 10 min de cierre, con 10 min de reserva.
 \end{frame}
 
 \begin{frame}{Repaso y objetivos — 5 min}
@@ -14,7 +14,8 @@ Resuelva \(y''-y=0\). ¿Qué ocurre al aplicar \(D-1\) a \(e^x\)?
 Hoy: descomponer la solución de una EDO no homogénea, elegir un ensayo de solución particular y justificar la resonancia mediante anuladores.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Solución general no homogénea (20 min)}
+% Tiempo previsto: Solución general no homogénea (20 min)
+\begin{frame}{Solución general no homogénea}
 Si \(L[y_p]=g\), entonces
 \[
 L[y-y_p]=0\quad\Longleftrightarrow\quad L[y]=g.
@@ -40,13 +41,14 @@ y=C_1\cos x+C_2\sin x+2x+3.
 \]
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: solución general no homogénea}
 \E{Halle una particular de \(y''-y=4x\) y escriba la general.}
 \pause
 \Solu{\(y_p=-4x\); por tanto \(y=C_1e^x+C_2e^{-x}-4x\). Verificación: \(y_p''-y_p=4x\).}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Ensayos y coeficientes (25 min)}
+% Tiempo previsto: Ensayos y coeficientes (25 min)
+\begin{frame}{Ensayos y coeficientes}
 Para \(P(D)y=g\), se buscan ensayos en espacios invariantes bajo \(D\), asociados a términos polinómico-exponenciales.
 \[
 \begin{array}{c|c}
@@ -74,14 +76,15 @@ y_p''+y_p'=(-A+B)\cos x+(-B-A)\sin x.
 Así \(y_p=-\cos x+\sin x\).
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: ensayos y coeficientes}
 \E{Halle una particular de \(y''-3y'+2y=e^{3x}\).}
 \pause
 \Solu{Ensaye \(Ae^{3x}\). Entonces \(P(3)A=2A=1\); \(y_p=e^{3x}/2\).
 La general añade \(C_1e^x+C_2e^{2x}\).}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Anuladores y resonancia (20 min)}
+% Tiempo previsto: Anuladores y resonancia (20 min)
+\begin{frame}{Anuladores y resonancia}
 Un anulador de \(g\) es un operador \(A(D)\ne0\) con \(A(D)g=0\).
 \[
 D^{m+1}p_m=0,\quad
@@ -102,7 +105,7 @@ El factor \(D^s\) de \(P(D+a)\) elimina polinomios de grado menor que \(s\).
 El ensayo correcto es \(y_p=x^se^{ax}Q_m(x)\). Análogamente para el par complejo \(a\pm ib\). Si no hay raíz coincidente, \(s=0\).
 \end{frame}
 
-\begin{frame}{Ejemplo de resonancia}
+\begin{frame}{Ejemplo: resonancia}
 \[
 y''-2y'+y=e^x,\qquad P(D)=(D-1)^2.
 \]
@@ -116,7 +119,7 @@ y=e^x(C_1+C_2x+x^2/2).
 \]
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: anuladores y resonancia}
 \E{Halle una particular de \(y''+4y=\cos 2x\). Justifique el ensayo.}
 \pause
 \Solu{Las raíces \(\pm2i\) son simples; se necesita multiplicar por \(x\).

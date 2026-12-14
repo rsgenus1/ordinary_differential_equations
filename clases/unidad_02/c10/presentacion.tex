@@ -8,7 +8,8 @@
 Hoy: deducir variación de parámetros y modelar, resolver e interpretar un sistema masa-resorte.
 \end{frame}
 
-\begin{frame}{Ciclo 1 — Variación de parámetros (35 min)}
+% Tiempo previsto: Variación de parámetros (35 min)
+\begin{frame}{Variación de parámetros}
 En \(I\), considere
 \[
 y''+p(x)y'+q(x)y=g(x)
@@ -50,7 +51,7 @@ y_p=\cos x\ln(\cos x)+x\sin x.
 La general añade \(C_1\cos x+C_2\sin x\).
 \end{frame}
 
-\begin{frame}{Verificación de la particular}
+\begin{frame}{Ejemplo: verificación de la solución particular}
 Para \(y_p=\cos x\ln(\cos x)+x\sin x\),
 \[
 y_p'=-\sin x\ln(\cos x)+x\cos x.
@@ -65,14 +66,15 @@ Sumando \(y_p''+y_p\):
 \]
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: variación de parámetros}
 \E{Use variación de parámetros en \(y''=1/x\), \(x>0\), con \(y_1=1,y_2=x\).}
 \pause
 \Solu{\(W=1,\ u_1'=-1,\ u_2'=1/x\).
 Así \(y_p=-x+x\ln x\), y \(y=C_1+C_2x+x\ln x-x\). La segunda derivada es \(1/x\).}
 \end{frame}
 
-\begin{frame}{Ciclo 2 — Modelo masa-resorte (25 min)}
+% Tiempo previsto: Modelo masa-resorte (25 min)
+\begin{frame}{Modelo masa-resorte}
 Sea \(x(t)\) el desplazamiento respecto del equilibrio estático.
 \[
 mx''=-kx-cx'+F(t).
@@ -120,13 +122,14 @@ x(t)=0.1\cos(3t),\qquad T=2\pi/3\ \mathrm{s}.
 El movimiento tiene amplitud \(0.1\) m y frecuencia angular \(3\) rad/s.
 \end{frame}
 
-\begin{frame}{Práctica y retroalimentación}
+\begin{frame}{Ejercicio: modelo masa-resorte}
 \E{Para \(m=1,\ k=4,\ c=0,\ F=0\), \(x(0)=0,\ x'(0)=2\), determine el desplazamiento y la amplitud.}
 \pause
 \Solu{\(x''+4x=0\). Se obtiene \(x(t)=\sin(2t)\) m, amplitud \(1\) m y período \(\pi\) s.}
 \end{frame}
 
-\begin{frame}{Ciclo 3 — Amortiguamiento (30 min)}
+% Tiempo previsto: Amortiguamiento (30 min)
+\begin{frame}{Amortiguamiento}
 Para \(F=0\), el polinomio característico es \(mr^2+cr+k\).
 \[
 \Delta=c^2-4mk.
@@ -155,7 +158,7 @@ Para \(F=0\), el polinomio característico es \(mr^2+cr+k\).
 \(m=1,k=4,x(0)=1,x'(0)=0\); \(c=1,4,5\), respectivamente.
 \end{frame}
 
-\begin{frame}{Ejemplo y práctica}
+\begin{frame}{Ejemplo y ejercicio: amortiguamiento}
 Para \(x''+4x'+4x=0\), \(x(0)=1,\ x'(0)=0\), la raíz es \(-2\) doble:
 \[
 x=(1+2t)e^{-2t}.

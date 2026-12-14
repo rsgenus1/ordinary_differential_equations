@@ -103,7 +103,7 @@
 
 ### Revisión matemática específica
 
-- [ ] Comprobar deducción de la fórmula de Leibniz a partir del factor integrante, primitivas, constante arbitraria y condición inicial.
+- [ ] Comprobar deducción de la fórmula de Leibniz a partir del factor integrante, con integrales indefinidas explícitas en los exponentes, una sola constante arbitraria y condición inicial.
 - [ ] Verificar transformación u=y^(1-n) con dominio real y casos n=0,1 excluidos de la definición habitual; revisar solución cero.
 - [ ] Verificar las soluciones particulares, denominadores e intervalos, y la recuperación de dos constantes en reducción de orden.
 - [ ] Confirmar que el Control 1 dura 30 min y solo evalúa contenidos previamente impartidos.

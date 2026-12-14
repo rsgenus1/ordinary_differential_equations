@@ -35,24 +35,22 @@ Esto nos permitirá obtener directamente la familia general y, si se solicita, r
 
 \Actividad{37}{tema}
 \begin{frame}{Deducción de la fórmula de Leibniz}
-Elegimos una primitiva \(P(x)\) de \(p(x)\), es decir, \(P'=p\).
-El factor integrante es
+Recordemos que el factor integrante de \(y'+p(x)y=q(x)\) es
 \[
-\mu(x)=e^{P(x)}.
+\mu(x)=e^{\int p(x)\,\dd x}.
 \]
 Multiplicando la EDO por \(\mu\) y usando la regla del producto,
 \[
-(e^{P(x)}y)'=e^{P(x)}q(x).
+\left(e^{\int p(x)\,\dd x}y\right)'=e^{\int p(x)\,\dd x}q(x).
 \]
 Integramos respecto de \(x\):
 \[
-e^{P(x)}y=\int e^{P(x)}q(x)\,\dd x+C.
+e^{\int p(x)\,\dd x}y=\int e^{\int p(x)\,\dd x}q(x)\,\dd x+C.
 \]
-Despejamos \(y\):
+Despejando \(y\), obtenemos la \textbf{fórmula de Leibniz}:
 \[
-\boxed{y=e^{-P(x)}\left(\int e^{P(x)}q(x)\,\dd x+C\right).}
+\boxed{y=e^{-\int p(x)\,\dd x}\left(\int e^{\int p(x)\,\dd x}q(x)\,\dd x+C\right).}
 \]
-Esta expresión se conoce aquí como \textbf{fórmula de Leibniz}.
 \end{frame}
 
 \Actividad{40}{tema}
@@ -60,12 +58,12 @@ Esta expresión se conoce aquí como \textbf{fórmula de Leibniz}.
 \begin{enumerate}
 \item \textbf{Normalizar.} Escribir \(y'+p(x)y=q(x)\), dividiendo por el coeficiente de \(y'\) cuando sea necesario.
 \item \textbf{Identificar.} Determinar \(p(x)\) y \(q(x)\).
-\item \textbf{Integrar.} Elegir una primitiva \(P(x)=\int p(x)\,\dd x\).
+\item \textbf{Integrar.} Calcular \(\int p(x)\,\dd x\), sin agregar una constante de integración.
 \item \textbf{Aplicar la fórmula.} Calcular
 \[
-y=e^{-P(x)}\left(\int e^{P(x)}q(x)\,\dd x+C\right).
+y=e^{-\int p(x)\,\dd x}\left(\int e^{\int p(x)\,\dd x}q(x)\,\dd x+C\right).
 \]
-\item \textbf{Concluir.} Expresar la familia de soluciones en el intervalo donde \(p,q\) sean continuas. Si se plantea un PVI, determinar \(C\) con el dato inicial.
+\item \textbf{Concluir.} Expresar la familia en el intervalo donde \(p,q\) sean continuas. Si se plantea un PVI, determinar \(C\) con el dato inicial.
 \end{enumerate}
 \end{frame}
 
@@ -79,7 +77,7 @@ xy'+2y=x^2,\qquad x>0.
 \begin{enumerate}
 \item Dividimos por \(x\): \(y'+\dfrac{2}{x}y=x\).
 \item \(p(x)=2/x,\ q(x)=x\).
-\item \(P(x)=2\ln x\), de modo que \(e^{P(x)}=x^2\).
+\item \(\displaystyle\int\frac{2}{x}\,\dd x=2\ln x\), luego \(e^{2\ln x}=x^2\).
 \item Aplicamos la fórmula:
 \[
 y=x^{-2}\left(\int x^3\,\dd x+C\right)
@@ -123,7 +121,7 @@ A partir de la familia general, determine la solución del PVI con \(y(0)=3\).}
 
 \Actividad{56}{solucion}
 \begin{frame}{Solución del ejercicio: fórmula de Leibniz}
-Identificamos \(p(x)=-2,\ q(x)=e^{2x}\). Entonces \(P(x)=-2x\).
+Identificamos \(p(x)=-2,\ q(x)=e^{2x}\). Entonces \(\int -2\,\dd x=-2x\).
 \[
 y=e^{2x}\left(\int e^{-2x}e^{2x}\,\dd x+C\right)
 =(x+C)e^{2x}.
@@ -215,7 +213,7 @@ Ahora podemos utilizar la fórmula de Leibniz.
 \textbf{Resolución (continuación).}
 \begin{enumerate}
 \setcounter{enumi}{4}
-\item En \(u'-u=-x\), una primitiva del coeficiente de \(u\) es \(P(x)=-x\).
+\item En \(u'-u=-x\), calculamos \(\int -1\,\dd x=-x\).
 \[
 u=e^x\left(\int -xe^{-x}\,\dd x+C\right)
 =x+1+Ce^x.

@@ -1,0 +1,31 @@
+name: Precompilar cambio de notación de Leibniz
+on:
+  push:
+    branches: [revision-c03-leibniz-integrales]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern
+      - name: Compilar y revisar clase 03
+        run: |
+          mkdir -p .build/c03
+          for pass in 1 2; do
+            xelatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory=.build/c03 -jobname=c03 clases/unidad_01/c03/presentacion.tex > ".build/c03/pass-$pass.txt" || { tail -60 ".build/c03/pass-$pass.txt"; exit 1; }
+          done
+          if grep -E 'Overfull|Missing character' .build/c03/c03.log; then exit 1; fi
+          cp .build/c03/c03.pdf material_compilado/presentaciones/c03.pdf
+          echo "Compilado: c03"
+      - name: Publicar precompilado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones/c03.pdf
+          git commit -m "Precompilar clase 03 [skip ci]"
+          git push origin HEAD:revision-c03-leibniz-integrales

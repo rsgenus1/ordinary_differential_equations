@@ -25,185 +25,208 @@ En cambio, \(g(x,y)=x^2+y\) no es homogénea: \(g(tx,ty)=t^2x^2+ty\) y no existe
 \end{frame}
 
 \begin{frame}{Ecuaciones homogéneas de primer orden}
-\textbf{Definición.} Una EDO \(y'=f(x,y)\) es homogénea en este sentido si \(f\) es homogénea de grado cero.
-\par\medskip
-En un semiplano \(x>0\) o \(x<0\), esta condición permite escribirla en la \textbf{forma estándar}
+\textbf{Forma estándar (forma diferencial):}
 \[
-\boxed{y'=F(y/x).}
+\boxed{M(x,y)\,\dd x+N(x,y)\,\dd y=0.}
 \]
-La derivada depende de \(x,y\) únicamente a través de su cociente \(y/x\) (en el dominio correspondiente).
+\textbf{Definición.} Una ecuación en esta forma es homogénea si \(M\) y \(N\) son funciones homogéneas del mismo grado.
 \par\medskip
-\textbf{Ejemplo.} \(y'=2y/x-1\) tiene \(F(u)=2u-1\).
+\textbf{Ejemplo.} \((x-2y)\,\dd x+x\,\dd y=0\) es homogénea: ambos coeficientes tienen grado \(1\).
 \par\medskip
-\(y'=x+y\) no es homogénea en este sentido: su lado derecho tiene grado \(1\), no grado cero.
+En cambio, \(x^2\,\dd x+y\,\dd y=0\) no es homogénea en esta forma: los grados son \(2\) y \(1\).
 \end{frame}
 
 \begin{frame}{Reconocer una homogénea en otra forma}
-No siempre aparece escrita en forma estándar. Puede venir en \textbf{forma diferencial}:
-\[
-M(x,y)\,\dd x+N(x,y)\,\dd y=0.
-\]
-Si \(M,N\) son homogéneas del mismo grado, entonces, donde \(N\ne0\), el cociente \(-M/N\) es homogéneo de grado cero.
+Una EDO no tiene por qué estar escrita inicialmente en forma estándar. Podemos reordenarla para identificar \(M,N\).
 \par\medskip
-\textbf{Ejemplo.} \((x+y)\,\dd x-x\,\dd y=0\).
-Ambos coeficientes son de grado \(1\). Para \(x\ne0\),
+\textbf{Ejemplo.} Consideremos
 \[
-y'=\frac{x+y}{x}=1+\frac yx.
+y'=1+\frac yx,\qquad x\ne0.
 \]
-Así obtenemos la forma estándar con \(F(u)=1+u\).
+Multiplicando por \(x\) y escribiendo \(y'=\dd y/\dd x\), obtenemos
+\[
+-(x+y)\,\dd x+x\,\dd y=0.
+\]
+Los coeficientes son homogéneos de grado \(1\).
+\par\medskip
+La forma \(y'=F(y/x)\) es otra manera de reconocer una homogénea; no la llamaremos forma estándar.
 \end{frame}
 
 \begin{frame}{Cómo resolver una EDO homogénea}
 \begin{enumerate}
-\item \textbf{Identificar.} Escribir la ecuación en forma estándar \(y'=F(y/x)\), en un intervalo donde \(x\ne0\).
-\item \textbf{Sustituir.} Hacer \(u=y/x\), es decir, \(y=xu\). Derivar usando la regla del producto:
+\item \textbf{Identificar.} Escribir \(M\,\dd x+N\,\dd y=0\) y comprobar que \(M,N\) son homogéneas del mismo grado.
+\item \textbf{Sustituir.} En un intervalo donde \(x\ne0\), hacer \(y=xu\), con \(u=u(x)\). Por la regla del producto,
 \[
-y'=u+xu'.
+\dd y=u\,\dd x+x\,\dd u.
 \]
-\item \textbf{Transformar.} Reemplazar \(y'\) y \(y/x\) en la ecuación:
-\[
-u+xu'=F(u)
-\quad\Rightarrow\quad
-u'=\frac{F(u)-u}{x}.
-\]
+\item \textbf{Simplificar.} Reemplazar \(y\) y \(\dd y\) en la ecuación y cancelar el factor común que depende solo de \(x\).
+\item \textbf{Resolver.} La ecuación resultante es de variables separables. Resolverla siguiendo el procedimiento de la clase 1, sin perder las soluciones constantes.
 \end{enumerate}
-\Clave{La nueva ecuación, con incógnita \(u(x)\), es de variables separables.}
 \end{frame}
 
 \begin{frame}{Cómo recuperar la solución original}
 \begin{enumerate}
-\setcounter{enumi}{3}
-\item \textbf{Resolver por separación.} Buscar primero las raíces \(F(c)-c=0\), que dan soluciones \(u=c\). Para los demás tramos, integrar
-\[
-\int\frac{\dd u}{F(u)-u}=\int\frac{\dd x}{x}+C.
-\]
-\item \textbf{Deshacer la sustitución.} Reemplazar \(u=y/x\) o usar \(y=xu\).
-\item \textbf{Concluir.} Incorporar las soluciones \(y=cx\) del paso 4 e indicar los intervalos de validez y las restricciones de la ecuación original.
+\setcounter{enumi}{4}
+\item \textbf{Deshacer la sustitución.} Usar \(u=y/x\) o \(y=xu\).
+\item \textbf{Concluir.} Expresar la familia de soluciones, incluyendo las rectas \(y=cx\) obtenidas de las soluciones constantes \(u=c\), y precisar las restricciones de la ecuación original.
 \end{enumerate}
+\textbf{¿Por qué funciona?} Para \(x>0\), si el grado común es \(k\), entonces \(M(x,xu)=x^kM(1,u)\) y \(N(x,xu)=x^kN(1,u)\).
+Al sustituir y cancelar \(x^k\), queda
+\[
+[M(1,u)+uN(1,u)]\,\dd x+xN(1,u)\,\dd u=0.
+\]
+La dependencia en \(x\) y \(u\) se puede separar en los tramos donde corresponde. Para \(x<0\) se usa el escalamiento positivo \(|x|\).
 \end{frame}
 
 \begin{frame}{Ejemplo: resolver en forma estándar}
-\textbf{Objetivo.} Aplicar la sustitución homogénea a
-\(y'=2y/x-1\), con \(x>0\).
-\par\medskip
+\textbf{Objetivo.} Resolver por sustitución homogénea
+\[
+(x-2y)\,\dd x+x\,\dd y=0,\qquad x>0.
+\]
 \textbf{Resolución.}
 \begin{enumerate}
-\item \(F(u)=2u-1\).
-\item \(y=xu,\quad y'=u+xu'\).
-\item \(u+xu'=2u-1\), luego \(xu'=u-1\).
-\item La solución constante es \(u=1\). Si \(u\ne1\),
+\item \(M=x-2y,\ N=x\): ambas de grado \(1\).
+\item Sustituimos \(y=xu,\ \dd y=u\,\dd x+x\,\dd u\).
+\item Simplificamos:
 \[
-\frac{\dd u}{u-1}=\frac{\dd x}{x}
-\quad\Rightarrow\quad
-\ln|u-1|=\ln x+C_1.
+(x-2xu)\,\dd x+x(u\,\dd x+x\,\dd u)=0,
+\]
+\[
+(1-u)\,\dd x+x\,\dd u=0.
 \]
 \end{enumerate}
 \end{frame}
 
-\begin{frame}{Ejemplo: recuperar la variable \(y\)}
+\begin{frame}{Ejemplo: separar y recuperar \(y\)}
 \textbf{Resolución (continuación).}
 \begin{enumerate}
-\setcounter{enumi}{4}
-\item De \(\ln|u-1|=\ln x+C_1\) obtenemos
-\(u=1+Cx\), con \(C\ne0\). Como \(y=xu\),
+\setcounter{enumi}{3}
+\item \(u=1\) es solución constante. Para \(u\ne1\),
 \[
-y=x+Cx^2.
+\frac{\dd u}{u-1}=\frac{\dd x}{x}
+\Rightarrow \ln|u-1|=\ln x+C_1.
 \]
-\item La solución \(u=1\) corresponde a \(y=x\), incluida al tomar \(C=0\).
+Por tanto, \(u=1+Cx\), con \(C\ne0\).
+\item Volvemos a \(y=xu\): \(y=x+Cx^2\).
+\item La solución constante \(u=1\) da \(y=x\), incluida con \(C=0\).
 \end{enumerate}
-\textbf{Conclusión.} La familia general en \(x>0\) es
-\[
-\boxed{y=x+Cx^2,\qquad C\in\R.}
-\]
+\textbf{Conclusión.} \(\boxed{y=x+Cx^2,\ C\in\R,\ x>0.}\)
 \end{frame}
 
-\begin{frame}{Ejemplo: resolver desde la forma diferencial}
-\textbf{Objetivo.} Llevar la EDO \((x+y)\,\dd x-x\,\dd y=0\) a forma estándar y resolverla para \(x>0\).
-\par\medskip
-\textbf{Resolución.}
-\begin{align*}
-y'&=1+y/x, & F(u)&=1+u,\\
-u+xu'&=1+u, & xu'&=1,\\
-u&=\ln x+C.
-\end{align*}
-No hay raíces de \(F(u)-u=1\).
-\par\medskip
-\textbf{Conclusión.} Al recuperar \(y=xu\),
+\begin{frame}{Ejemplo: otra ecuación en forma estándar}
+\textbf{Objetivo.} Resolver
 \[
-\boxed{y=x(\ln x+C),\qquad C\in\R,\quad x>0.}
+-(xy+y^2)\,\dd x+x^2\,\dd y=0,\qquad x>0.
 \]
+\textbf{Resolución.} Los coeficientes son homogéneos de grado \(2\). Sustituimos \(y=xu,\ \dd y=u\,\dd x+x\,\dd u\):
+\[
+-x^2(u+u^2)\,\dd x+x^2(u\,\dd x+x\,\dd u)=0.
+\]
+Cancelamos \(x^2\): \(x\,\dd u=u^2\,\dd x\). La solución constante es \(u=0\). Si \(u\ne0\),
+\[
+-\frac1u=\ln x+C.
+\]
+\textbf{Conclusión.} \(y=0\) o \(\boxed{y=-x/(\ln x+C)}\), en intervalos donde el denominador no se anula.
+\end{frame}
+
+\begin{frame}{Ejemplo: ecuación en otra forma}
+\textbf{Objetivo.} Llevar \(y'=1+y/x\) a forma estándar y resolverla para \(x>0\).
+\par\medskip
+\textbf{Resolución.} Escribimos
+\[
+-(x+y)\,\dd x+x\,\dd y=0.
+\]
+Con \(y=xu,\ \dd y=u\,\dd x+x\,\dd u\), resulta
+\[
+-x(1+u)\,\dd x+x(u\,\dd x+x\,\dd u)=0
+\Rightarrow x\,\dd u=\dd x.
+\]
+Integramos: \(u=\ln x+C\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=x(\ln x+C),\ C\in\R,\ x>0.}\)
 \end{frame}
 
 \begin{frame}{Ejercicio: ecuaciones en forma estándar}
 \E{Resuelva las siguientes EDO para \(x>0\):
 \[
-\text{a)}\quad y'=2\frac yx+1,
-\qquad
-\text{b)}\quad y'=\frac yx+\left(\frac yx\right)^2.
+\text{a)}\quad -(x+2y)\,\dd x+x\,\dd y=0,
 \]
-Identifique \(F(u)\) y trate por separado las soluciones constantes de la ecuación transformada.}
+\[
+\text{b)}\quad (x^2-xy)\,\dd x+x^2\,\dd y=0.
+\]
+Identifique \(M,N\), su grado común y las posibles soluciones constantes de la ecuación transformada.}
 \end{frame}
 
 \begin{frame}{Solución del ejercicio: ecuaciones homogéneas}
-\textbf{a)} \(u+xu'=2u+1\), luego \(xu'=u+1\).
-La raíz es \(u=-1\); para las demás soluciones,
+\textbf{a)} Grado \(1\). Con \(y=xu\), queda
+\(x\,\dd u=(u+1)\,\dd x\).
+Para \(u\ne-1\), integramos:
 \[
 \ln|u+1|=\ln x+C_1
-\quad\Rightarrow\quad
-\boxed{y=-x+Cx^2,\ C\in\R.}
+\Rightarrow \boxed{y=-x+Cx^2,\ C\in\R.}
 \]
-\textbf{b)} \(xu'=u^2\), con solución \(u=0\). Si \(u\ne0\),
+La solución \(u=-1\) está incluida al tomar \(C=0\).
+\par\medskip
+\textbf{b)} Grado \(2\). La sustitución da
 \[
--\frac1u=\ln x+C
-\quad\Rightarrow\quad
-\boxed{y=-\frac{x}{\ln x+C}.}
+\dd x+x\,\dd u=0\Rightarrow u=-\ln x+C.
 \]
-Esta última vale en cada intervalo donde \(\ln x+C\ne0\); también se tiene la solución \(y=0\).
+No hay solución constante de \(u\). Por tanto,
+\[
+\boxed{y=x(C-\ln x),\ C\in\R,\ x>0.}
+\]
 \end{frame}
 
 \begin{frame}{Ecuaciones reducibles a homogéneas}
 Consideremos una ecuación de la forma
 \[
-y'=\frac{ax+by+c}{dx+ey+f}.
+(ax+by+c)\,\dd x+(dx+ey+f)\,\dd y=0.
 \]
 Los términos constantes pueden impedir la homogeneidad.
 \par\medskip
 \textbf{Procedimiento (rectas que se cortan).}
 \begin{enumerate}
 \item Resolver el sistema \(ax_0+by_0+c=0\), \(dx_0+ey_0+f=0\).
-\item Trasladar el origen: \(X=x-x_0,\ Y=y-y_0\). Como las traslaciones son constantes, \(\dd Y/\dd X=y'\).
-\item La ecuación queda \(\dd Y/\dd X=(aX+bY)/(dX+eY)\). Resolverla como homogénea.
+\item Trasladar el origen: \(X=x-x_0,\ Y=y-y_0\). Entonces \(\dd X=\dd x,\ \dd Y=\dd y\).
+\item Resolver la ecuación homogénea
+\[
+(aX+bY)\,\dd X+(dX+eY)\,\dd Y=0.
+\]
 \item Volver a \(x,y\) usando la traslación original.
 \end{enumerate}
 \end{frame}
 
 \begin{frame}{Ejemplo: trasladar el origen}
-\textbf{Objetivo.} Resolver \(y'=(x+y-3)/(x-y+1)\) mediante una traslación.
+\textbf{Objetivo.} Resolver
+\[
+-(x+y-3)\,\dd x+(x-y+1)\,\dd y=0
+\]
+mediante una traslación.
 \par\medskip
 \textbf{Resolución.} El sistema
 \[
 x_0+y_0-3=0,\qquad x_0-y_0+1=0
 \]
-da \((x_0,y_0)=(1,2)\). Con \(X=x-1,\ Y=y-2\),
+da \((x_0,y_0)=(1,2)\). Con \(X=x-1,\ Y=y-2\), obtenemos
 \[
-\frac{\dd Y}{\dd X}=\frac{X+Y}{X-Y}.
+-(X+Y)\,\dd X+(X-Y)\,\dd Y=0.
 \]
-Ahora, en un intervalo con \(X\ne0\), es homogénea de forma estándar \(Y'=F(Y/X)\), con \(F(u)=(1+u)/(1-u)\).
+Ambos coeficientes son homogéneos de grado \(1\).
 \end{frame}
 
 \begin{frame}{Ejemplo: resolver la ecuación trasladada}
-Hacemos \(Y=Xu\); entonces
+En tramos con \(X\ne0\), hacemos \(Y=Xu\), \(\dd Y=u\,\dd X+X\,\dd u\). Simplificando,
 \[
-Xu'=\frac{1+u^2}{1-u}.
+-(1+u^2)\,\dd X+X(1-u)\,\dd u=0.
 \]
-No hay raíces reales del numerador. Separamos e integramos:
+No hay soluciones constantes de \(u\). Separamos e integramos:
 \[
 \int\frac{1-u}{1+u^2}\,\dd u=\int\frac{\dd X}{X},
 \]
 \[
 \arctan u-\frac12\ln(1+u^2)=\ln|X|+C.
 \]
-\textbf{Conclusión.} Esta relación, con \(u=(y-2)/(x-1)\), define las ramas de solución en los tramos \(x\ne1\), \(x-y+1\ne0\). La recta \(x=1\) no es una gráfica \(y(x)\); pueden existir ramas que crucen ese valor de \(x\), fuera de esta carta de sustitución.
+\textbf{Conclusión.} La relación, con \(u=(y-2)/(x-1)\), define ramas de solución en los tramos \(x\ne1\) y \(x-y+1\ne0\). Pueden existir ramas que crucen \(x=1\), fuera de esta sustitución.
 \end{frame}
 
 % Exactas y factor integrante: 35 min
@@ -516,7 +539,7 @@ Al imponer \(y(0)=0\), resulta \(C=1\).
 
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
-\item Homogénea: reconocer \(y'=F(y/x)\), sustituir \(y=xu\) y separar variables.
+\item Homogénea: reconocer \(M\,\dd x+N\,\dd y=0\), con \(M,N\) del mismo grado, sustituir \(y=xu\) y separar variables.
 \item Exacta: comparar \(M_y,N_x\) y construir \(\Phi(x,y)=C\).
 \item No exacta: buscar un factor integrante que permita resolver por exactitud.
 \item Lineal: escribir la forma normal, calcular el factor integrante e integrar la derivada de un producto.
@@ -527,7 +550,7 @@ Al imponer \(y(0)=0\), resulta \(C=1\).
 \begin{frame}{Ejercicio propuesto: elegir el método}
 \EjercicioPropuesto{Resuelva, con el método indicado:
 \begin{enumerate}
-\item \(y'=3y/x-2\), para \(x>0\), por sustitución homogénea.
+\item \((2x-3y)\,\dd x+x\,\dd y=0\), para \(x>0\), por sustitución homogénea.
 \item \((2x+y)\,\dd x+(x+2y)\,\dd y=0\), por exactitud.
 \item \(y'+2y=x\), por factor integrante lineal.
 \end{enumerate}}

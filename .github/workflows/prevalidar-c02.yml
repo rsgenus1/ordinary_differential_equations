@@ -1,7 +1,7 @@
 name: Compilación previa clase 02
 on:
   push:
-    branches: [revision-c02]
+    branches: [revision-c02-forma]
     paths: ['clases/unidad_01/c02/presentacion.tex', '.github/workflows/prevalidar-c02.yml']
 permissions:
   contents: write
@@ -29,4 +29,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add material_compilado/presentaciones/c02.pdf
           git commit -m "Compilar clase 02 antes de publicación"
-          git push origin HEAD:revision-c02
+          git push origin HEAD:revision-c02-forma

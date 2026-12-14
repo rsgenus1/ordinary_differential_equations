@@ -70,14 +70,17 @@
 }
 % Barra de tiempo previsto, no de número de diapositivas.
 % La división tenue al minuto 110 delimita los 10 minutos de reserva.
+\newlength{\AnchoTiempo}
+\newlength{\AvanceTiempo}
+\newlength{\ReservaTiempo}
 \newcommand{\BarraTiempoClase}{%
   \begin{tikzpicture}[x=1pt,y=1pt,baseline=0pt]
-    \pgfmathsetlengthmacro{\ancho}{\paperwidth-1.8cm}
-    \pgfmathsetlengthmacro{\avance}{\ancho*min(1,max(0,\MinutoActual/\DuracionClase))}
-    \pgfmathsetlengthmacro{\reserva}{\ancho*110/\DuracionClase}
-    \fill[black!9] (0,0) rectangle (\ancho,1.4);
-    \fill[Acento!75] (0,0) rectangle (\avance,1.4);
-    \draw[black!28,line width=.3pt] (\reserva,0) -- (\reserva,1.4);
+    \setlength{\AnchoTiempo}{\dimexpr\paperwidth-1.8cm\relax}
+    \setlength{\AvanceTiempo}{\dimexpr\AnchoTiempo*\MinutoActual/\DuracionClase\relax}
+    \setlength{\ReservaTiempo}{\dimexpr\AnchoTiempo*110/\DuracionClase\relax}
+    \fill[black!9] (0,0) rectangle (\AnchoTiempo,1.4);
+    \fill[Acento!75] (0,0) rectangle (\AvanceTiempo,1.4);
+    \draw[black!28,line width=.3pt] (\ReservaTiempo,0) -- (\ReservaTiempo,1.4);
   \end{tikzpicture}%
 }
 \setbeamertemplate{footline}{%

@@ -1,0 +1,143 @@
+\input{plantillas/beamer/base.tex}
+\title[Clase 09]{Clase 09: Coeficientes indeterminados y anuladores}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Control 2 — 30 min}
+Evaluación individual de las clases 7 y 8. El instrumento se entrega por separado.
+\par\medskip
+Después: 5 min de repaso, 65 min de ciclos y 10 min de cierre, con 10 min de reserva.
+\end{frame}
+
+\begin{frame}{Repaso y objetivos — 5 min}
+Resuelva \(y''-y=0\). ¿Qué ocurre al aplicar \(D-1\) a \(e^x\)?
+\par\medskip
+Hoy: descomponer la solución de una EDO no homogénea, elegir un ensayo de solución particular y justificar la resonancia mediante anuladores.
+\end{frame}
+
+\begin{frame}{Ciclo 1 — Solución general no homogénea (20 min)}
+Si \(L[y_p]=g\), entonces
+\[
+L[y-y_p]=0\quad\Longleftrightarrow\quad L[y]=g.
+\]
+Por consiguiente, bajo las hipótesis regulares,
+\[
+\boxed{y=y_h+y_p,\quad y_h\in\ker L.}
+\]
+El conjunto de soluciones es un espacio afín, no un espacio vectorial cuando \(g\ne0\).
+\par\medskip
+\(y_p\) no es única; la diferencia de dos soluciones particulares es homogénea.
+\end{frame}
+
+\begin{frame}{Ejemplo: término polinómico}
+\[
+y''+y=2x+3.
+\]
+La homogénea da \(y_h=C_1\cos x+C_2\sin x\).
+Ensaye \(y_p=Ax+B\). Entonces \(L[y_p]=Ax+B\).
+\[
+A=2,\quad B=3,\quad
+y=C_1\cos x+C_2\sin x+2x+3.
+\]
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Halle una particular de \(y''-y=4x\) y escriba la general.}
+\Solu{\(y_p=-4x\); por tanto \(y=C_1e^x+C_2e^{-x}-4x\). Verificación: \(y_p''-y_p=4x\).}
+\end{frame}
+
+\begin{frame}{Ciclo 2 — Ensayos y coeficientes (25 min)}
+Para \(P(D)y=g\), se buscan ensayos en espacios invariantes bajo \(D\), asociados a términos polinómico-exponenciales.
+\[
+\begin{array}{c|c}
+g(x)&\text{ensayo sin resonancia}\\ \hline
+p_m(x)&Q_m(x)\\
+e^{ax}p_m(x)&e^{ax}Q_m(x)\\
+e^{ax}\cos bx& e^{ax}(A\cos bx+B\sin bx)
+\end{array}
+\]
+\(Q_m\) contiene todos los coeficientes desconocidos hasta grado \(m\). Para \(p_m\) por seno/coseno, use dos polinomios de grado \(m\).
+\end{frame}
+
+\begin{frame}{Ejemplo: respuesta trigonométrica}
+\[
+y''+y'=2\cos x.
+\]
+Ensaye \(y_p=A\cos x+B\sin x\).
+\[
+y_p''+y_p'=(-A+B)\cos x+(-B-A)\sin x.
+\]
+\[
+-A+B=2,\quad -B-A=0
+\Rightarrow A=-1,\ B=1.
+\]
+Así \(y_p=-\cos x+\sin x\).
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Halle una particular de \(y''-3y'+2y=e^{3x}\).}
+\Solu{Ensaye \(Ae^{3x}\). Entonces \(P(3)A=2A=1\); \(y_p=e^{3x}/2\).
+La general añade \(C_1e^x+C_2e^{2x}\).}
+\end{frame}
+
+\begin{frame}{Ciclo 3 — Anuladores y resonancia (20 min)}
+Un anulador de \(g\) es un operador \(A(D)\ne0\) con \(A(D)g=0\).
+\[
+D^{m+1}p_m=0,\quad
+(D-a)^{m+1}(e^{ax}p_m)=0.
+\]
+Para seno/coseno de frecuencia \(b\), un anulador es \(D^2+b^2\).
+\par\medskip
+Aplicar \(A(D)\) a \(P(D)y=g\) da \(A(D)P(D)y=0\), condición necesaria, no suficiente. Hay que sustituir el ensayo en la ecuación original.
+\end{frame}
+
+\begin{frame}{Por qué multiplicar por \(x^s\)}
+Si \(a\) es raíz de \(P\) de multiplicidad \(s\) y \(g=e^{ax}p_m(x)\), entonces
+\[
+P(D)(e^{ax}v)=e^{ax}P(D+a)v.
+\]
+El factor \(D^s\) de \(P(D+a)\) elimina polinomios de grado menor que \(s\).
+\par\medskip
+El ensayo correcto es \(y_p=x^se^{ax}Q_m(x)\). Análogamente para el par complejo \(a\pm ib\). Si no hay raíz coincidente, \(s=0\).
+\end{frame}
+
+\begin{frame}{Ejemplo de resonancia}
+\[
+y''-2y'+y=e^x,\qquad P(D)=(D-1)^2.
+\]
+\(s=2\): ensaye \(y_p=Ax^2e^x\).
+\[
+(D-1)^2(Ax^2e^x)=2Ae^x.
+\]
+Así \(A=1/2\) y
+\[
+y=e^x(C_1+C_2x+x^2/2).
+\]
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Halle una particular de \(y''+4y=\cos 2x\). Justifique el ensayo.}
+\Solu{Las raíces \(\pm2i\) son simples; se necesita multiplicar por \(x\).
+Para \(y_p=Ax\sin2x\), \(y_p''+4y_p=4A\cos2x\); \(A=1/4\).}
+\end{frame}
+
+\begin{frame}{Cierre — 10 min}
+\begin{itemize}
+\item Resolver la homogénea asociada.
+\item Elegir el espacio de ensayo y corregirlo por multiplicidades.
+\item Sustituir y determinar coeficientes.
+\item Sumar \(y_h+y_p\), verificar y aplicar datos iniciales.
+\end{itemize}
+\Clave{Los anuladores justifican la forma del ensayo; no sustituyen la verificación en la EDO original.}
+\end{frame}
+
+\begin{frame}{Extensión: limitaciones}
+\opcional
+Para \(y''+y=\tan x\) en \((-\pi/2,\pi/2)\), el método de coeficientes indeterminados usual no ofrece un ensayo finito de los tipos anteriores. La próxima clase introduce variación de parámetros.
+\end{frame}
+\begin{frame}{Referencia y planificación}
+Zill, 12.ª ed. métrica, \S \S 4.1.3, 4.4–4.5, pp. 127–131 y 142–158.
+\par\medskip
+Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
+\end{frame}
+\end{document}

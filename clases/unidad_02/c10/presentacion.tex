@@ -1,0 +1,187 @@
+\input{plantillas/beamer/base.tex}
+\title[Clase 10]{Clase 10: Variación de parámetros y masa-resorte}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Repaso y objetivos — 10 min}
+¿Cuándo deja de ser práctico el método de coeficientes indeterminados? ¿Qué información aporta un Wronskiano no nulo?
+\par\medskip
+Hoy: deducir variación de parámetros y modelar, resolver e interpretar un sistema masa-resorte.
+\end{frame}
+
+\begin{frame}{Ciclo 1 — Variación de parámetros (35 min)}
+En \(I\), considere
+\[
+y''+p(x)y'+q(x)y=g(x)
+\]
+con \(p,q,g\) continuas. Sean \(y_1,y_2\) una base de soluciones homogéneas.
+\[
+y_p=u_1(x)y_1(x)+u_2(x)y_2(x).
+\]
+Imponemos \(u_1'y_1+u_2'y_2=0\) para simplificar la primera derivada. Al sustituir en la EDO resulta \(u_1'y_1'+u_2'y_2'=g\).
+\end{frame}
+
+\begin{frame}{Resolver el sistema para los parámetros}
+\[
+\begin{pmatrix}y_1&y_2\\y_1'&y_2'\end{pmatrix}
+\begin{pmatrix}u_1'\\u_2'\end{pmatrix}=
+\begin{pmatrix}0\\g\end{pmatrix}.
+\]
+Como \(W\ne0\) en \(I\),
+\[
+\boxed{u_1'=-\frac{y_2g}{W},\qquad u_2'=\frac{y_1g}{W}.}
+\]
+Integrar en \(I\), elegir constantes cero (se absorben en \(y_h\)).
+\par\medskip
+Si la ecuación original tiene coeficiente principal \(a_2(x)\), primero normalizar y usar \(g/a_2\).
+\end{frame}
+
+\begin{frame}{Ejemplo: fuera de coeficientes indeterminados}
+\[
+y''+y=\sec x,\quad -\pi/2<x<\pi/2.
+\]
+\(y_1=\cos x,\ y_2=\sin x,\ W=1\).
+\[
+u_1'=-\tan x,\quad u_2'=1,
+\quad u_1=\ln(\cos x),\ u_2=x.
+\]
+\[
+y_p=\cos x\ln(\cos x)+x\sin x.
+\]
+La general añade \(C_1\cos x+C_2\sin x\).
+\end{frame}
+
+\begin{frame}{Verificación de la particular}
+Para \(y_p=\cos x\ln(\cos x)+x\sin x\),
+\[
+y_p'=-\sin x\ln(\cos x)+x\cos x.
+\]
+\[
+y_p''=-\cos x\ln(\cos x)
++\frac{\sin^2 x}{\cos x}+\cos x-x\sin x.
+\]
+Sumando \(y_p''+y_p\):
+\[
+\frac{\sin^2 x+\cos^2 x}{\cos x}=\sec x.
+\]
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Use variación de parámetros en \(y''=1/x\), \(x>0\), con \(y_1=1,y_2=x\).}
+\Solu{\(W=1,\ u_1'=-1,\ u_2'=1/x\).
+Así \(y_p=-x+x\ln x\), y \(y=C_1+C_2x+x\ln x-x\). La segunda derivada es \(1/x\).}
+\end{frame}
+
+\begin{frame}{Ciclo 2 — Modelo masa-resorte (25 min)}
+Sea \(x(t)\) el desplazamiento respecto del equilibrio estático.
+\[
+mx''=-kx-cx'+F(t).
+\]
+\[
+\boxed{mx''+cx'+kx=F(t)},\quad m,k>0,\ c\ge0.
+\]
+Sistema ideal: ley de Hooke lineal, amortiguamiento viscoso y masa constante.
+\end{frame}
+
+\begin{frame}{Convención física y unidades}
+\begin{columns}[T]
+\column{.46\textwidth}
+\centering
+\begin{tikzpicture}[scale=.85]
+\draw[very thick] (-1,2.8)--(1.8,2.8);
+\draw[thick,teal] (0,2.8)--(0,2.4)--(-.22,2.25)--(.22,2.05)--(-.22,1.85)--(.22,1.65)--(-.22,1.45)--(0,1.3)--(0,.9);
+\draw[thick] (.8,2.8)--(.8,2.2);
+\draw[thick] (.55,2.2)--(.55,1.4)--(1.05,1.4)--(1.05,2.2);
+\draw[thick] (.8,.9)--(.8,1.8);
+\draw[thick] (.62,1.8)--(.98,1.8);
+\draw[fill=light,thick] (-.45,.2) rectangle (1.25,.9);
+\node at (.4,.55) {\(m\)};
+\draw[->,thick] (1.65,.9)--(1.65,0) node[below]{\(x\)};
+\node at (-.65,1.8){\(k\)};
+\node at (1.35,1.8){\(c\)};
+\end{tikzpicture}
+\column{.54\textwidth}
+\(m\): kg; \(k\): N/m; \(c\): N\,s/m.
+\par\medskip
+\(x(0)\) es desplazamiento y \(x'(0)\) velocidad.
+\par\medskip
+Si \(x\) se mide desde el equilibrio, la gravedad constante ya se ha compensado.
+\end{columns}
+\end{frame}
+
+\begin{frame}{Ejemplo: movimiento libre no amortiguado}
+\(m=2\,\mathrm{kg}\), \(k=18\,\mathrm{N/m}\), \(c=0\), \(F=0\).
+\[
+x''+9x=0,\qquad x(0)=0.1,\ x'(0)=0.
+\]
+\[
+x(t)=0.1\cos(3t),\qquad T=2\pi/3\ \mathrm{s}.
+\]
+El movimiento tiene amplitud \(0.1\) m y frecuencia angular \(3\) rad/s.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Para \(m=1,\ k=4,\ c=0,\ F=0\), \(x(0)=0,\ x'(0)=2\), determine el desplazamiento y la amplitud.}
+\Solu{\(x''+4x=0\). Se obtiene \(x(t)=\sin(2t)\) m, amplitud \(1\) m y período \(\pi\) s.}
+\end{frame}
+
+\begin{frame}{Ciclo 3 — Amortiguamiento (30 min)}
+Para \(F=0\), el polinomio característico es \(mr^2+cr+k\).
+\[
+\Delta=c^2-4mk.
+\]
+\begin{itemize}
+\item \(\Delta>0\): sobreamortiguado; dos raíces reales negativas.
+\item \(\Delta=0\): amortiguamiento crítico; raíz doble negativa.
+\item \(\Delta<0,\ c>0\): subamortiguado; par complejo con parte real negativa.
+\item \(c=0\): oscilación sin amortiguamiento.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Comparar respuestas con los mismos datos}
+\centering
+\begin{tikzpicture}[x=.95cm,y=1.9cm]
+\draw[->] (0,0)--(7,0) node[right]{\(t\)};
+\draw[->] (0,-.5)--(0,1.2) node[above]{\(x\)};
+\draw[teal,thick,domain=0:6.5,samples=80] plot(\x,{exp(-.5*\x)*(cos(deg(sqrt(3.75)*\x))+.5/sqrt(3.75)*sin(deg(sqrt(3.75)*\x)))});
+\draw[navy,thick,domain=0:6.5,samples=80] plot(\x,{exp(-2*\x)*(1+2*\x)});
+\draw[muted,dashed,thick,domain=0:6.5,samples=80] plot(\x,{(4*exp(-\x)-exp(-4*\x))/3});
+\node[teal,anchor=west] at (2.8,-.35) {\scriptsize subamortiguado};
+\node[navy,anchor=west] at (2.8,.36) {\scriptsize crítico};
+\node[muted,anchor=west] at (2.8,.65) {\scriptsize sobreamortiguado};
+\end{tikzpicture}
+\par\small
+\(m=1,k=4,x(0)=1,x'(0)=0\); \(c=1,4,5\), respectivamente.
+\end{frame}
+
+\begin{frame}{Ejemplo y práctica}
+Para \(x''+4x'+4x=0\), \(x(0)=1,\ x'(0)=0\), la raíz es \(-2\) doble:
+\[
+x=(1+2t)e^{-2t}.
+\]
+\E{Clasifique \(x''+2x'+5x=0\), con los mismos datos, y resuelva.}
+\Solu{Raíces \(-1\pm2i\), subamortiguado.
+\(x=e^{-t}(\cos2t+\tfrac12\sin2t)\).}
+\end{frame}
+
+\begin{frame}{Cierre — 10 min}
+\begin{itemize}
+\item Variación de parámetros: normalizar, usar una base, resolver el sistema.
+\item Masa-resorte: plantear el modelo antes de calcular.
+\item Discriminante y raíces describen el régimen dinámico.
+\end{itemize}
+¿Qué diferencia hay entre el desplazamiento y la amplitud?
+\end{frame}
+
+\begin{frame}{Extensión: movimiento forzado}
+\opcional
+Para \(x''+4x=\cos2t\), una solución particular es \(x_p=(t/4)\sin2t\).
+\par\medskip
+La frecuencia de la fuerza coincide con la natural del oscilador ideal sin amortiguamiento: aparece resonancia. El crecimiento ilimitado es una predicción del modelo ideal.
+\end{frame}
+\begin{frame}{Referencia y planificación}
+Zill, 12.ª ed. métrica, \S 4.6, pp. 159–165; \S \S 5.1.1–5.1.3, pp. 197–206.
+\par\medskip
+Minutos previstos: 10 + 35 + 25 + 30 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
+\end{frame}
+\end{document}

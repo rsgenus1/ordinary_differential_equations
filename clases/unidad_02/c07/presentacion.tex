@@ -1,0 +1,148 @@
+\input{plantillas/beamer/base.tex}
+\title[Clase 07]{Clase 07: Teoría lineal de orden superior y Wronskiano}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Repaso y objetivos — 10 min}
+Resuelva \(y''=0\) y describa el conjunto de soluciones. ¿Qué estructura algebraica tiene?
+\par\medskip
+Hoy: interpretar existencia y unicidad, caracterizar la independencia de soluciones y construir una base del espacio de soluciones.
+\end{frame}
+
+\begin{frame}{Ciclo 1 — EDO lineal de orden superior (30 min)}
+\[
+a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y=g(x).
+\]
+Si \(a_n\ne0\) en \(I\), normalizamos dividiendo por \(a_n\).
+\par\medskip
+La ecuación es homogénea si \(g=0\) en \(I\), no si los coeficientes son funciones homogéneas.
+\[
+L[y]=g,\quad L=\sum_{j=0}^n a_j(x)D^j,\quad D=\frac{\dd}{\dd x}.
+\]
+\end{frame}
+
+\begin{frame}{Existencia y unicidad para el PVI lineal}
+\begin{block}{Teorema}
+Si \(a_j,g\) son continuas en el intervalo abierto \(I\) y \(a_n\) no se anula allí, dados \(x_0\in I\) y \(b_0,\dots,b_{n-1}\in\R\), existe una única solución en \(I\) de
+\[
+L[y]=g,\qquad y^{(j)}(x_0)=b_j\ (0\le j<n).
+\]
+\end{block}
+No se garantiza una solución en un intervalo que cruza un cero del coeficiente principal.
+\end{frame}
+
+\begin{frame}{Ejemplo: intervalo garantizado}
+\[
+(x-2)y''+xy'+y=\cos x,\quad y(0)=1,\ y'(0)=0.
+\]
+Tras normalizar, los coeficientes son continuos en \((-\infty,2)\).
+\par\medskip
+El teorema garantiza existencia y unicidad en dicho intervalo. No afirma que toda solución sea imposible de extender más allá de \(2\).
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Para \(x(x-1)y''+y'+y=e^x\), \(y(2)=0,\ y'(2)=3\), indique el intervalo máximo garantizado por el teorema. ¿Y si \(x_0=1/2\)?}
+\Solu{Respectivamente \((1,\infty)\) y \((0,1)\), pues los ceros del coeficiente principal son \(0,1\).}
+\end{frame}
+
+\begin{frame}{Ciclo 2 — Independencia y superposición (30 min)}
+\(L\) es lineal:
+\[
+L[c_1f+c_2h]=c_1L[f]+c_2L[h].
+\]
+Por tanto, \(\ker L\) es un espacio vectorial.
+\par\medskip
+Las funciones \(f_1,\ldots,f_m\) son independientes en \(I\) si
+\[
+\sum_{j=1}^m c_j f_j(x)=0\ \forall x\in I
+\Rightarrow c_1=\cdots=c_m=0.
+\]
+\end{frame}
+
+\begin{frame}{Dimensión del espacio de soluciones}
+Bajo las hipótesis de existencia y unicidad,
+\[
+T:\ker L\to\R^n,\qquad
+y\mapsto(y(x_0),y'(x_0),\dots,y^{(n-1)}(x_0))
+\]
+es un isomorfismo lineal.
+\par\medskip
+Sobreyectividad: existencia para cualquier dato inicial.
+\par
+Inyectividad: unicidad para datos iniciales cero.
+\[
+\boxed{\dim\ker L=n}.
+\]
+\end{frame}
+
+\begin{frame}{Ejemplo: una base de soluciones}
+Para \(y''+y=0\), \(\cos x\) y \(\sin x\) son soluciones. Si
+\(A\cos x+B\sin x=0\) para todo \(x\),
+evaluar en \(0\) y derivar en \(0\) da \(A=B=0\).
+\[
+y=A\cos x+B\sin x.
+\]
+Con \(y(0)=3,\ y'(0)=-2\):
+\(y=3\cos x-2\sin x\).
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Compruebe que \(1,x,x^2\) forman una base de soluciones de \(y'''=0\). Resuelva el PVI \(y(0)=1,\ y'(0)=2,\ y''(0)=6\).}
+\Solu{Las tres terceras derivadas son cero; una combinación polinómica idénticamente nula tiene coeficientes cero. La dimensión es tres, de modo que \(y=1+2x+3x^2\).}
+\end{frame}
+
+\begin{frame}{Ciclo 3 — Wronskiano (30 min)}
+Para \(f_j\in C^{m-1}(I)\), definimos
+\[
+W(f_1,\dots,f_m)(x)=
+\det\begin{pmatrix}
+f_1&\cdots&f_m\\
+f_1'&\cdots&f_m'\\
+\vdots&&\vdots\\
+f_1^{(m-1)}&\cdots&f_m^{(m-1)}
+\end{pmatrix}.
+\]
+Si \(W(x_0)\ne0\) en algún punto, las funciones son independientes en \(I\). Una dependencia implicaría dependencia de las columnas en todo punto.
+\end{frame}
+
+\begin{frame}{Wronskiano de soluciones de una misma EDO}
+Sean \(y_1,\dots,y_n\) soluciones de una EDO lineal homogénea de orden \(n\) con las hipótesis anteriores.
+\par\medskip
+Si \(W(x_0)=0\), existe una combinación no trivial con datos iniciales cero. Por unicidad, esta combinación es idénticamente cero en \(I\).
+\[
+\text{Independencia}\ \Longleftrightarrow\
+W(x_0)\ne0\ \text{para todo }x_0\in I.
+\]
+La equivalencia requiere las hipótesis de soluciones de la misma EDO regular.
+\end{frame}
+
+\begin{frame}{Ejemplo y advertencia}
+\[
+W(e^{2x},e^{-x})=
+\det\begin{pmatrix}e^{2x}&e^{-x}\\2e^{2x}&-e^{-x}\end{pmatrix}
+=-3e^x\ne0.
+\]
+Ambas resuelven \(y''-y'-2y=0\).
+\par\medskip
+El recíproco general es falso: \(f=x^2\), \(g=x|x|\) son \(C^1\), independientes en \((-1,1)\), pero su Wronskiano es cero en todo punto.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Calcule \(W(e^x,xe^x)\). Verifique que son soluciones de \(y''-2y'+y=0\). ¿Forman una base?}
+\Solu{\(W=e^{2x}\), nunca cero. Ambas satisfacen la ecuación por derivación; forman una base. Solución general \(y=(C_1+C_2x)e^x\).}
+\end{frame}
+
+\begin{frame}{Cierre — 10 min}
+\begin{itemize}
+\item ¿Cuándo es válida la dimensión \(n\)?
+\item ¿Por qué un Wronskiano nulo en un punto no basta para funciones arbitrarias?
+\item ¿Qué propiedad permite construir soluciones por combinación lineal?
+\end{itemize}
+\Clave{Existencia y unicidad conectan los datos iniciales con el espacio de soluciones.}
+\end{frame}
+\begin{frame}{Referencia y planificación}
+Zill, 12.ª ed. métrica, \S 4.1, pp. 119–131.
+\par\medskip
+Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
+\end{frame}
+\end{document}

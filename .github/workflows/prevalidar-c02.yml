@@ -1,0 +1,32 @@
+name: Compilación previa clase 02
+on:
+  push:
+    branches: [revision-c02]
+    paths: ['clases/unidad_01/c02/presentacion.tex', '.github/workflows/prevalidar-c02.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern
+      - name: Compilar y revisar clase 02
+        run: |
+          mkdir -p .build/c02
+          for pass in 1 2; do
+            xelatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory=.build/c02 -jobname=c02 clases/unidad_01/c02/presentacion.tex >.build/c02/pass-$pass.txt || { tail -n 70 .build/c02/pass-$pass.txt; exit 1; }
+          done
+          grep -E 'Overfull|Missing character' .build/c02/c02.log && exit 1 || true
+          cp .build/c02/c02.pdf material_compilado/presentaciones/c02.pdf
+          pdfinfo material_compilado/presentaciones/c02.pdf | grep Pages || true
+      - name: Guardar PDF validado en rama de trabajo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones/c02.pdf
+          git commit -m "Compilar clase 02 antes de publicación"
+          git push origin HEAD:revision-c02

@@ -2,175 +2,559 @@
 \title[Clase 02]{Clase 02: Métodos de primer orden}
 \begin{document}
 \begin{frame}\titlepage\end{frame}
+
 \begin{frame}{Repaso y objetivos — 10 min}
-Resuelva mentalmente \(y'=xy\). ¿Dónde se divide por \(y\)? ¿Qué solución podría perderse?
+Resuelva \(y'=xy\) por separación de variables. ¿Qué solución se perdería al dividir por \(y\)?
 \par\medskip
-Hoy: reconocer homogeneidad de funciones, exactitud y linealidad; elegir un método y verificar el resultado.
+Hoy aprenderemos a reconocer y resolver ecuaciones homogéneas, exactas y lineales de primer orden, y a transformar ciertas ecuaciones para poder aplicar esos métodos.
 \end{frame}
 
-% Tiempo previsto: Homogeneidad de funciones (30 min)
-\begin{frame}{Homogeneidad de funciones}
-\(M,N\) son homogéneas del mismo grado \(k\) si
-\[
-M(tx,ty)=t^kM(x,y),\quad N(tx,ty)=t^kN(x,y)
-\]
-para \(t>0\) en un dominio apropiado.
+% Homogeneidad y reducción: 30 min
+\begin{frame}{Funciones homogéneas}
+Sea \(f(x,y)\) una función definida en un dominio estable por escalamiento positivo.
 \par\medskip
-Para \(M\,\dd x+N\,\dd y=0\), donde \(xN\ne0\), la razón \(-M/N\) depende de \(y/x\) en cada semiplano de signo fijo de \(x\).
+\textbf{Definición.} \(f\) es homogénea de grado \(k\) si, para todo \(t>0\),
 \[
-y'=F(y/x),\quad y=xu,\quad xu'=F(u)-u.
+f(tx,ty)=t^k f(x,y).
 \]
-No confundir con una ecuación lineal homogénea, cuyo término independiente es cero.
+\textbf{Ejemplo.} \(f(x,y)=x^2+xy\) es homogénea de grado \(2\), pues
+\[
+f(tx,ty)=t^2x^2+t^2xy=t^2f(x,y).
+\]
+En cambio, \(g(x,y)=x^2+y\) no es homogénea: \(g(tx,ty)=t^2x^2+ty\) y no existe un único exponente \(k\) válido para todos los puntos y \(t>0\).
 \end{frame}
 
-\begin{frame}{Ejemplo: sustitución homogénea}
-\[
-y'=y/x+2,\quad x\ne0.
-\]
-Con \(y=xu\), \(u+xu'=u+2\), luego
-\[
-u=2\ln|x|+C,\quad y=x(2\ln|x|+C).
-\]
-Este ejemplo es también lineal. Los métodos no son categorías excluyentes.
-\end{frame}
-
-\begin{frame}{Ejemplo: ecuación reducible a homogénea}
-\[
-y'=\frac{x+y-3}{x-y+1}.
-\]
-Las rectas se intersectan en \((1,2)\). Sea \(X=x-1\), \(Y=y-2\):
-\[
-\frac{\dd Y}{\dd X}=\frac{X+Y}{X-Y}.
-\]
-Con \(Y=Xu\): \(Xu'=(1+u^2)/(1-u)\).
-\[
-\arctan u-\tfrac12\ln(1+u^2)=\ln|X|+C.
-\]
-Se trabaja donde los denominadores no se anulan.
-\end{frame}
-
-\begin{frame}{Ejercicio: ecuaciones homogéneas}
-\E{Resuelva \(y'=1+y/x\) en \(x>0\).
+\begin{frame}{Ecuaciones homogéneas de primer orden}
+\textbf{Definición.} Una EDO \(y'=f(x,y)\) es homogénea en este sentido si \(f\) es homogénea de grado cero.
 \par\medskip
-Indique una traslación que convierta
-\(y'=(2x+y-4)/(x-y-2)\) en homogénea.}
+En un semiplano \(x>0\) o \(x<0\), esta condición permite escribirla en la \textbf{forma estándar}
+\[
+\boxed{y'=F(y/x).}
+\]
+La derivada depende de \(x,y\) únicamente a través de su cociente \(y/x\) (en el dominio correspondiente).
+\par\medskip
+\textbf{Ejemplo.} \(y'=2y/x-1\) tiene \(F(u)=2u-1\).
+\par\medskip
+\(y'=x+y\) no es homogénea en este sentido: su lado derecho tiene grado \(1\), no grado cero.
+\end{frame}
+
+\begin{frame}{Reconocer una homogénea en otra forma}
+No siempre aparece escrita en forma estándar. Puede venir en \textbf{forma diferencial}:
+\[
+M(x,y)\,\dd x+N(x,y)\,\dd y=0.
+\]
+Si \(M,N\) son homogéneas del mismo grado, entonces, donde \(N\ne0\), el cociente \(-M/N\) es homogéneo de grado cero.
+\par\medskip
+\textbf{Ejemplo.} \((x+y)\,\dd x-x\,\dd y=0\).
+Ambos coeficientes son de grado \(1\). Para \(x\ne0\),
+\[
+y'=\frac{x+y}{x}=1+\frac yx.
+\]
+Así obtenemos la forma estándar con \(F(u)=1+u\).
+\end{frame}
+
+\begin{frame}{Cómo resolver una EDO homogénea}
+\begin{enumerate}
+\item \textbf{Identificar.} Escribir la ecuación en forma estándar \(y'=F(y/x)\), en un intervalo donde \(x\ne0\).
+\item \textbf{Sustituir.} Hacer \(u=y/x\), es decir, \(y=xu\). Derivar usando la regla del producto:
+\[
+y'=u+xu'.
+\]
+\item \textbf{Transformar.} Reemplazar \(y'\) y \(y/x\) en la ecuación:
+\[
+u+xu'=F(u)
+\quad\Rightarrow\quad
+u'=\frac{F(u)-u}{x}.
+\]
+\end{enumerate}
+\Clave{La nueva ecuación, con incógnita \(u(x)\), es de variables separables.}
+\end{frame}
+
+\begin{frame}{Cómo recuperar la solución original}
+\begin{enumerate}
+\setcounter{enumi}{3}
+\item \textbf{Resolver por separación.} Buscar primero las raíces \(F(c)-c=0\), que dan soluciones \(u=c\). Para los demás tramos, integrar
+\[
+\int\frac{\dd u}{F(u)-u}=\int\frac{\dd x}{x}+C.
+\]
+\item \textbf{Deshacer la sustitución.} Reemplazar \(u=y/x\) o usar \(y=xu\).
+\item \textbf{Concluir.} Incorporar las soluciones \(y=cx\) del paso 4 e indicar los intervalos de validez y las restricciones de la ecuación original.
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Ejemplo: resolver en forma estándar}
+\textbf{Objetivo.} Aplicar la sustitución homogénea a
+\(y'=2y/x-1\), con \(x>0\).
+\par\medskip
+\textbf{Resolución.}
+\begin{enumerate}
+\item \(F(u)=2u-1\).
+\item \(y=xu,\quad y'=u+xu'\).
+\item \(u+xu'=2u-1\), luego \(xu'=u-1\).
+\item La solución constante es \(u=1\). Si \(u\ne1\),
+\[
+\frac{\dd u}{u-1}=\frac{\dd x}{x}
+\quad\Rightarrow\quad
+\ln|u-1|=\ln x+C_1.
+\]
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Ejemplo: recuperar la variable \(y\)}
+\textbf{Resolución (continuación).}
+\begin{enumerate}
+\setcounter{enumi}{4}
+\item De \(\ln|u-1|=\ln x+C_1\) obtenemos
+\(u=1+Cx\), con \(C\ne0\). Como \(y=xu\),
+\[
+y=x+Cx^2.
+\]
+\item La solución \(u=1\) corresponde a \(y=x\), incluida al tomar \(C=0\).
+\end{enumerate}
+\textbf{Conclusión.} La familia general en \(x>0\) es
+\[
+\boxed{y=x+Cx^2,\qquad C\in\R.}
+\]
+\end{frame}
+
+\begin{frame}{Ejemplo: resolver desde la forma diferencial}
+\textbf{Objetivo.} Llevar la EDO \((x+y)\,\dd x-x\,\dd y=0\) a forma estándar y resolverla para \(x>0\).
+\par\medskip
+\textbf{Resolución.}
+\begin{align*}
+y'&=1+y/x, & F(u)&=1+u,\\
+u+xu'&=1+u, & xu'&=1,\\
+u&=\ln x+C.
+\end{align*}
+No hay raíces de \(F(u)-u=1\).
+\par\medskip
+\textbf{Conclusión.} Al recuperar \(y=xu\),
+\[
+\boxed{y=x(\ln x+C),\qquad C\in\R,\quad x>0.}
+\]
+\end{frame}
+
+\begin{frame}{Ejercicio: ecuaciones en forma estándar}
+\E{Resuelva las siguientes EDO para \(x>0\):
+\[
+\text{a)}\quad y'=2\frac yx+1,
+\qquad
+\text{b)}\quad y'=\frac yx+\left(\frac yx\right)^2.
+\]
+Identifique \(F(u)\) y trate por separado las soluciones constantes de la ecuación transformada.}
 \end{frame}
 
 \begin{frame}{Solución del ejercicio: ecuaciones homogéneas}
-\Solu{\(y=x(\ln x+C)\). Para el segundo, las rectas se cortan en \((2,0)\); \(X=x-2\), \(Y=y\) da \(Y'=(2X+Y)/(X-Y)\).}
-Si \(F(u)=u\) tiene raíces, comprobar las rectas \(y=ux\) antes de dividir.
-\end{frame}
-
-% Tiempo previsto: Exactitud (35 min)
-\begin{frame}{Exactitud}
-En un dominio abierto, una forma \(M\,\dd x+N\,\dd y\) es exacta si existe \(\Phi\) con \(\Phi_x=M,\ \Phi_y=N\).
+\textbf{a)} \(u+xu'=2u+1\), luego \(xu'=u+1\).
+La raíz es \(u=-1\); para las demás soluciones,
 \[
-\dd\Phi=M\,\dd x+N\,\dd y.
+\ln|u+1|=\ln x+C_1
+\quad\Rightarrow\quad
+\boxed{y=-x+Cx^2,\ C\in\R.}
 \]
-Si \(M,N\in C^1\), exactitud implica \(M_y=N_x\). La igualdad es suficiente en un rectángulo o dominio simplemente conexo abierto.
-\par\medskip
-Las curvas solución satisfacen \(\Phi(x,y)=C\); para una rama \(y(x)\) basta localmente \(\Phi_y\ne0\).
+\textbf{b)} \(xu'=u^2\), con solución \(u=0\). Si \(u\ne0\),
+\[
+-\frac1u=\ln x+C
+\quad\Rightarrow\quad
+\boxed{y=-\frac{x}{\ln x+C}.}
+\]
+Esta última vale en cada intervalo donde \(\ln x+C\ne0\); también se tiene la solución \(y=0\).
 \end{frame}
 
-\begin{frame}{Ejemplo: construir el potencial}
+\begin{frame}{Ecuaciones reducibles a homogéneas}
+Consideremos una ecuación de la forma
+\[
+y'=\frac{ax+by+c}{dx+ey+f}.
+\]
+Los términos constantes pueden impedir la homogeneidad.
+\par\medskip
+\textbf{Procedimiento (rectas que se cortan).}
+\begin{enumerate}
+\item Resolver el sistema \(ax_0+by_0+c=0\), \(dx_0+ey_0+f=0\).
+\item Trasladar el origen: \(X=x-x_0,\ Y=y-y_0\). Como las traslaciones son constantes, \(\dd Y/\dd X=y'\).
+\item La ecuación queda \(\dd Y/\dd X=(aX+bY)/(dX+eY)\). Resolverla como homogénea.
+\item Volver a \(x,y\) usando la traslación original.
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Ejemplo: trasladar el origen}
+\textbf{Objetivo.} Resolver \(y'=(x+y-3)/(x-y+1)\) mediante una traslación.
+\par\medskip
+\textbf{Resolución.} El sistema
+\[
+x_0+y_0-3=0,\qquad x_0-y_0+1=0
+\]
+da \((x_0,y_0)=(1,2)\). Con \(X=x-1,\ Y=y-2\),
+\[
+\frac{\dd Y}{\dd X}=\frac{X+Y}{X-Y}.
+\]
+Ahora, en un intervalo con \(X\ne0\), es homogénea de forma estándar \(Y'=F(Y/X)\), con \(F(u)=(1+u)/(1-u)\).
+\end{frame}
+
+\begin{frame}{Ejemplo: resolver la ecuación trasladada}
+Hacemos \(Y=Xu\); entonces
+\[
+Xu'=\frac{1+u^2}{1-u}.
+\]
+No hay raíces reales del numerador. Separamos e integramos:
+\[
+\int\frac{1-u}{1+u^2}\,\dd u=\int\frac{\dd X}{X},
+\]
+\[
+\arctan u-\frac12\ln(1+u^2)=\ln|X|+C.
+\]
+\textbf{Conclusión.} Esta relación, con \(u=(y-2)/(x-1)\), define las ramas de solución en los tramos \(x\ne1\), \(x-y+1\ne0\). La recta \(x=1\) no es una gráfica \(y(x)\); pueden existir ramas que crucen ese valor de \(x\), fuera de esta carta de sustitución.
+\end{frame}
+
+% Exactas y factor integrante: 35 min
+\begin{frame}{Ecuaciones exactas}
+Consideremos la forma diferencial
+\[
+M(x,y)\,\dd x+N(x,y)\,\dd y=0.
+\]
+\textbf{Definición.} Es exacta si existe una función \(\Phi(x,y)\) tal que
+\[
+\Phi_x=M,\qquad \Phi_y=N,
+\]
+donde los subíndices indican derivadas parciales.
+\par\medskip
+Por la regla de la cadena, a lo largo de \(y(x)\),
+\[
+\frac{\dd}{\dd x}\Phi(x,y(x))=M+Ny'=0.
+\]
+Por tanto, las curvas de solución satisfacen
+\(\boxed{\Phi(x,y)=C.}\)
+\end{frame}
+
+\begin{frame}{Cómo reconocer una ecuación exacta}
+\textbf{Criterio.} Si \(M,N\) tienen derivadas parciales continuas, la exactitud implica
+\[
+\boxed{M_y=N_x.}
+\]
+En un rectángulo abierto (o, más generalmente, un dominio abierto simplemente conexo), esta condición también es suficiente.
+\par\medskip
+\textbf{¿Por qué?} Si \(\Phi_x=M,\ \Phi_y=N\), entonces
+\[
+M_y=\Phi_{xy}=\Phi_{yx}=N_x.
+\]
+\textbf{Ejemplo.} \(M=2xy+1,\ N=x^2+2y\) cumplen \(M_y=N_x=2x\). En cambio, \(M=2y,\ N=x\) no cumplen el criterio: \(M_y=2\ne1=N_x\).
+\end{frame}
+
+\begin{frame}{Cómo resolver una ecuación exacta}
+\begin{enumerate}
+\item \textbf{Identificar} \(M,N\) y comparar \(M_y\) con \(N_x\).
+\item \textbf{Integrar \(M\) respecto de \(x\)} manteniendo \(y\) fijo:
+\[
+\Phi(x,y)=\int M(x,y)\,\dd x+h(y).
+\]
+\item \textbf{Determinar \(h\).} Derivar la expresión obtenida respecto de \(y\) e igualarla a \(N(x,y)\). Despejar \(h'(y)\) e integrar respecto de \(y\).
+\item \textbf{Concluir.} Sustituir \(h(y)\) en \(\Phi\) y escribir \(\Phi(x,y)=C\). Despejar \(y\) solo si es conveniente y precisar las ramas válidas.
+\end{enumerate}
+También se puede comenzar integrando \(N\) respecto de \(y\).
+\end{frame}
+
+\begin{frame}{Ejemplo: construir una función potencial}
+\textbf{Objetivo.} Resolver
 \[
 (2xy+1)\,\dd x+(x^2+2y)\,\dd y=0.
 \]
-\(M_y=2x=N_x\).
+\textbf{Resolución.}
+\begin{enumerate}
+\item \(M_y=2x=N_x\): es exacta.
+\item Integrar \(M\) respecto de \(x\):
 \[
-\Phi=x^2y+x+h(y),\quad h'(y)=2y.
+\Phi=x^2y+x+h(y).
 \]
+\item Derivar respecto de \(y\) e igualar a \(N\):
 \[
-\boxed{x^2y+x+y^2=C}.
+x^2+h'(y)=x^2+2y
+\Rightarrow h'(y)=2y
+\Rightarrow h(y)=y^2.
 \]
-Diferenciar la relación recupera la ecuación.
+\end{enumerate}
+\textbf{Conclusión.} \(\boxed{x^2y+x+y^2=C}\).
+Se consideran las ramas que definen una función \(y(x)\).
 \end{frame}
 
-\begin{frame}{Factor integrante de una forma no exacta}
-Buscamos \(\mu\ne0\) tal que \(\mu M\,\dd x+\mu N\,\dd y\) sea exacta.
+\begin{frame}{Ejercicio: ecuación exacta}
+\E{Resuelva por el método de ecuaciones exactas
 \[
-\frac{\mu'(x)}{\mu(x)}=\frac{M_y-N_x}{N}
+(y+2x)\,\dd x+(x+3y^2)\,\dd y=0.
 \]
-si el lado derecho depende solo de \(x\), donde \(N\ne0\).
-\[
-\frac{\mu'(y)}{\mu(y)}=\frac{N_x-M_y}{M}
-\]
-si depende solo de \(y\), donde \(M\ne0\).
-La no exactitud no garantiza un factor de una sola variable.
+Determine la función potencial y escriba la solución implícita.}
 \end{frame}
 
-\begin{frame}{Ejemplo: factor integrante}
+\begin{frame}{Solución del ejercicio: ecuación exacta}
 \[
-2y\,\dd x+x\,\dd y=0,\quad x>0.
+M_y=1=N_x.
 \]
+Integramos \(M\) respecto de \(x\):
 \[
-\frac{M_y-N_x}{N}=\frac{2-1}{x}=\frac1x.
+\Phi=xy+x^2+h(y).
 \]
-Tomamos \(\mu=x\):
+Al derivar respecto de \(y\) e igualar a \(N\),
 \[
-2xy\,\dd x+x^2\,\dd y=\dd(x^2y)=0.
+x+h'(y)=x+3y^2\quad\Rightarrow\quad h(y)=y^3.
 \]
-Así \(y=C/x^2\).
+\textbf{Conclusión.} \(\boxed{xy+x^2+y^3=C}\), considerando las ramas admisibles.
 \end{frame}
 
-\begin{frame}{Ejercicio: exactitud y factor integrante}
-\E{Halle el potencial de \((y+2x)\,\dd x+(x+3y^2)\,\dd y=0\). Luego resuelva \(3y\,\dd x+x\,\dd y=0\) para \(x>0\) por factor integrante.}
-\pause
-\Solu{\(\Phi=xy+x^2+y^3\). En la segunda, \((M_y-N_x)/N=2/x\), \(\mu=x^2\) y \(x^3y=C\).}
-\end{frame}
-
-% Tiempo previsto: Ecuación lineal de primer orden (25 min)
-\begin{frame}{Ecuación lineal de primer orden}
+\begin{frame}{¿Para qué sirve un factor integrante?}
+\textbf{Problema.} Consideremos
 \[
-a(x)y'+b(x)y=c(x),\quad a(x)\ne0.
+2y\,\dd x+x\,\dd y=0,\qquad x>0.
 \]
-Forma normal: \(y'+p(x)y=q(x)\).
-\[
-(\mu y)'=\mu y'+\mu' y=\mu q
-\quad\text{si}\quad \mu'=p\mu.
-\]
-Con \(p\) continua, \(\mu=\exp(\int p\,\dd x)>0\).
+No es exacta, pues \(M_y=2\) y \(N_x=1\). Por tanto, no podemos aplicar directamente el método anterior.
 \par\medskip
-La fórmula completa y su deducción se consolidarán en la próxima clase.
+Si multiplicamos toda la ecuación por \(x\), obtenemos
+\[
+2xy\,\dd x+x^2\,\dd y=0.
+\]
+Ahora las derivadas parciales coinciden: \(2x=2x\).
+La ecuación es exacta y podemos resolverla con el método conocido.
+\par\medskip
+Como \(x>0\), multiplicar por \(x\) no cambia las soluciones.
 \end{frame}
 
-\begin{frame}{Ejemplo lineal}
+\begin{frame}{Factor integrante: definición y propósito}
+Un \textbf{factor integrante} es una función \(\mu(x,y)\) que no se anula en el dominio considerado y que convierte
 \[
-y'+2y=6.
+M\,\dd x+N\,\dd y=0
 \]
-Multiplicar por \(e^{2x}\):
+en una ecuación exacta:
 \[
-(e^{2x}y)'=6e^{2x},\quad e^{2x}y=3e^{2x}+C.
+(\mu M)\,\dd x+(\mu N)\,\dd y=0.
+\]
+\textbf{Objetivo.} Transformar una ecuación no exacta en otra equivalente que sí podamos resolver por exactitud.
+\par\medskip
+¿Cómo encontrar \(\mu\)? Estudiaremos dos casos sencillos: factores que dependen solo de \(x\) o solo de \(y\).
+\end{frame}
+
+\begin{frame}{Cómo encontrar un factor que depende de \(x\)}
+Supongamos que \(\mu=\mu(x)\). Para que la nueva ecuación sea exacta, necesitamos
+\[
+(\mu M)_y=(\mu N)_x.
+\]
+Aplicando la regla del producto,
+\[
+\mu M_y=\mu' N+\mu N_x
+\quad\Rightarrow\quad
+\frac{\mu'}{\mu}=\frac{M_y-N_x}{N}.
+\]
+Si el cociente de la derecha depende solo de \(x\), es decir, vale \(r(x)\), podemos resolver esta EDO separable:
+\[
+\boxed{\mu(x)=\exp\left(\int r(x)\,\dd x\right).}
+\]
+Trabajamos donde el cociente esté definido y sea continuo.
+\end{frame}
+
+\begin{frame}{Cómo encontrar un factor que depende de \(y\)}
+Si \(\mu=\mu(y)\), la misma condición de exactitud da
+\[
+\mu' M+\mu M_y=\mu N_x
+\quad\Rightarrow\quad
+\frac{\mu'}{\mu}=\frac{N_x-M_y}{M}.
+\]
+Si este cociente depende solo de \(y\), digamos \(s(y)\),
+\[
+\boxed{\mu(y)=\exp\left(\int s(y)\,\dd y\right).}
+\]
+\par\medskip
+Los dos criterios son suficientes para construir factores en los dominios donde se pueden aplicar. Si ninguno funciona, no significa que la ecuación no tenga solución ni que no exista otro factor integrante.
+\end{frame}
+
+\begin{frame}{Cómo resolver usando un factor integrante}
+\begin{enumerate}
+\item \textbf{Identificar} \(M,N\) y comprobar que la ecuación no sea exacta.
+\item \textbf{Buscar un factor.} Calcular
+\[
+r=\frac{M_y-N_x}{N},
+\qquad
+s=\frac{N_x-M_y}{M}.
+\]
+Si \(r\) depende solo de \(x\), tomar \(\mu=e^{\int r(x)\dd x}\). Si \(s\) depende solo de \(y\), tomar \(\mu=e^{\int s(y)\dd y}\).
+\item \textbf{Multiplicar} toda la ecuación por el factor obtenido.
+\item \textbf{Resolver} la nueva ecuación por el método de exactitud y concluir en el dominio del factor.
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Ejemplo: factor integrante en \(x\)}
+\textbf{Objetivo.} Encontrar sistemáticamente el factor de
+\(2y\,\dd x+x\,\dd y=0\), para \(x>0\).
+\par\medskip
+\textbf{Resolución.}
+\begin{enumerate}
+\item \(M_y=2\ne1=N_x\): no es exacta.
+\item \(r=(2-1)/x=1/x\) depende solo de \(x\):
+\[
+\mu=e^{\int(1/x)\dd x}=e^{\ln x}=x.
+\]
+\item Multiplicar: \(2xy\,\dd x+x^2\,\dd y=0\).
+\item Integrar \(2xy\) respecto de \(x\): \(\Phi=x^2y+h(y)\).
+Al igualar \(\Phi_y=x^2+h'(y)\) a \(x^2\), resulta \(h'=0\).
+\end{enumerate}
+\textbf{Conclusión.} \(x^2y=C\), o \(\boxed{y=C/x^2,\ x>0.}\)
+\end{frame}
+
+\begin{frame}{Ejemplo: factor integrante en \(y\)}
+\textbf{Objetivo.} Resolver \( (y+1)\,\dd x+2x\,\dd y=0\), en \(y>-1\).
+\par\medskip
+\textbf{Resolución.} No es exacta: \(M_y=1,\ N_x=2\).
+\[
+s=\frac{2-1}{y+1}=\frac1{y+1},\qquad
+\mu=e^{\ln(y+1)}=y+1.
+\]
+Multiplicando,
+\[
+(y+1)^2\,\dd x+2x(y+1)\,\dd y=0.
+\]
+La función potencial es \(\Phi=x(y+1)^2\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{x(y+1)^2=C}\), en las ramas admisibles con \(y>-1\).
+\end{frame}
+
+\begin{frame}{Ejercicio: factor integrante}
+\E{Resuelva \(3y\,\dd x+x\,\dd y=0\), para \(x>0\), mediante un factor integrante que dependa de \(x\). Determine el factor y la familia de soluciones.}
+\end{frame}
+
+\begin{frame}{Solución del ejercicio: factor integrante}
+\[
+M_y=3,\quad N_x=1,\quad r(x)=\frac2x.
 \]
 \[
-y=3+Ce^{-2x}.
+\mu=e^{2\ln x}=x^2.
 \]
-Para \(y(0)=5\) se obtiene \(C=2\).
+La ecuación exacta resultante es
+\(3x^2y\,\dd x+x^3\,\dd y=0\).
+\par\medskip
+Integramos \(3x^2y\) respecto de \(x\): \(\Phi=x^3y+h(y)\).
+Como \(\Phi_y=x^3+h'(y)=x^3\), tomamos \(h=0\).
+\par\medskip
+\textbf{Conclusión.} \(x^3y=C\), luego \(\boxed{y=C/x^3,\ x>0.}\)
+\end{frame}
+
+% Lineales de primer orden: 25 min
+\begin{frame}{Ecuaciones lineales de primer orden}
+Una EDO lineal de primer orden tiene la forma
+\[
+a(x)y'+b(x)y=c(x).
+\]
+En un intervalo donde \(a(x)\ne0\), dividimos por \(a(x)\) para obtener la \textbf{forma normal}
+\[
+\boxed{y'+p(x)y=q(x).}
+\]
+Si \(q=0\), se llama \textbf{lineal homogénea}. No confundir esta definición con la homogeneidad de grado cero del lado derecho de una EDO.
+\par\medskip
+\textbf{Objetivo.} Encontrar un factor que permita reconocer la derivada de un producto e integrar directamente.
+\end{frame}
+
+\begin{frame}{Por qué aparece el factor integrante lineal}
+Multipliquemos \(y'+p(x)y=q(x)\) por una función \(\mu(x)\):
+\[
+\mu y'+\mu p y=\mu q.
+\]
+Por la regla del producto,
+\[
+(\mu y)'=\mu y'+\mu' y.
+\]
+Si elegimos \(\mu'=p\mu\), el lado izquierdo se convierte en una sola derivada. Resolviendo por separación obtenemos
+\[
+\mu(x)=e^{\int p(x)\,\dd x}.
+\]
+Así, \(\boxed{(\mu y)'=\mu q}\) es una ecuación que podemos integrar.
+\end{frame}
+
+\begin{frame}{Cómo resolver una EDO lineal de primer orden}
+\begin{enumerate}
+\item Escribir la ecuación en forma normal \(y'+p(x)y=q(x)\) e identificar \(p,q\).
+\item Calcular el factor integrante \(\mu=e^{\int p(x)\dd x}\).
+\item Multiplicar toda la ecuación por \(\mu\) y reconocer
+\[
+(\mu y)'=\mu q.
+\]
+\item Integrar: \(\mu y=\int\mu q\,\dd x+C\).
+\item Despejar \(y\), concluir en el intervalo de trabajo y, si hay datos iniciales, determinar \(C\).
+\end{enumerate}
+Se trabaja en intervalos donde \(p,q\) son continuas. En la próxima clase consolidaremos la fórmula de Leibniz.
+\end{frame}
+
+\begin{frame}{Ejemplo: ecuación lineal de primer orden}
+\textbf{Objetivo.} Resolver \(y'+2y=6\) usando el factor integrante lineal.
+\par\medskip
+\textbf{Resolución.}
+\begin{enumerate}
+\item Ya está en forma normal: \(p=2,\ q=6\).
+\item \(\mu=e^{\int 2\,\dd x}=e^{2x}\).
+\item \((e^{2x}y)'=6e^{2x}\).
+\item \(e^{2x}y=3e^{2x}+C\).
+\item Dividir por \(e^{2x}\).
+\end{enumerate}
+\textbf{Conclusión.} \(\boxed{y=3+Ce^{-2x},\ C\in\R,\ x\in\R.}\)
 \end{frame}
 
 \begin{frame}{Ejercicio: ecuación lineal de primer orden}
-\E{Resuelva \(y'+y=x\) con \(y(0)=0\). Compruebe por derivación.}
-\pause
-\Solu{\((e^xy)'=xe^x\). Por partes, \(e^xy=(x-1)e^x+C\); \(C=1\). Así \(y=x-1+e^{-x}\), en \(\R\).}
+\E{Resuelva el PVI
+\[
+y'+y=x,\qquad y(0)=0.
+\]
+Utilice el procedimiento de ecuaciones lineales de primer orden.}
+\end{frame}
+
+\begin{frame}{Solución del ejercicio: ecuación lineal}
+La forma normal tiene \(p=1,\ q=x\); luego \(\mu=e^x\).
+\[
+(e^xy)'=xe^x.
+\]
+Integramos por partes:
+\[
+e^xy=(x-1)e^x+C\quad\Rightarrow\quad y=x-1+Ce^{-x}.
+\]
+Al imponer \(y(0)=0\), resulta \(C=1\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=x-1+e^{-x},\quad x\in\R.}\)
 \end{frame}
 
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
-\item Homogénea de primer orden: sustitución \(y=xu\).
-\item Exacta: potencial; si no, buscar factor integrante.
-\item Lineal: normalizar, multiplicar por el factor integrante.
+\item Homogénea: reconocer \(y'=F(y/x)\), sustituir \(y=xu\) y separar variables.
+\item Exacta: comparar \(M_y,N_x\) y construir \(\Phi(x,y)=C\).
+\item No exacta: buscar un factor integrante que permita resolver por exactitud.
+\item Lineal: escribir la forma normal, calcular el factor integrante e integrar la derivada de un producto.
 \end{itemize}
 ¿Qué métodos podrían aplicarse simultáneamente a \(y'=-2y/x\)?
 \end{frame}
 
+\begin{frame}{Ejercicio propuesto: elegir el método}
+\EjercicioPropuesto{Resuelva, con el método indicado:
+\begin{enumerate}
+\item \(y'=3y/x-2\), para \(x>0\), por sustitución homogénea.
+\item \((2x+y)\,\dd x+(x+2y)\,\dd y=0\), por exactitud.
+\item \(y'+2y=x\), por factor integrante lineal.
+\end{enumerate}}
+\end{frame}
+
 \begin{frame}{Ejemplo: rectas paralelas}
 \opcional
-Si las partes lineales son proporcionales, las rectas afines podrían no cortarse. En \(y'=(x+y+1)/(2x+2y-3)\), use \(u=x+y\); \(u'=1+(u+1)/(2u-3)\) es separable. Revise las soluciones constantes de \(u\).
+\textbf{Objetivo.} Reducir \(y'=(x+y+1)/(2x+2y-3)\) cuando las rectas no se cortan.
+\par\medskip
+\textbf{Resolución.} Tomamos \(u=x+y\); entonces
+\[
+u'=1+y'=\frac{3u-2}{2u-3}.
+\]
+La solución constante \(u=2/3\) da \(y=2/3-x\).
+Para los demás tramos, separamos:
+\[
+\frac{2u-3}{3u-2}\,\dd u=\dd x.
+\]
+\textbf{Conclusión.} Se obtiene
+\(\frac23u-\frac59\ln|3u-2|=x+C\), con \(u=x+y\), donde \(2u-3\ne0\).
 \end{frame}
+
 \begin{frame}{Referencia y planificación}
 Zill \S \S 2.3–2.5 (pp. 56–76); traslación de expresiones afines: extensión algebraica.
 \par\medskip
-Minutos previstos: 10 + 30 + 35 + 25 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Minutos previstos: 10 + 30 + 35 + 25 + 10 + 10. El último bloque es reserva de seguridad.
+\par\medskip
 Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
 \end{frame}
 \end{document}

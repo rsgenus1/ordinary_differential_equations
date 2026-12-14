@@ -20,18 +20,18 @@ F(x,y,y',\ldots,y^{(n)})=0.
 \end{frame}
 
 \begin{frame}{Ecuaciones diferenciales lineales}
-Una EDO de orden \(n\) es lineal si puede escribirse en la forma
+Una EDO de orden \(n\) es lineal si puede escribirse como
 \[
-L[y](x)=g(x),\qquad
-L[y](x)=\sum_{j=0}^{n} a_j(x)y^{(j)}(x),
-\quad y^{(0)}=y,
+a_n(x)y^{(n)}+\cdots+a_2(x)y''+a_1(x)y'+a_0(x)y=g(x).
 \]
-donde \(a_0,\ldots,a_n,g\) son funciones dadas de \(x\) y \(a_n\) no es idénticamente nula en el intervalo considerado.
+Los coeficientes \(a_0,\ldots,a_n\) y el término \(g\) son funciones dadas de \(x\), y \(a_n\) no es idénticamente nula en el intervalo considerado.
 \par\medskip
-El operador \(L\) es lineal:
-\(L[\alpha u+\beta v]=\alpha L[u]+\beta L[v]\).
-\par\medskip
-Para escribir la ecuación en forma normal de orden \(n\), se restringe a intervalos donde \(a_n(x)\ne0\). Esta última condición es de regularidad, no de linealidad.
+\textbf{¿Cómo reconocerla?}
+\begin{itemize}
+\item \(y\) y sus derivadas aparecen linealmente, sin productos entre ellas, potencias distintas de uno ni funciones no lineales de ellas.
+\item Los coeficientes pueden depender de \(x\), pero no de \(y\) ni de sus derivadas.
+\end{itemize}
+Para despejar \(y^{(n)}\), trabajamos en intervalos donde \(a_n(x)\ne0\).
 \end{frame}
 
 \begin{frame}{Ejemplo: orden y linealidad}
@@ -44,7 +44,7 @@ xy''+3y'=e^x \quad\text{orden 2, lineal;}
 \[
 yy'+x=0 \quad\text{orden 1, no lineal.}
 \]
-En la primera ecuación, \(x=0\) es un cero del coeficiente principal, pero la ecuación sigue siendo lineal. En la última, el producto \(yy'\) impide que el operador diferencial sea lineal.
+En la primera ecuación, \(x=0\) es un cero del coeficiente principal, pero la ecuación sigue siendo lineal. En la última, el producto \(yy'\) impide que la ecuación sea lineal.
 \end{frame}
 
 \begin{frame}{Ejercicio: orden y linealidad}
@@ -68,23 +68,46 @@ Una relación implícita puede definir localmente una o varias ramas de solució
 \end{frame}
 
 \begin{frame}{Ejemplo: familias, intervalos y PVI}
-Para \(xy'+y=0\), en un intervalo que no contiene cero,
+\textbf{Objetivo.} Encontrar una familia de soluciones, elegir una que cumpla una condición inicial y determinar su intervalo de validez.
+\par\medskip
+\textbf{Problema.} Resolver
 \[
-(xy)'=0\Rightarrow y=C/x.
+xy'+y=0,\qquad y(2)=3.
 \]
-Si \(y(2)=3\), entonces \(C=6\) y la solución es \(6/x\) en \((0,\infty)\).
+La ecuación describe una relación entre \(y\) y su tasa de cambio. La condición inicial exige que la gráfica pase por \((2,3)\). Esto es un problema de valor inicial (PVI).
 \par\medskip
-Un PVI de primer orden prescribe \(y(x_0)=y_0\).
-\par\medskip
-La ecuación original también admite \(y=0\) en todo \(\R\); no todas las expresiones tienen el mismo dominio.
+\textbf{Resolución.} Reconocemos la derivada de un producto:
+\[
+(xy)'=xy'+y=0\quad\Rightarrow\quad xy=C.
+\]
+En un intervalo que no contiene cero, \(y=C/x\).
 \end{frame}
 
+\begin{frame}{Ejemplo: condición inicial e intervalo de validez}
+\textbf{Resolución (continuación).} Usamos \(y(2)=3\):
+\[
+\frac C2=3\quad\Rightarrow\quad C=6,\qquad y(x)=\frac6x.
+\]
+\textbf{Verificación.} Para \(x>0\),
+\[
+xy'+y=x\left(-\frac6{x^2}\right)+\frac6x=0,\qquad y(2)=3.
+\]
+\textbf{Conclusión.} La familia \(C/x\) contiene una única solución del PVI en el intervalo máximo \((0,\infty)\): \(y=6/x\).
+\par\medskip
+No se puede prolongar esta solución a través de \(0\). En cambio, \(y=0\) satisface la EDO en todo \(\R\), aunque no el PVI.
+\end{frame}
+
+
 \begin{frame}{Ejemplo: solución singular}
+\textbf{Objetivo.} Reconocer que una familia de soluciones puede no contener todas las soluciones de una EDO.
+\par\medskip
+\textbf{Problema.} Verificar la familia y buscar una solución que no pertenezca a ella.
+\par\medskip
 Para \((y')^2=4y\), la familia \(y=(x-C)^2\) satisface la ecuación.
 \[
 (y')^2=4(x-C)^2=4y.
 \]
-Pero \(y=0\) es también solución y no es miembro de dicha familia en un intervalo abierto.
+\textbf{Conclusión.} \(y=0\) también satisface la EDO, pero no pertenece a dicha familia en ningún intervalo abierto; es una solución singular respecto de ella.
 \end{frame}
 
 \begin{frame}{Ejercicio: verificación y condición inicial}
@@ -108,26 +131,33 @@ Antes de dividir, identificar las raíces \(h(c)=0\), pues \(y=c\) son solucione
 \end{frame}
 
 \begin{frame}{Ejemplo: PVI separable}
+\textbf{Objetivo.} Separar variables y usar el dato inicial para determinar una solución.
+\par\medskip
+\textbf{Problema.}
 \[
 y'=2xy,\quad y(0)=3.
 \]
-Para \(y\ne0\), \(\ln|y|=x^2+C\). La rama positiva inicial da
+\textbf{Resolución.} Para \(y\ne0\), separamos \(y'/y=2x\) e integramos: \(\ln|y|=x^2+C\). Como \(y(0)=3\), resulta
 \[
 y=3e^{x^2}.
 \]
-Verificación: \(y'=6xe^{x^2}=2xy\). El intervalo máximo es \(\R\).
+\textbf{Conclusión.} \(y'=6xe^{x^2}=2xy\) y \(y(0)=3\). La solución del PVI vale en todo \(\R\).
 \par\medskip
 La familia \(Ce^{x^2}\) incluye también \(y=0\).
 \end{frame}
 
 \begin{frame}{Ejemplo: el intervalo importa}
+\textbf{Objetivo.} Determinar hasta dónde se puede extender la solución de un PVI.
+\par\medskip
+\textbf{Problema.}
 \[
 y'=y^2,\quad y(0)=2.
 \]
+\textbf{Resolución.} Separamos \(y'/y^2=1\) en la rama no nula:
 \[
 -1/y=x+C,\quad C=-1/2,\quad y=\frac{2}{1-2x}.
 \]
-Intervalo máximo que contiene cero: \((-\infty,1/2)\). La solución constante cero no cumple el PVI.
+\textbf{Conclusión.} La solución verifica \(y'=y^2\) y \(y(0)=2\); su intervalo máximo es \((-\infty,1/2)\), pues diverge al acercarse a \(1/2\). La solución constante cero no cumple el PVI.
 \end{frame}
 
 \begin{frame}{Ejercicio: variables separables}

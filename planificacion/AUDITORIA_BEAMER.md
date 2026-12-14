@@ -32,13 +32,14 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
 
 ### Revisión matemática específica
 
-- [ ] Orden como mayor índice de derivación, no exponente; no clasificar por grado de EDO. Linealidad mediante L[y]=g con coeficientes dependientes solo de x; distinguir regularidad del coeficiente principal de linealidad.
+- [ ] Orden como mayor índice de derivación, no exponente; no clasificar por grado de EDO. Linealidad mediante la ecuación explícita con coeficientes dependientes solo de x, sin operadores en la Unidad I; distinguir regularidad del coeficiente principal de linealidad.
 - [ ] La definición de solución exige un intervalo y la regularidad suficiente; distinguir solución general exhaustiva de familia de soluciones y solución singular.
 - [ ] Verificar el ejemplo de solución singular de (y')²=4y, ramas implícitas y soluciones por tramos del ejemplo de no unicidad.
 - [ ] Verificar separación, soluciones constantes y los intervalos máximos de los PVI, en especial tan(x²/2).
@@ -61,6 +62,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -90,6 +92,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -119,6 +122,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -148,6 +152,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -177,6 +182,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -206,6 +212,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -235,6 +242,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -264,6 +272,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -293,6 +302,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -322,6 +332,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.
@@ -351,6 +362,7 @@
 - [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
 - [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
 - [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
+- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; verificación y dominio cuando corresponda. La notación nueva se introduce antes de usarla.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible.
 - [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas.

@@ -30,7 +30,8 @@
 \colorlet{GrisSolucion}{black!80}
 \newcommand{\ColorLineaFrame}{Acento}
 \newcommand{\MinutoActual}{0}
-\newcommand{\DuracionClase}{120}
+% El avance mide la parte planificada; la reserva no cuenta como contenido pendiente.
+\newcommand{\DuracionPlanificada}{110}
 \newcommand{\MinutoClase}[1]{\renewcommand{\MinutoActual}{#1}}
 \newcommand{\TipoFrame}[1]{%
   \setbeamercolor{normal text}{fg=Tinta,bg=white}%
@@ -69,15 +70,21 @@
   \vspace{0.12cm}{\color{\ColorLineaFrame}\rule{0.85cm}{1.6pt}}%
 }
 % Barra de tiempo previsto, no de número de diapositivas.
-% La división tenue al minuto 110 delimita los 10 minutos de reserva.
+% Al terminar los 110 minutos planificados, la barra queda completa.
 \newlength{\AnchoTiempo}
 \newlength{\AvanceTiempo}
-\newlength{\ReservaTiempo}
 \newcommand{\BarraTiempoClase}{%
   \begin{tikzpicture}[x=1pt,y=1pt,baseline=0pt]
     \setlength{\AnchoTiempo}{\dimexpr\paperwidth-1.8cm\relax}
-    \setlength{\AvanceTiempo}{\dimexpr\AnchoTiempo*\MinutoActual/\DuracionClase\relax}
-    \setlength{\ReservaTiempo}{\dimexpr\AnchoTiempo*110/\DuracionClase\relax}
+    \ifnum\MinutoActual<0\relax
+      \setlength{\AvanceTiempo}{0pt}%
+    \else
+      \ifnum\MinutoActual<\DuracionPlanificada\relax
+        \setlength{\AvanceTiempo}{\dimexpr\AnchoTiempo*\MinutoActual/\DuracionPlanificada\relax}%
+      \else
+        \setlength{\AvanceTiempo}{\AnchoTiempo}%
+      \fi
+    \fi
     \fill[black!9] (0,0) rectangle (\AnchoTiempo,1.4);
     \fill[Acento!55] (0,0) rectangle (\AvanceTiempo,1.4);
     

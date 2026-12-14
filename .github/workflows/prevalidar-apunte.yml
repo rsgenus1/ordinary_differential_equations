@@ -1,0 +1,37 @@
+name: Precompilar apunte C01
+on:
+  push:
+    branches: [revision-apunte-c01]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern poppler-utils
+      - name: Compilar apunte y revisar estructura
+        run: |
+          bash scripts/compilar_apuntes.sh
+          pdfinfo material_compilado/apuntes/c01.pdf
+          pdftotext -layout material_compilado/apuntes/c01.pdf .build/apuntes/c01/texto.txt
+          cat .build/apuntes/c01/texto.txt
+          pdftoppm -r 120 -png material_compilado/apuntes/c01.pdf .build/apuntes/c01/pagina
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apunte-c01-auditoria
+          path: |
+            material_compilado/apuntes/c01.pdf
+            .build/apuntes/c01/*.png
+            .build/apuntes/c01/*.log
+            .build/apuntes/c01/texto.txt
+      - name: Guardar precompilado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/apuntes/c01.pdf
+          git commit -m "Precompilar apunte C01 [skip ci]"
+          git push origin HEAD:revision-apunte-c01

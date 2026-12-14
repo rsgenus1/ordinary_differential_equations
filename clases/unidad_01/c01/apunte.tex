@@ -1,0 +1,136 @@
+\input{plantillas/apuntes/base.tex}
+\hypersetup{pdftitle={Ecuaciones diferenciales · Apuntes en pocas palabras · C01}}
+\begin{document}
+\encabezado{C01}{Introducción y variables separables}
+{\small\color{gris}\textsf{Material de apoyo docente · Unidad I · Versión para revisión}}
+
+\cab{Resumen}
+El propósito de esta clase es pasar de reconocer una ecuación diferencial a determinar una función que la satisfaga. Primero se distingue el orden de la linealidad; luego, una familia de soluciones de un problema de valor inicial (PVI). La separación de variables transforma ciertas EDO de primer orden en dos integrales. Al dividir, no deben olvidarse las soluciones excluidas; al concluir, se debe precisar el intervalo de validez.
+
+\cab{Conceptos esenciales}
+\textbf{EDO y orden.} Una ecuación diferencial ordinaria relaciona una función desconocida \(y(x)\) y sus derivadas respecto de \(x\). Su orden \(n\) es el mayor índice de derivación del que depende efectivamente la ecuación.
+
+\textbf{Linealidad.} Una EDO de orden \(n\) es lineal cuando puede escribirse
+\[
+a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y=g(x),
+\]
+con coeficientes dependientes solo de \(x\) y \(a_n\) no idénticamente nula. Los productos entre \(y\) y sus derivadas, o las funciones no lineales de ellas, impiden esta forma.
+
+\textbf{Solución e intervalo.} Una solución es una función \(y\in C^n(I)\) que satisface la EDO en cada punto del intervalo \(I\). Puede expresarse explícitamente como \(y=f(x)\) o mediante una relación implícita que define una rama admisible. Una familia general contiene todas las soluciones en el intervalo considerado; fijar los parámetros produce una solución particular. Una solución singular no pertenece a la familia paramétrica de referencia.
+
+\textbf{PVI.} A una EDO de primer orden se añade \(y(x_0)=y_0\). Se busca una solución en un intervalo que contiene \(x_0\); la existencia y la unicidad no se presuponen.
+
+\cab{Procedimiento: variables separables}
+\begin{enumerate}
+\item Identificar \(y'=g(x)h(y)\).
+\item Buscar \(h(c)=0\) e incluir \(y=c\) cuando satisfaga la ecuación original.
+\item En tramos con \(h(y)\ne0\), separar: \(\dfrac{\dd y}{h(y)}=g(x)\,\dd x\).
+\item Integrar: \(\displaystyle \int\frac{\dd y}{h(y)}=\int g(x)\,\dd x+C\).
+\item Despejar \(y\), si es posible; de lo contrario, conservar la relación implícita y sus ramas.
+\item Incorporar los casos excluidos y, si corresponde, imponer el dato inicial.
+\item Indicar la familia o solución y sus intervalos de validez.
+\end{enumerate}
+\textbf{Justificación.} En un tramo donde \(h\ne0\), si \(H'=1/h\) y \(G'=g\), la regla de la cadena da \((H(y(x)))'=G'(x)\), de donde \(H(y(x))=G(x)+C\).
+
+\refmetodo{Zill, § 1.1, pp. 3--10; § 1.2, pp. 15--18; § 2.2, pp. 47--51 (páginas impresas).}
+
+\clearpage
+\encabezado{C01}{Preguntas y ejercicios}
+\cab{Preguntas para conducir la clase}
+\textbf{¿Por qué \( (y'')^3+y=0\) es de orden dos y no de orden tres?}
+El índice de la derivada mayor es dos; elevarla al cubo afecta la linealidad, no el orden.
+
+\textbf{¿Por qué no basta dar una fórmula para \(y\)?}
+Hay que indicar un intervalo en el que la fórmula sea una función suficientemente regular y satisfaga la EDO. En un PVI ese intervalo contiene el punto inicial.
+
+\textbf{¿Qué ocurre al dividir por \(h(y)\)?}
+Quedan fuera los valores en que \(h\) se anula. Debemos estudiar las soluciones constantes correspondientes, y posibles empalmes en casos de no unicidad. Al exponentiar \(\ln|y|\), también deben recuperarse ambos signos.
+
+\cab{Tres ejercicios con solución}
+{\sffamily\bfseries 1. Reconocer y clasificar}\enspace\refmetodo{§ 1.1, pp. 3--6}
+
+Determine el orden y la linealidad de \(y'''+x^2y'=\cos x\), \(y\,y''+1=0\) y \(y'-e^y=0\).
+\begin{solucion}
+La primera es de orden tres y lineal; la segunda, de orden dos y no lineal debido al producto \(y\,y''\); la tercera, de orden uno y no lineal porque \(e^y\) depende no linealmente de la incógnita.
+\end{solucion}
+
+{\sffamily\bfseries 2. Separar sin perder una solución}\enspace\refmetodo{§ 2.2, pp. 47--50}
+
+Resuelva \(y'=2x(y-2)\). Indique las soluciones constantes y los intervalos.
+\begin{solucion}
+La raíz de \(h(y)=y-2\) da \(y=2\). Para \(y\ne2\),
+\[
+\int\frac{\dd y}{y-2}=\int 2x\,\dd x
+\quad\Longrightarrow\quad
+\ln|y-2|=x^2+C_1.
+\]
+Por tanto, \(y=2+Ce^{x^2}\), inicialmente con \(C\ne0\). Al incorporar \(C=0\), se incluye la solución constante. La familia es general en \(\R\): para toda solución, \((e^{-x^2}(y-2))'=0\).
+\end{solucion}
+
+{\sffamily\bfseries 3. Elegir la rama y el intervalo de un PVI}
+
+\refmetodo{§ 1.2, pp. 15--17; § 2.2, pp. 48--49}
+
+Resuelva \(y'=-x/y\), \(y(0)=-3\), e indique el intervalo máximo.
+\begin{solucion}
+La EDO exige \(y\ne0\). Separando, \(y\,\dd y=-x\,\dd x\), obtenemos \(x^2+y^2=C\). El dato inicial da \(C=9\) y selecciona la rama negativa:
+\[
+\boxed{y=-\sqrt{9-x^2},\qquad -3<x<3.}
+\]
+No es posible extender esta rama a través de \(x=\pm3\), donde \(y=0\) y la EDO no está definida. La rama positiva no satisface el PVI.
+\end{solucion}
+
+\cab{Errores frecuentes}
+Confundir el índice con el exponente; tratar una relación implícita como si todas sus ramas fueran soluciones; perder las constantes al dividir; omitir el valor absoluto en la integral de \(1/y\); imponer datos iniciales antes de comprender qué familia se está obteniendo. Reservar la sustitución de una solución en la EDO para enseñar qué significa satisfacerla, no como paso rutinario.
+
+\clearpage
+\encabezado{C01}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos al estudiante}}
+
+La clase dispone de 120 minutos: 110 planificados y 10 de reserva. Los minutos siguientes reproducen las marcas del Beamer aprobado; orientan el inicio de cada actividad y no son tiempos rígidos.
+
+\smallskip
+{\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto} & \textbf{Actividad}\\
+\midrule
+0 & Repaso: derivada, integral y diferenciación implícita.\\
+10 & Definición de EDO y orden.\\
+15 & Linealidad.\\
+20 & Ejemplo de clasificación.\\
+23 & Ejercicio de clasificación.\\
+35 & Retroalimentación del ejercicio.\\
+40 & Soluciones de una EDO.\\
+43 & Ejemplo: familia de soluciones.\\
+46 & Ejemplo: soluciones particulares e intervalos.\\
+49 & Definición de PVI.\\
+52 & Ejemplo de PVI.\\
+55 & Ejemplo de solución singular.\\
+58 & Ejercicio de verificación y condición inicial.\\
+63 & Retroalimentación del ejercicio.\\
+65 & Definición y motivación de variables separables.\\
+68 & Procedimiento: identificar, separar e integrar.\\
+72 & Recuperar soluciones y casos excluidos.\\
+75 & Justificación por la regla de la cadena.\\
+78 & Ejemplo de EDO separable.\\
+81 & Conclusión de la familia general.\\
+84 & Ejemplo de PVI separable.\\
+87 & Ejemplo de intervalo máximo.\\
+90 & Ejercicios de separación.\\
+97 & Retroalimentación y discusión de intervalos.\\
+100 & Cierre: orden, linealidad, PVI, intervalos y divisiones.\\
+110 & Referencias y cierre del contenido planificado.\\
+110--120 & Reserva; ejemplo complementario de no unicidad si procede.\\
+\bottomrule
+\end{tabularx}
+}
+
+\cab{Decisiones de conducción}
+Si se necesita recuperar tiempo, reducir la discusión del ejemplo de singularidad o dejar la no unicidad como lectura complementaria. No suprimir la definición de PVI, la explicación de soluciones excluidas ni el ejercicio de intervalos. Los tres ejercicios de este apunte constituyen alternativas o material de refuerzo; no se añaden automáticamente al tiempo del Beamer.
+
+\cab{Bibliografía de apoyo}
+{\small Dennis G. Zill, \emph{A First Course in Differential Equations with Modeling Applications}, 12.ª edición, versión métrica, Cengage, copyright 2024. § 1.1, pp. 3--14; § 1.2, pp. 15--21; § 2.2, pp. 47--55. Numeración impresa. El resumen, la secuencia didáctica y los ejercicios son redacción original del curso; se apoyan en el Beamer de C01 y en los conceptos y métodos de las secciones indicadas.}
+\end{document}

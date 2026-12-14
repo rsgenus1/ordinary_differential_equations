@@ -30,6 +30,10 @@ Talleres: 5, 11, 17. Evaluaciones regulares: 6, 12, 18. Controles: 3, 9, 14.
 - [Bibliografía y originales](referencias/README.md)
 - [Instrucciones de producción](AGENTS.md)
 
-Requisitos locales: TeX Live con Beamer, AMS, Latin Modern, Babel español y TikZ. Ejecutar `bash scripts/compilar.sh`.
+Requisitos locales: TeX Live con XeLaTeX, Beamer, AMS, Latin Modern, Polyglossia español y TikZ. Ejecutar `bash scripts/compilar.sh`.
 
 El libro de Zill no se incluye en esta repo pública. Los apuntes, talleres, controles, pruebas y ampliación de guías se desarrollarán en etapas separadas.
+
+## Identidad visual
+
+Se reutiliza el estilo y logo originales de CSInference (`recursos/estilo-beamer.tex` y `recursos/logo-UA.png`), con portada institucional, tipografía y paleta original. Los alias y bloques propios de EDO se adaptan en `plantillas/beamer/base.tex`.

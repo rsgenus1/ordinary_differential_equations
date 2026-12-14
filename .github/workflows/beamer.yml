@@ -21,7 +21,7 @@ jobs:
       - name: Instalar TeX Live
         run: |
           sudo apt-get update
-          sudo apt-get install -y texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern
       - name: Compilar
         run: bash scripts/compilar.sh
       - name: Guardar PDFs y logs

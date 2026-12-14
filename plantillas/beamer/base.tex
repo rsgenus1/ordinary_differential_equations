@@ -1,29 +1,24 @@
-\documentclass[aspectratio=169,11pt]{beamer}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage[spanish,es-nodecimaldot,es-noshorthands]{babel}
-\usepackage{amsmath,amssymb,mathtools,lmodern,tikz}
-\usetheme{default}
-\definecolor{navy}{HTML}{173552}
-\definecolor{teal}{HTML}{167C80}
-\definecolor{light}{HTML}{EDF4F5}
-\definecolor{muted}{HTML}{526273}
-\setbeamercolor{normal text}{fg=navy,bg=white}
-\setbeamercolor{frametitle}{fg=white,bg=navy}
-\setbeamercolor{structure}{fg=teal}
-\setbeamercolor{block title}{fg=white,bg=teal}
-\setbeamercolor{block body}{fg=navy,bg=light}
-\setbeamercolor{alerted text}{fg=teal}
-\setbeamertemplate{navigation symbols}{}
-\setbeamertemplate{footline}{\hbox{\begin{beamercolorbox}[wd=.83\paperwidth,ht=2.8ex,dp=1.2ex,leftskip=1em]{author in head/foot}\color{muted} Ecuaciones diferenciales \enspace|\enspace \insertshorttitle\end{beamercolorbox}\begin{beamercolorbox}[wd=.17\paperwidth,ht=2.8ex,dp=1.2ex,rightskip=1em plus 1fil]{date in head/foot}\hfill\color{muted}\insertframenumber/\inserttotalframenumber\end{beamercolorbox}}}
-\setbeamersize{text margin left=9mm,text margin right=9mm}
+\documentclass[aspectratio=169,10pt]{beamer}
+\input{plantillas/beamer/estilo-beamer.tex}
+\usepackage{amsmath,amssymb,mathtools}
+% Alias para mantener las figuras existentes con la paleta de CSInference.
+\colorlet{navy}{Tinta}
+\colorlet{teal}{AzulDato}
+\colorlet{light}{FondoDato}
+\colorlet{muted}{GrisGuia}
+\setbeamercolor{block title}{fg=Acento,bg=white}
+\setbeamercolor{block body}{fg=Tinta,bg=white}
+\setbeamercolor{alerted text}{fg=Acento}
+\setbeamertemplate{title page}{%
+  \includegraphics[width=3.1cm]{plantillas/beamer/logo-UA.png}\par\vfill
+  {\color{Acento}\bfseries \insertshorttitle\space · Ecuaciones diferenciales}\par\medskip
+  {\usebeamerfont{title}\inserttitle}\par\medskip
+  {\small Versión para auditoría docente}\par\vfill
+  \insertauthor\par\insertinstitute}
 \newcommand{\R}{\mathbb R}
 \newcommand{\dd}{\mathrm d}
 \newcommand{\Lap}{\mathcal L}
 \newcommand{\E}[1]{\begin{block}{Ejercicio autónomo}#1\end{block}}
 \newcommand{\Solu}[1]{\begin{block}{Retroalimentación}#1\end{block}}
 \newcommand{\Clave}[1]{\begin{block}{Idea clave}#1\end{block}}
-\newcommand{\opcional}{\textcolor{teal}{\textbf{Opcional: solo si sobra tiempo.}}\par\medskip}
-\author{Material docente}
-\institute{Curso de Ecuaciones Diferenciales}
-\date{Versión para auditoría}
+\newcommand{\opcional}{\textcolor{Acento}{\textbf{Opcional: solo si sobra tiempo.}}\par\medskip}

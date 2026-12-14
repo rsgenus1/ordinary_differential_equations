@@ -9,7 +9,7 @@ for n in "${classes[@]}"; do
   out=".build/c$n"
   mkdir -p "$out"
   for pass in 1 2; do
-    if ! pdflatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory="$out" -jobname="c$n" "$src" >"$out/pass-$pass.txt"; then
+    if ! xelatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory="$out" -jobname="c$n" "$src" >"$out/pass-$pass.txt"; then
       tail -n 60 "$out/pass-$pass.txt"
       exit 1
     fi

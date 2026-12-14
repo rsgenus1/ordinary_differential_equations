@@ -6,3 +6,5 @@
 - Las soluciones ordinarias serán elementales salvo excepciones explícitas. Ejemplos originales y comprobados; guías definitivas al final, ampliar 50% sobre incisos originales (metas 90/92/93 provisionales). No modificar originales.
 - No publicar libro ni evaluaciones inéditas. No marcar ningún PDF aprobado sin auditoría docente.
 - Compilar desde la raíz y revisar desbordamientos y páginas. No introducir Frobenius/EDP sin decisión docente: diferencia registrada frente al syllabus.
+
+- Conservar identidad visual de CSInference: estilo original, logo, portada institucional, formato 16:9 de 10 pt, Latin Modern Sans y XeLaTeX. No rediseñar el tema sin indicación docente.

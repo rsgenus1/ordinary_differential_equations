@@ -1,0 +1,171 @@
+\input{plantillas/beamer/base.tex}
+\title[Clase 02]{Clase 02: Métodos de primer orden}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Repaso y objetivos — 10 min}
+Resuelva mentalmente \(y'=xy\). ¿Dónde se divide por \(y\)? ¿Qué solución podría perderse?
+\par\medskip
+Hoy: reconocer homogeneidad de funciones, exactitud y linealidad; elegir un método y verificar el resultado.
+\end{frame}
+
+\begin{frame}{Ciclo 1 — Homogeneidad de funciones (30 min)}
+\(M,N\) son homogéneas del mismo grado \(k\) si
+\[
+M(tx,ty)=t^kM(x,y),\quad N(tx,ty)=t^kN(x,y)
+\]
+para \(t>0\) en un dominio apropiado.
+\par\medskip
+Para \(M\,\dd x+N\,\dd y=0\), donde \(xN\ne0\), la razón \(-M/N\) depende de \(y/x\) en cada semiplano de signo fijo de \(x\).
+\[
+y'=F(y/x),\quad y=xu,\quad xu'=F(u)-u.
+\]
+No confundir con una ecuación lineal homogénea \(L[y]=0\).
+\end{frame}
+
+\begin{frame}{Ejemplo: sustitución homogénea}
+\[
+y'=y/x+2,\quad x\ne0.
+\]
+Con \(y=xu\), \(u+xu'=u+2\), luego
+\[
+u=2\ln|x|+C,\quad y=x(2\ln|x|+C).
+\]
+Este ejemplo es también lineal. Los métodos no son categorías excluyentes.
+\end{frame}
+
+\begin{frame}{Reducible a homogénea}
+\[
+y'=\frac{x+y-3}{x-y+1}.
+\]
+Las rectas se intersectan en \((1,2)\). Sea \(X=x-1\), \(Y=y-2\):
+\[
+\frac{\dd Y}{\dd X}=\frac{X+Y}{X-Y}.
+\]
+Con \(Y=Xu\): \(Xu'=(1+u^2)/(1-u)\).
+\[
+\arctan u-\tfrac12\ln(1+u^2)=\ln|X|+C.
+\]
+Se trabaja donde los denominadores no se anulan.
+\end{frame}
+
+\begin{frame}{Práctica del ciclo 1}
+\E{Resuelva \(y'=1+y/x\) en \(x>0\).
+\par\medskip
+Indique una traslación que convierta
+\(y'=(2x+y-4)/(x-y-2)\) en homogénea.}
+\end{frame}
+
+\begin{frame}{Retroalimentación del ciclo 1}
+\Solu{\(y=x(\ln x+C)\). Para el segundo, las rectas se cortan en \((2,0)\); \(X=x-2\), \(Y=y\) da \(Y'=(2X+Y)/(X-Y)\).}
+Si \(F(u)=u\) tiene raíces, comprobar las rectas \(y=ux\) antes de dividir.
+\end{frame}
+
+\begin{frame}{Ciclo 2 — Exactitud (35 min)}
+En un dominio abierto, una forma \(M\,\dd x+N\,\dd y\) es exacta si existe \(\Phi\) con \(\Phi_x=M,\ \Phi_y=N\).
+\[
+\dd\Phi=M\,\dd x+N\,\dd y.
+\]
+Si \(M,N\in C^1\), exactitud implica \(M_y=N_x\). La igualdad es suficiente en un rectángulo o dominio simplemente conexo abierto.
+\par\medskip
+Las curvas solución satisfacen \(\Phi(x,y)=C\); para una rama \(y(x)\) basta localmente \(\Phi_y\ne0\).
+\end{frame}
+
+\begin{frame}{Ejemplo: construir el potencial}
+\[
+(2xy+1)\,\dd x+(x^2+2y)\,\dd y=0.
+\]
+\(M_y=2x=N_x\).
+\[
+\Phi=x^2y+x+h(y),\quad h'(y)=2y.
+\]
+\[
+\boxed{x^2y+x+y^2=C}.
+\]
+Diferenciar la relación recupera la ecuación.
+\end{frame}
+
+\begin{frame}{Factor integrante de una forma no exacta}
+Buscamos \(\mu\ne0\) tal que \(\mu M\,\dd x+\mu N\,\dd y\) sea exacta.
+\[
+\frac{\mu'(x)}{\mu(x)}=\frac{M_y-N_x}{N}
+\]
+si el lado derecho depende solo de \(x\), donde \(N\ne0\).
+\[
+\frac{\mu'(y)}{\mu(y)}=\frac{N_x-M_y}{M}
+\]
+si depende solo de \(y\), donde \(M\ne0\).
+La no exactitud no garantiza un factor de una sola variable.
+\end{frame}
+
+\begin{frame}{Ejemplo: factor integrante}
+\[
+2y\,\dd x+x\,\dd y=0,\quad x>0.
+\]
+\[
+\frac{M_y-N_x}{N}=\frac{2-1}{x}=\frac1x.
+\]
+Tomamos \(\mu=x\):
+\[
+2xy\,\dd x+x^2\,\dd y=\dd(x^2y)=0.
+\]
+Así \(y=C/x^2\).
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación del ciclo 2}
+\E{Halle el potencial de \((y+2x)\,\dd x+(x+3y^2)\,\dd y=0\). Luego resuelva \(3y\,\dd x+x\,\dd y=0\) para \(x>0\) por factor integrante.}
+\Solu{\(\Phi=xy+x^2+y^3\). En la segunda, \((M_y-N_x)/N=2/x\), \(\mu=x^2\) y \(x^3y=C\).}
+\end{frame}
+
+\begin{frame}{Ciclo 3 — Ecuación lineal de primer orden (25 min)}
+\[
+a(x)y'+b(x)y=c(x),\quad a(x)\ne0.
+\]
+Forma normal: \(y'+p(x)y=q(x)\).
+\[
+(\mu y)'=\mu y'+\mu' y=\mu q
+\quad\text{si}\quad \mu'=p\mu.
+\]
+Con \(p\) continua, \(\mu=\exp(\int p\,\dd x)>0\).
+\par\medskip
+La fórmula completa y su deducción se consolidarán en la próxima clase.
+\end{frame}
+
+\begin{frame}{Ejemplo lineal}
+\[
+y'+2y=6.
+\]
+Multiplicar por \(e^{2x}\):
+\[
+(e^{2x}y)'=6e^{2x},\quad e^{2x}y=3e^{2x}+C.
+\]
+\[
+y=3+Ce^{-2x}.
+\]
+Para \(y(0)=5\) se obtiene \(C=2\).
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación del ciclo 3}
+\E{Resuelva \(y'+y=x\) con \(y(0)=0\). Compruebe por derivación.}
+\Solu{\((e^xy)'=xe^x\). Por partes, \(e^xy=(x-1)e^x+C\); \(C=1\). Así \(y=x-1+e^{-x}\), en \(\R\).}
+\end{frame}
+
+\begin{frame}{Cierre — 10 min}
+\begin{itemize}
+\item Homogénea de primer orden: sustitución \(y=xu\).
+\item Exacta: potencial; si no, buscar factor integrante.
+\item Lineal: normalizar, multiplicar por el factor integrante.
+\end{itemize}
+¿Qué métodos podrían aplicarse simultáneamente a \(y'=-2y/x\)?
+\end{frame}
+
+\begin{frame}{Extensión: rectas paralelas}
+\opcional
+Si las partes lineales son proporcionales, las rectas afines podrían no cortarse. En \(y'=(x+y+1)/(2x+2y-3)\), use \(u=x+y\); \(u'=1+(u+1)/(2u-3)\) es separable. Revise las soluciones constantes de \(u\).
+\end{frame}
+\begin{frame}{Referencia y planificación}
+Zill \S \S 2.3–2.5 (pp. 56–76); traslación de expresiones afines: extensión algebraica.
+\par\medskip
+Minutos previstos: 10 + 30 + 35 + 25 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
+\end{frame}
+\end{document}

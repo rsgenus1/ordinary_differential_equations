@@ -1,0 +1,130 @@
+\input{plantillas/beamer/base.tex}
+\title[Clase 04]{Clase 04: Reducción de orden y modelación}
+\begin{document}
+\begin{frame}\titlepage\end{frame}
+\begin{frame}{Repaso y objetivos — 10 min}
+En \(y''=3y'\), ¿qué variable falta? ¿Cuántas constantes esperamos en una solución general regular de orden dos?
+\par\medskip
+Hoy: resolver dos casos de reducción de orden, construir modelos de crecimiento y decrecimiento e interpretar sus parámetros.
+\end{frame}
+
+\begin{frame}{Ciclo 1 — Ausencia de la variable dependiente (30 min)}
+\[
+y''=F(x,y')\Rightarrow u'=F(x,u),\quad u=y'.
+\]
+Ejemplo:
+\[
+y''=x\,y',\quad y'(0)=2,\quad y(0)=1.
+\]
+\[
+u=2e^{x^2/2},\qquad y=1+2\int_0^x e^{t^2/2}\,\dd t.
+\]
+Esta solución analítica es válida en \(\R\); la integral no es elemental. Es una excepción intencional, no un ejercicio de integración elemental.
+\end{frame}
+
+\begin{frame}{Ejemplo elemental}
+\[
+y''=2xy',\quad y'(0)=0,\quad y(0)=4.
+\]
+Para \(u=y'\), \(u'=2xu\) tiene solución general \(u=Ce^{x^2}\). La condición inicial obliga \(C=0\).
+\[
+y=4.
+\]
+No perder la solución \(u=0\) al separar.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Resuelva \(y''=3x^2\), \(y(1)=0,\ y'(1)=2\).}
+\Solu{\(y'=x^3+1\), \(y=x^4/4+x-5/4\), en \(\R\).}
+\end{frame}
+
+\begin{frame}{Ciclo 2 — Ausencia de la variable independiente (30 min)}
+\[
+y''=F(y,y').
+\]
+En intervalos con \(y'\ne0\), podemos usar \(y\) como variable local. Sea \(u(y)=y'\).
+\[
+y''=\frac{\dd u}{\dd y}\frac{\dd y}{\dd x}
+=u\frac{\dd u}{\dd y}.
+\]
+Resuelva para \(u(y)\), luego \(y'=u(y)\). Las soluciones constantes y los puntos de retorno requieren tratamiento separado.
+\end{frame}
+
+\begin{frame}{Ejemplo: ecuación autónoma de orden dos}
+\[
+y''=(y')^2,\quad y(0)=0,\quad y'(0)=1.
+\]
+\(u\,u_y=u^2\), luego \(u=e^y\) en la rama inicial.
+\[
+e^{-y}\,\dd y=\dd x,\quad -e^{-y}=x-1.
+\]
+\[
+y=-\ln(1-x),\quad x<1.
+\]
+Las funciones constantes también resuelven la EDO sin esas condiciones.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Resuelva \(y''=2yy'\), \(y(0)=0\), \(y'(0)=1\). Use \(u(y)=y'\).}
+\Solu{\(u_y=2y\), \(u=y^2+1\). Luego \(\arctan y=x\), así \(y=\tan x\) en \((-\pi/2,\pi/2)\).}
+\end{frame}
+
+\begin{frame}{Ciclo 3 — Crecimiento y decrecimiento (30 min)}
+La hipótesis de tasa relativa constante da
+\[
+P'(t)=kP(t),\quad P(0)=P_0,\quad
+P(t)=P_0e^{kt}.
+\]
+\(k>0\): crecimiento; \(k<0\): decrecimiento. La unidad de \(k\) es tiempo\(^{-1}\).
+\[
+t_d=\ln 2/k\ (k>0),\quad t_{1/2}=-\ln2/k\ (k<0).
+\]
+El modelo exige que la hipótesis de tasa relativa constante sea razonable.
+\end{frame}
+
+\begin{frame}{Ejemplo aplicado}
+Una población inicial de 800 unidades aumenta a 1000 en 4 h. Bajo crecimiento exponencial:
+\[
+1000=800e^{4k}\Rightarrow k=\tfrac14\ln(5/4)\ \mathrm{h}^{-1}.
+\]
+\[
+P(8)=800(5/4)^2=1250.
+\]
+Interpretar la predicción como resultado condicionado al modelo.
+\end{frame}
+
+\begin{frame}{Comparación gráfica}
+\centering
+\begin{tikzpicture}[x=1.25cm,y=1.0cm]
+\draw[->] (0,0)--(4.4,0) node[right] {\(t\)};
+\draw[->] (0,0)--(0,3.2) node[above] {\(P/P_0\)};
+\draw[teal,thick,domain=0:4,samples=50] plot(\x,{exp(0.25*\x)});
+\draw[navy,thick,domain=0:4,samples=50] plot(\x,{exp(-0.25*\x)});
+\node[teal,anchor=west] at (2.5,2.0) {crecimiento};
+\node[navy,anchor=west] at (2.5,0.65) {decrecimiento};
+\node[left] at (0,1) {1};
+\end{tikzpicture}
+\par
+Ambos comparten valor inicial, no la tasa de cambio.
+\end{frame}
+
+\begin{frame}{Práctica y retroalimentación}
+\E{Una sustancia pierde el 20\% de su masa en 3 días. Determine \(k\), la fracción restante a los 9 días y la vida media.}
+\Solu{\(k=\ln(0.8)/3\), \(M(9)/M_0=0.8^3=0.512\), vida media \(=-3\ln2/\ln(0.8)\approx9.32\) días.}
+\end{frame}
+
+\begin{frame}{Cierre — 10 min}
+\begin{itemize}
+\item Si falta \(y\), use \(u(x)=y'\).
+\item Si falta \(x\), use \(u(y)=y'\) localmente.
+\item En modelos, declare hipótesis, unidades, datos e interpretación.
+\end{itemize}
+¿Una solución no elemental deja de ser solución? ¿Cuándo el crecimiento exponencial sería una mala aproximación?
+\end{frame}
+\begin{frame}{Referencia y planificación}
+Zill \S \S 4.10 (pp. 188–192), 3.1 (pp. 85–95); modelos exponenciales.
+\par\medskip
+Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.\par\medskip
+Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
+\end{frame}
+\end{document}

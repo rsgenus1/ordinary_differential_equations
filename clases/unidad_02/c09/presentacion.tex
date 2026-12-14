@@ -1,13 +1,16 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 09]{Clase 09: Coeficientes indeterminados y anuladores}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+\Actividad{0}{tema}
 \begin{frame}{Control 2 — 30 min}
 Evaluación individual de las clases 7 y 8. El instrumento se entrega por separado.
 \par\medskip
 Después: 5 min de repaso, 65 min de contenidos y ejercicios y 10 min de cierre, con 10 min de reserva.
 \end{frame}
 
+\Actividad{30}{tema}
 \begin{frame}{Repaso y objetivos — 5 min}
 Resuelva \(y''-y=0\). ¿Qué ocurre al aplicar \(D-1\) a \(e^x\)?
 \par\medskip
@@ -15,6 +18,7 @@ Hoy: descomponer la solución de una EDO no homogénea, elegir un ensayo de solu
 \end{frame}
 
 % Tiempo previsto: Solución general no homogénea (20 min)
+\Actividad{35}{tema}
 \begin{frame}{Solución general no homogénea}
 Si \(L[y_p]=g\), entonces
 \[
@@ -29,6 +33,7 @@ El conjunto de soluciones es un espacio afín, no un espacio vectorial cuando \(
 \(y_p\) no es única; la diferencia de dos soluciones particulares es homogénea.
 \end{frame}
 
+\Actividad{41}{ejemplo}
 \begin{frame}{Ejemplo: término polinómico}
 \[
 y''+y=2x+3.
@@ -41,6 +46,7 @@ y=C_1\cos x+C_2\sin x+2x+3.
 \]
 \end{frame}
 
+\Actividad{48}{ejercicio}
 \begin{frame}{Ejercicio: solución general no homogénea}
 \E{Halle una particular de \(y''-y=4x\) y escriba la general.}
 \pause
@@ -48,6 +54,7 @@ y=C_1\cos x+C_2\sin x+2x+3.
 \end{frame}
 
 % Tiempo previsto: Ensayos y coeficientes (25 min)
+\Actividad{55}{tema}
 \begin{frame}{Ensayos y coeficientes}
 Para \(P(D)y=g\), se buscan ensayos en espacios invariantes bajo \(D\), asociados a términos polinómico-exponenciales.
 \[
@@ -61,6 +68,7 @@ e^{ax}\cos bx& e^{ax}(A\cos bx+B\sin bx)
 \(Q_m\) contiene todos los coeficientes desconocidos hasta grado \(m\). Para \(p_m\) por seno/coseno, use dos polinomios de grado \(m\).
 \end{frame}
 
+\Actividad{63}{ejemplo}
 \begin{frame}{Ejemplo: respuesta trigonométrica}
 \[
 y''+y'=2\cos x.
@@ -76,6 +84,7 @@ y_p''+y_p'=(-A+B)\cos x+(-B-A)\sin x.
 Así \(y_p=-\cos x+\sin x\).
 \end{frame}
 
+\Actividad{70}{ejercicio}
 \begin{frame}{Ejercicio: ensayos y coeficientes}
 \E{Halle una particular de \(y''-3y'+2y=e^{3x}\).}
 \pause
@@ -84,6 +93,7 @@ La general añade \(C_1e^x+C_2e^{2x}\).}
 \end{frame}
 
 % Tiempo previsto: Anuladores y resonancia (20 min)
+\Actividad{80}{tema}
 \begin{frame}{Anuladores y resonancia}
 Un anulador de \(g\) es un operador \(A(D)\ne0\) con \(A(D)g=0\).
 \[
@@ -95,6 +105,7 @@ Para seno/coseno de frecuencia \(b\), un anulador es \(D^2+b^2\).
 Aplicar \(A(D)\) a \(P(D)y=g\) da \(A(D)P(D)y=0\), condición necesaria, no suficiente. Hay que sustituir el ensayo en la ecuación original.
 \end{frame}
 
+\Actividad{84}{tema}
 \begin{frame}{Por qué multiplicar por \(x^s\)}
 Si \(a\) es raíz de \(P\) de multiplicidad \(s\) y \(g=e^{ax}p_m(x)\), entonces
 \[
@@ -105,6 +116,7 @@ El factor \(D^s\) de \(P(D+a)\) elimina polinomios de grado menor que \(s\).
 El ensayo correcto es \(y_p=x^se^{ax}Q_m(x)\). Análogamente para el par complejo \(a\pm ib\). Si no hay raíz coincidente, \(s=0\).
 \end{frame}
 
+\Actividad{88}{ejemplo}
 \begin{frame}{Ejemplo: resonancia}
 \[
 y''-2y'+y=e^x,\qquad P(D)=(D-1)^2.
@@ -119,6 +131,7 @@ y=e^x(C_1+C_2x+x^2/2).
 \]
 \end{frame}
 
+\Actividad{92}{ejercicio}
 \begin{frame}{Ejercicio: anuladores y resonancia}
 \E{Halle una particular de \(y''+4y=\cos 2x\). Justifique el ensayo.}
 \pause
@@ -126,6 +139,7 @@ y=e^x(C_1+C_2x+x^2/2).
 Para \(y_p=Ax\sin2x\), \(y_p''+4y_p=4A\cos2x\); \(A=1/4\).}
 \end{frame}
 
+\Actividad{100}{tema}
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
 \item Resolver la homogénea asociada.
@@ -136,10 +150,12 @@ Para \(y_p=Ax\sin2x\), \(y_p''+4y_p=4A\cos2x\); \(A=1/4\).}
 \Clave{Los anuladores justifican la forma del ensayo; no sustituyen la verificación en la EDO original.}
 \end{frame}
 
+\Actividad{110}{tema}
 \begin{frame}{Extensión: limitaciones}
 \opcional
 Para \(y''+y=\tan x\) en \((-\pi/2,\pi/2)\), el método de coeficientes indeterminados usual no ofrece un ensayo finito de los tipos anteriores. La próxima clase introduce variación de parámetros.
 \end{frame}
+\Actividad{110}{tema}
 \begin{frame}{Referencia y planificación}
 Zill, 12.ª ed. métrica, \S \S 4.1.3, 4.4–4.5, pp. 127–131 y 142–158.
 \par\medskip

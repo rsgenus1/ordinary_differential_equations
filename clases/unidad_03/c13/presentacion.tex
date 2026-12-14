@@ -1,7 +1,9 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 13]{Clase 13: Transformada de Laplace}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+\Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos — 10 min}
 Calcule \(\int_0^b e^{-st}\,\dd t\), para \(s>0\), y determine el límite cuando \(b\to\infty\).
 \par\medskip
@@ -9,6 +11,7 @@ Hoy: definir la transformada, verificar cuándo existe, calcular transformadas e
 \end{frame}
 
 % Tiempo previsto: Definición y existencia (30 min)
+\Actividad{10}{tema}
 \begin{frame}{Definición y existencia}
 Para \(f:[0,\infty)\to\R\) localmente integrable, definimos la transformada unilateral
 \[
@@ -19,6 +22,7 @@ en los valores reales de \(s\) donde converge la integral impropia.
 Se trata de una función de \(s\), no de \(t\). Para esta unidad trabajaremos con \(s\) real.
 \end{frame}
 
+\Actividad{17}{tema}
 \begin{frame}{Condiciones suficientes}
 \begin{block}{Teorema}
 Si \(f\) es continua a trozos en cada intervalo compacto de \([0,\infty)\) y de orden exponencial, es decir, existen \(M>0,c,T\) tales que
@@ -33,6 +37,7 @@ La estimación en la cola es
 Las condiciones son suficientes, no necesarias.
 \end{frame}
 
+\Actividad{23}{ejemplo}
 \begin{frame}{Ejemplo: cálculo desde la definición}
 Para \(f(t)=e^{at}\),
 \[
@@ -45,6 +50,7 @@ En particular, \(\Lap\{1\}=1/s\) para \(s>0\).
 La fórmula racional fuera de la región de convergencia no representa necesariamente la integral original.
 \end{frame}
 
+\Actividad{30}{ejercicio}
 \begin{frame}{Linealidad y ejercicio}
 Si ambas transformadas existen en un valor de \(s\),
 \[
@@ -56,6 +62,7 @@ Si ambas transformadas existen en un valor de \(s\),
 \end{frame}
 
 % Tiempo previsto: Potencias y funciones trigonométricas (30 min)
+\Actividad{40}{tema}
 \begin{frame}{Potencias y funciones trigonométricas}
 Por integración por partes, para \(s>0\),
 \[
@@ -68,6 +75,7 @@ El término de borde se anula para \(n\ge1\).
 \]
 \end{frame}
 
+\Actividad{47}{tema}
 \begin{frame}{Seno y coseno}
 Por integración directa o usando \(e^{ibt}=\cos bt+i\sin bt\),
 \[
@@ -81,6 +89,7 @@ Separar partes real e imaginaria:
 \]
 \end{frame}
 
+\Actividad{53}{tema}
 \begin{frame}{Tabla mínima de trabajo}
 \[
 \begin{array}{c|c|c}
@@ -95,6 +104,7 @@ e^{at}&1/(s-a)&s>a\\
 No es una tabla para memorizar sin comprender: cada entrada se obtiene de la integral.
 \end{frame}
 
+\Actividad{58}{ejercicio}
 \begin{frame}{Ejercicio: potencias y funciones trigonométricas}
 \E{Halle la transformada de \(f(t)=2t^3-4\sin(2t)+e^{-t}\) para \(s>0\).}
 \pause
@@ -104,6 +114,7 @@ F(s)=\frac{12}{s^4}-\frac8{s^2+4}+\frac1{s+1}.
 \end{frame}
 
 % Tiempo previsto: Derivada de la transformada (30 min)
+\Actividad{70}{tema}
 \begin{frame}{Derivada de la transformada}
 Bajo las hipótesis de continuidad a trozos y orden exponencial, para \(s>c\), se puede derivar bajo la integral:
 \[
@@ -116,6 +127,7 @@ En general,
 En un entorno de cada \(s>c\), los integrandos derivados se dominan por una función integrable.
 \end{frame}
 
+\Actividad{77}{ejemplo}
 \begin{frame}{Ejemplo: una multiplicación por \(t\)}
 \[
 \Lap\{\sin 3t\}=\frac3{s^2+9}.
@@ -128,6 +140,7 @@ Por la regla anterior,
 Esta derivación es respecto de \(s\), no de \(t\).
 \end{frame}
 
+\Actividad{84}{tema}
 \begin{frame}{Transformada de una derivada}
 Si \(f\) es continua, \(f'\) es continua a trozos, y ambas son de orden exponencial, para \(s\) suficientemente grande:
 \[
@@ -141,6 +154,7 @@ Con regularidad y crecimiento análogos para las derivadas,
 \(\Lap\{f''\}=s^2F-sf(0)-f'(0)\).
 \end{frame}
 
+\Actividad{90}{ejercicio}
 \begin{frame}{Ejercicio: derivada de la transformada}
 \E{Determine \(\Lap\{t\cos2t\}\). Si \(y(0)=3\) y \(y'(0)=-1\), exprese \(\Lap\{y''+2y'\}\) en términos de \(Y(s)\).}
 \pause
@@ -150,6 +164,7 @@ Con regularidad y crecimiento análogos para las derivadas,
 \]}
 \end{frame}
 
+\Actividad{100}{tema}
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
 \item La transformada es una integral impropia con una región de convergencia.
@@ -159,10 +174,12 @@ Con regularidad y crecimiento análogos para las derivadas,
 ¿Por qué las condiciones iniciales aparecen en la segunda identidad?
 \end{frame}
 
+\Actividad{110}{tema}
 \begin{frame}{Extensión: existencia}
 \opcional
 \(f(t)=e^{t^2}\) no tiene transformada para ningún \(s\in\R\): para \(t\) suficientemente grande, \(t^2-st\ge t^2/2\). Compare con funciones de orden exponencial.
 \end{frame}
+\Actividad{110}{tema}
 \begin{frame}{Referencia y planificación}
 Zill, 12.ª ed. métrica, \S 7.1, pp. 285–292; \S 7.2.2, pp. 296–301; \S 7.4.1, pp. 315–316.
 \par\medskip

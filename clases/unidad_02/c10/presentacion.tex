@@ -1,7 +1,9 @@
 \input{plantillas/beamer/base.tex}
 \title[Clase 10]{Clase 10: Variación de parámetros y masa-resorte}
 \begin{document}
+\Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+\Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos — 10 min}
 ¿Cuándo deja de ser práctico el método de coeficientes indeterminados? ¿Qué información aporta un Wronskiano no nulo?
 \par\medskip
@@ -9,6 +11,7 @@ Hoy: deducir variación de parámetros y modelar, resolver e interpretar un sist
 \end{frame}
 
 % Tiempo previsto: Variación de parámetros (35 min)
+\Actividad{10}{tema}
 \begin{frame}{Variación de parámetros}
 En \(I\), considere
 \[
@@ -21,6 +24,7 @@ y_p=u_1(x)y_1(x)+u_2(x)y_2(x).
 Imponemos \(u_1'y_1+u_2'y_2=0\) para simplificar la primera derivada. Al sustituir en la EDO resulta \(u_1'y_1'+u_2'y_2'=g\).
 \end{frame}
 
+\Actividad{17}{tema}
 \begin{frame}{Resolver el sistema para los parámetros}
 \[
 \begin{pmatrix}y_1&y_2\\y_1'&y_2'\end{pmatrix}
@@ -36,6 +40,7 @@ Integrar en \(I\), elegir constantes cero (se absorben en \(y_h\)).
 Si la ecuación original tiene coeficiente principal \(a_2(x)\), primero normalizar y usar \(g/a_2\).
 \end{frame}
 
+\Actividad{23}{ejemplo}
 \begin{frame}{Ejemplo: fuera de coeficientes indeterminados}
 \[
 y''+y=\sec x,\quad -\pi/2<x<\pi/2.
@@ -51,6 +56,7 @@ y_p=\cos x\ln(\cos x)+x\sin x.
 La general añade \(C_1\cos x+C_2\sin x\).
 \end{frame}
 
+\Actividad{32}{ejemplo}
 \begin{frame}{Ejemplo: verificación de la solución particular}
 Para \(y_p=\cos x\ln(\cos x)+x\sin x\),
 \[
@@ -66,6 +72,7 @@ Sumando \(y_p''+y_p\):
 \]
 \end{frame}
 
+\Actividad{36}{ejercicio}
 \begin{frame}{Ejercicio: variación de parámetros}
 \E{Use variación de parámetros en \(y''=1/x\), \(x>0\), con \(y_1=1,y_2=x\).}
 \pause
@@ -74,6 +81,7 @@ Así \(y_p=-x+x\ln x\), y \(y=C_1+C_2x+x\ln x-x\). La segunda derivada es \(1/x\
 \end{frame}
 
 % Tiempo previsto: Modelo masa-resorte (25 min)
+\Actividad{45}{tema}
 \begin{frame}{Modelo masa-resorte}
 Sea \(x(t)\) el desplazamiento respecto del equilibrio estático.
 \[
@@ -85,6 +93,7 @@ mx''=-kx-cx'+F(t).
 Sistema ideal: ley de Hooke lineal, amortiguamiento viscoso y masa constante.
 \end{frame}
 
+\Actividad{50}{tema}
 \begin{frame}{Convención física y unidades}
 \begin{columns}[T]
 \column{.46\textwidth}
@@ -111,6 +120,7 @@ Si \(x\) se mide desde el equilibrio, la gravedad constante ya se ha compensado.
 \end{columns}
 \end{frame}
 
+\Actividad{55}{ejemplo}
 \begin{frame}{Ejemplo: movimiento libre no amortiguado}
 \(m=2\,\mathrm{kg}\), \(k=18\,\mathrm{N/m}\), \(c=0\), \(F=0\).
 \[
@@ -122,6 +132,7 @@ x(t)=0.1\cos(3t),\qquad T=2\pi/3\ \mathrm{s}.
 El movimiento tiene amplitud \(0.1\) m y frecuencia angular \(3\) rad/s.
 \end{frame}
 
+\Actividad{62}{ejercicio}
 \begin{frame}{Ejercicio: modelo masa-resorte}
 \E{Para \(m=1,\ k=4,\ c=0,\ F=0\), \(x(0)=0,\ x'(0)=2\), determine el desplazamiento y la amplitud.}
 \pause
@@ -129,6 +140,7 @@ El movimiento tiene amplitud \(0.1\) m y frecuencia angular \(3\) rad/s.
 \end{frame}
 
 % Tiempo previsto: Amortiguamiento (30 min)
+\Actividad{70}{tema}
 \begin{frame}{Amortiguamiento}
 Para \(F=0\), el polinomio característico es \(mr^2+cr+k\).
 \[
@@ -142,6 +154,7 @@ Para \(F=0\), el polinomio característico es \(mr^2+cr+k\).
 \end{itemize}
 \end{frame}
 
+\Actividad{78}{tema}
 \begin{frame}{Comparar respuestas con los mismos datos}
 \centering
 \begin{tikzpicture}[x=.95cm,y=1.9cm]
@@ -158,6 +171,7 @@ Para \(F=0\), el polinomio característico es \(mr^2+cr+k\).
 \(m=1,k=4,x(0)=1,x'(0)=0\); \(c=1,4,5\), respectivamente.
 \end{frame}
 
+\Actividad{85}{ejercicio}
 \begin{frame}{Ejemplo y ejercicio: amortiguamiento}
 Para \(x''+4x'+4x=0\), \(x(0)=1,\ x'(0)=0\), la raíz es \(-2\) doble:
 \[
@@ -169,6 +183,7 @@ x=(1+2t)e^{-2t}.
 \(x=e^{-t}(\cos2t+\tfrac12\sin2t)\).}
 \end{frame}
 
+\Actividad{100}{tema}
 \begin{frame}{Cierre — 10 min}
 \begin{itemize}
 \item Variación de parámetros: normalizar, usar una base, resolver el sistema.
@@ -178,12 +193,14 @@ x=(1+2t)e^{-2t}.
 ¿Qué diferencia hay entre el desplazamiento y la amplitud?
 \end{frame}
 
+\Actividad{110}{tema}
 \begin{frame}{Extensión: movimiento forzado}
 \opcional
 Para \(x''+4x=\cos2t\), una solución particular es \(x_p=(t/4)\sin2t\).
 \par\medskip
 La frecuencia de la fuerza coincide con la natural del oscilador ideal sin amortiguamiento: aparece resonancia. El crecimiento ilimitado es una predicción del modelo ideal.
 \end{frame}
+\Actividad{110}{tema}
 \begin{frame}{Referencia y planificación}
 Zill, 12.ª ed. métrica, \S 4.6, pp. 159–165; \S \S 5.1.1–5.1.3, pp. 197–206.
 \par\medskip

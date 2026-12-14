@@ -1,0 +1,34 @@
+name: Precompilar cambios de estilo
+on:
+  push:
+    branches: [revision-estilo]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar TeX Live
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern poppler-utils
+      - name: Compilar las presentaciones
+        run: |
+          bash scripts/compilar.sh
+          if grep -E 'Overfull|Missing character' .build/c*/c*.log; then exit 1; fi
+          for f in material_compilado/presentaciones/*.pdf; do echo "$f"; pdfinfo "$f" | grep Pages; done
+      - name: Guardar muestras visuales y registros
+        uses: actions/upload-artifact@v4
+        with:
+          name: beamer-estilo
+          path: |
+            material_compilado/presentaciones/*.pdf
+            .build/**/*.log
+      - name: Guardar PDF precompilados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones
+          git commit -m "Precompilar las 12 presentaciones con el nuevo estilo [skip ci]"
+          git push origin HEAD:revision-estilo

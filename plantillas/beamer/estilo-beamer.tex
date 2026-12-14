@@ -4,6 +4,7 @@
 \setdefaultlanguage{spanish}
 \setsansfont{Latin Modern Sans}
 \usepackage{booktabs}
+\usepackage{etoolbox}
 \usepackage{tikz}
 \definecolor{AzulDato}{HTML}{155D78}
 \definecolor{GrisGuia}{HTML}{566572}
@@ -25,10 +26,66 @@
 \setbeamerfont{title}{size=\LARGE,series=\bfseries}
 \setbeamertemplate{navigation symbols}{}
 \setbeamersize{text margin left=0.9cm,text margin right=0.9cm}
-\setbeamertemplate{frametitle}{\vspace{0.45cm}\insertframetitle\par\vspace{0.12cm}{\color{Acento}\rule{0.85cm}{1.6pt}}}
+% Jerarquía visual por tipo de actividad, conservando identidad institucional.
+\colorlet{GrisSolucion}{black!80}
+\newcommand{\ColorLineaFrame}{Acento}
+\newcommand{\MinutoActual}{0}
+\newcommand{\DuracionClase}{120}
+\newcommand{\MinutoClase}[1]{\renewcommand{\MinutoActual}{#1}}
+\newcommand{\TipoFrame}[1]{%
+  \setbeamercolor{normal text}{fg=Tinta,bg=white}%
+  \setbeamercolor{structure}{fg=Acento}%
+  \setbeamercolor{frametitle}{fg=Tinta}%
+  \setbeamerfont{frametitle}{size=\Large,series=\bfseries}%
+  \renewcommand{\ColorLineaFrame}{Acento}%
+  \ifstrequal{#1}{ejemplo}{%
+    \setbeamerfont{frametitle}{size=\large,series=\bfseries}%
+    \setbeamercolor{frametitle}{fg=AzulDato}%
+    \renewcommand{\ColorLineaFrame}{AzulDato!60}%
+  }{}%
+  \ifstrequal{#1}{ejercicio}{%
+    \setbeamerfont{frametitle}{size=\large,series=\bfseries}%
+    \setbeamercolor{frametitle}{fg=AzulDato}%
+    \setbeamercolor{structure}{fg=AzulDato}%
+    \renewcommand{\ColorLineaFrame}{AzulDato}%
+  }{}%
+  \ifstrequal{#1}{solucion}{%
+    \setbeamerfont{frametitle}{size=\large,series=\bfseries}%
+    \setbeamercolor{frametitle}{fg=GrisSolucion}%
+    \setbeamercolor{normal text}{fg=GrisSolucion,bg=white}%
+    \setbeamercolor{structure}{fg=GrisSolucion}%
+    \renewcommand{\ColorLineaFrame}{GrisSolucion!50}%
+  }{}%
+  \ifstrequal{#1}{tarea}{%
+    \setbeamerfont{frametitle}{size=\large,series=\bfseries}%
+    \setbeamercolor{frametitle}{fg=AzulDato}%
+    \setbeamercolor{structure}{fg=AzulDato}%
+    \renewcommand{\ColorLineaFrame}{AzulDato!70}%
+  }{}%
+}
+\setbeamertemplate{frametitle}{%
+  \vspace{0.45cm}%
+  {\usebeamerfont{frametitle}\usebeamercolor[fg]{frametitle}\insertframetitle\par}%
+  \vspace{0.12cm}{\color{\ColorLineaFrame}\rule{0.85cm}{1.6pt}}%
+}
+% Barra de tiempo previsto, no de número de diapositivas.
+% La división tenue al minuto 110 delimita los 10 minutos de reserva.
+\newcommand{\BarraTiempoClase}{%
+  \begin{tikzpicture}[x=1pt,y=1pt,baseline=0pt]
+    \pgfmathsetlengthmacro{\ancho}{\paperwidth-1.8cm}
+    \pgfmathsetlengthmacro{\avance}{\ancho*min(1,max(0,\MinutoActual/\DuracionClase))}
+    \pgfmathsetlengthmacro{\reserva}{\ancho*110/\DuracionClase}
+    \fill[black!9] (0,0) rectangle (\ancho,1.4);
+    \fill[Acento!75] (0,0) rectangle (\avance,1.4);
+    \draw[black!28,line width=.3pt] (\reserva,0) -- (\reserva,1.4);
+  \end{tikzpicture}%
+}
 \setbeamertemplate{footline}{%
   \begin{beamercolorbox}[wd=\paperwidth,ht=3ex,dp=1.5ex,leftskip=.9cm,rightskip=.9cm]{pie}
-    \insertshorttitle\hfill\insertframenumber
+    \insertshorttitle\hfill{\scriptsize\color{black!60}\MinutoActual/\DuracionClase\ min previstos}\hspace{1em}\insertframenumber
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.5pt,dp=2pt,leftskip=.9cm,rightskip=.9cm]{pie}
+    \BarraTiempoClase
   \end{beamercolorbox}}
 \author{Dr. José Alejandro Aburto}
 \institute{Universidad Autónoma de Chile}

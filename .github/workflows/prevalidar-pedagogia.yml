@@ -1,0 +1,54 @@
+name: Precompilar nueve clases pendientes
+on:
+  push:
+    branches: [revision-pedagogia-restantes]
+concurrency:
+  group: revision-pedagogia-restantes
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern poppler-utils
+      - name: Compilar y validar las nueve clases
+        run: |
+          for n in 04 07 08 09 10 13 14 15 16; do
+            src=$(find clases -path "*/c$n/presentacion.tex")
+            mkdir -p ".build/c$n"
+            for pass in 1 2; do
+              xelatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory=".build/c$n" -jobname="c$n" "$src" > ".build/c$n/pass-$pass.txt" || { tail -80 ".build/c$n/pass-$pass.txt"; exit 1; }
+            done
+            if grep -E 'Overfull|Missing character' ".build/c$n/c$n.log"; then exit 1; fi
+            cp ".build/c$n/c$n.pdf" "material_compilado/presentaciones/c$n.pdf"
+            echo "Compilado: c$n"
+            pdfinfo "material_compilado/presentaciones/c$n.pdf" | grep Pages
+          done
+          git diff --exit-code -- clases/unidad_01/c01 clases/unidad_01/c02 clases/unidad_01/c03 material_compilado/presentaciones/c01.pdf material_compilado/presentaciones/c02.pdf material_compilado/presentaciones/c03.pdf plantillas/beamer
+      - name: Guardar PDF y registros
+        uses: actions/upload-artifact@v4
+        with:
+          name: revision-pedagogica
+          path: |
+            material_compilado/presentaciones/c04.pdf
+            material_compilado/presentaciones/c07.pdf
+            material_compilado/presentaciones/c08.pdf
+            material_compilado/presentaciones/c09.pdf
+            material_compilado/presentaciones/c10.pdf
+            material_compilado/presentaciones/c13.pdf
+            material_compilado/presentaciones/c14.pdf
+            material_compilado/presentaciones/c15.pdf
+            material_compilado/presentaciones/c16.pdf
+            .build/c*/c*.log
+      - name: Publicar PDF precompilados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for n in 04 07 08 09 10 13 14 15 16; do git add "material_compilado/presentaciones/c$n.pdf"; done
+          git commit -m "Precompilar nueve clases pendientes [skip ci]"
+          git push origin HEAD:revision-pedagogia-restantes

@@ -1,6 +1,6 @@
 # Ecuaciones Diferenciales
 
-Curso para ingeniería: 18 sesiones, 12 presentaciones Beamer, tres talleres y tres evaluaciones regulares. Material **en revisión docente**: presentaciones 01, 02 y 03 aprobadas para uso en clase; las restantes pendientes.
+Curso para ingeniería: 18 sesiones, 12 presentaciones Beamer, tres talleres y tres evaluaciones regulares. Material **en revisión docente**: presentaciones 01, 02 y 03 aprobadas para uso en clase; las nueve restantes adaptadas al estándar acordado y pendientes de revisión docente individual.
 
 ## Presentaciones
 

@@ -3,39 +3,43 @@
 \begin{document}
 \Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+
 \Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos}
-Invierta \(1/(s^2+4)\) y exprese \(\Lap\{y''\}\) en función de \(Y,y(0),y'(0)\).
+Invierta \(1/(s^2+4)\) y exprese \(\Lap\{y''\}\) en términos de \(Y,y(0),y'(0)\).
 \par\medskip
-Hoy: completar las propiedades de Laplace, resolver problemas con entradas no suaves y repasar dudas de la unidad.
+Hoy completaremos las herramientas de Laplace para funciones desplazadas, productos de transformadas y entradas discontinuas o impulsivas.
 \end{frame}
 
-% Tiempo previsto: Traslación en \(s\) (30 min, junto con Heaviside)
 \Actividad{10}{tema}
-\begin{frame}{Traslación en \(s\)}
-Si \(\Lap\{f(t)\}=F(s)\),
+\begin{frame}{Primer teorema de traslación: motivación}
+Queremos invertir expresiones como \((s+1)/[(s+1)^2+4]\), parecidas a una entrada conocida de la tabla pero desplazadas en \(s\).
+\par\medskip
+Si \(F(s)=\Lap\{f(t)\}\), entonces
 \[
 \boxed{\Lap\{e^{at}f(t)\}=F(s-a)}
 \]
-donde exista la integral.
-\[
-e^{-st}e^{at}f(t)=e^{-(s-a)t}f(t).
-\]
-Ejemplo:
-\[
-\Lap^{-1}\left\{\frac{s+1}{(s+1)^2+4}\right\}
-=e^{-t}\cos2t.
-\]
+en la región de convergencia correspondiente (si \(F(s)\) existe para \(s>c\), la nueva existe para \(s>c+a\)). Basta escribir \(e^{-st}e^{at}=e^{-(s-a)t}\) en la definición.
+\par\medskip
+Para invertir, reconocer \(F(s-a)\), obtener \(f(t)\) de la tabla y multiplicar por \(e^{at}\).
 \end{frame}
 
-\Actividad{17}{tema}
+\Actividad{13}{ejemplo}
+\begin{frame}{Ejemplo: traslación en s}
+\textbf{Objetivo.} Invertir \((s+1)/[(s+1)^2+4]\).
+\par\medskip
+\textbf{Resolución.} La función base es \(F(s)=s/(s^2+4)=\Lap\{\cos2t\}\). La expresión es \(F(s+1)=F(s-(-1))\), por lo que \(a=-1\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{f(t)=e^{-t}\cos2t,\ t\ge0}\).
+\end{frame}
+
+\Actividad{16}{tema}
 \begin{frame}{Heaviside: encender una entrada}
-Para \(a>0\),
+¿Cómo describir una fuerza que se activa a partir de un instante \(a>0\)?
+Definimos la función escalón
 \[
-H(t-a)=
-\begin{cases}0,&t<a,\\1,&t\ge a.\end{cases}
+H(t-a)=\begin{cases}0,&t<a,\\1,&t\ge a.\end{cases}
 \]
-El valor en \(t=a\) no cambia la transformada.
 \begin{center}
 \begin{tikzpicture}[x=1cm,y=1.1cm]
 \draw[->] (0,0)--(6,0) node[right]{\(t\)};
@@ -48,138 +52,197 @@ El valor en \(t=a\) no cambia la transformada.
 \node[left] at (0,1){1};
 \end{tikzpicture}
 \end{center}
+El valor en el punto de salto no modifica la integral de Laplace.
 \end{frame}
 
-\Actividad{24}{tema}
-\begin{frame}{Traslación en \(t\)}
-Para \(a>0\),
+\Actividad{20}{tema}
+\begin{frame}{Segundo teorema de traslación}
+Para retrasar \(f\) hasta el instante \(a\), usamos \(H(t-a)f(t-a)\).
 \[
+\begin{aligned}
 \Lap\{H(t-a)f(t-a)\}
-=\int_a^\infty e^{-st}f(t-a)\,\dd t.
+&=\int_a^\infty e^{-st}f(t-a)\,\dd t\\
+&=e^{-as}\int_0^\infty e^{-su}f(u)\,\dd u.
+\end{aligned}
 \]
-Con \(u=t-a\), resulta
+Por tanto,
 \[
-\boxed{\Lap\{H(t-a)f(t-a)\}=e^{-as}F(s)}.
+\boxed{\Lap\{H(t-a)f(t-a)\}=e^{-as}F(s).}
 \]
-No confundir \(H(t-a)f(t-a)\) con \(H(t-a)f(t)\).
-\par\medskip
 En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
 \end{frame}
 
-\Actividad{30}{ejercicio}
-\begin{frame}{Ejercicio: traslación en \(s\)}
-\E{Invierta \(e^{-2s}/(s^2+1)\). Escriba en términos de escalones una entrada igual a \(3\) en \(1\le t<4\) y cero fuera.}
-\pause
-\Solu{\(H(t-2)\sin(t-2)\). La entrada es \(3[H(t-1)-H(t-4)]\), cuya transformada es \(3(e^{-s}-e^{-4s})/s\).}
+\Actividad{23}{tema}
+\begin{frame}{Cómo invertir una transformada con retardo}
+\begin{enumerate}
+\item Identificar el factor \(e^{-as}\), con \(a>0\).
+\item Invertir el factor restante \(F(s)\) para obtener \(f(t)\).
+\item Reemplazar \(t\) por \(t-a\) en toda la expresión de \(f\).
+\item Multiplicar por \(H(t-a)\), que hace cero la respuesta antes del retardo.
+\end{enumerate}\par\medskip No confundir \(F(s-a)\), que introduce un factor exponencial en \(t\), con \(e^{-as}F(s)\), que introduce un retardo.
 \end{frame}
 
-% Tiempo previsto: Convolución (30 min)
-\Actividad{40}{tema}
-\begin{frame}{Convolución}
-Para funciones localmente integrables con la regularidad suficiente, definimos
-\[
-(f*g)(t)=\int_0^t f(u)g(t-u)\,\dd u.
-\]
-Si ambas son continuas a trozos y de orden exponencial,
-\[
-\boxed{\Lap\{f*g\}(s)=F(s)G(s)}
-\]
-para \(s\) suficientemente grande.
+\Actividad{26}{ejemplo}
+\begin{frame}{Ejemplo: traslación en t}
+\textbf{Objetivo.} Invertir \(e^{-2s}/(s^2+1)\).
 \par\medskip
-La demostración usa Fubini con convergencia absoluta y el cambio de variables \(v=t-u\).
+\textbf{Resolución.} El factor restante es \(F(s)=1/(s^2+1)\); su inversa es \(\sin t\). El retardo es \(a=2\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{f(t)=H(t-2)\sin(t-2)}\). Antes de \(2\), la función es cero.
+\end{frame}
+
+\Actividad{30}{ejercicio}
+\begin{frame}{Ejercicio: escalones y traslaciones}
+\E{Escriba mediante escalones una entrada de valor \(3\) en \(1\le t<4\) y cero fuera de ese intervalo. Determine su transformada. Invierta también \(1/[(s-2)^2+9]\).}
+\end{frame}
+
+\Actividad{38}{solucion}
+\begin{frame}{Solución del ejercicio: escalones y traslaciones}
+La entrada se activa en \(1\) y se desactiva en \(4\):
+\[
+f(t)=3[H(t-1)-H(t-4)],\qquad
+F(s)=\frac{3(e^{-s}-e^{-4s})}{s}.
+\]
+Para la otra inversa, \(1/(s^2+9)\) corresponde a \(\sin3t/3\). El desplazamiento \(s-2\) da
+\[
+\boxed{e^{2t}\sin3t/3}.
+\]
+\end{frame}
+
+\Actividad{40}{tema}
+\begin{frame}{Motivación y definición de convolución}
+Queremos invertir un producto \(F(s)G(s)\), incluso cuando las fracciones parciales son poco convenientes.
+\par\medskip
+Para funciones continuas a trozos y de orden exponencial, definimos la convolución
+\[
+\boxed{(f*g)(t)=\int_0^t f(u)g(t-u)\,\dd u.}
+\]
+El teorema de convolución establece
+\[
+\Lap\{f*g\}(s)=F(s)G(s)
+\]
+para \(s\) suficientemente grande. Se obtiene cambiando el orden de integración bajo convergencia absoluta. No es el producto puntual de \(f\) y \(g\).
+\end{frame}
+
+\Actividad{45}{tema}
+\begin{frame}{Cómo invertir un producto mediante convolución}
+\begin{enumerate}
+\item Escribir la expresión como \(F(s)G(s)\), con dos factores reconocibles.
+\item Obtener \(f=\Lap^{-1}\{F\}\) y \(g=\Lap^{-1}\{G\}\).
+\item Formar \(\displaystyle\int_0^t f(u)g(t-u)\,\dd u\).
+\item Integrar respecto de \(u\) y expresar el resultado como función de \(t\).
+\end{enumerate}
 \end{frame}
 
 \Actividad{49}{ejemplo}
 \begin{frame}{Ejemplo: producto de transformadas}
+\textbf{Objetivo.} Invertir \(1/[s(s^2+4)]\) por convolución.
+\par\medskip
+\textbf{Resolución.} Tomamos \(F=1/s,\ G=1/(s^2+4)\); entonces \(f=1,\ g=\sin2t/2\).
 \[
-\Lap^{-1}\left\{\frac{1}{s(s^2+4)}\right\}
-=(1*\tfrac12\sin2t)(t).
-\]
-\[
-=\frac12\int_0^t\sin(2(t-u))\,\dd u
+(f*g)(t)=\frac12\int_0^t\sin(2(t-u))\,\dd u
 =\frac{1-\cos2t}{4}.
 \]
-El resultado coincide con el método de fracciones parciales.
 \par\medskip
-El producto puntual de funciones no se transforma, en general, en el producto de sus transformadas.
+\textbf{Conclusión.} \(\boxed{(1-\cos2t)/4}\) para \(t\ge0\).
 \end{frame}
 
 \Actividad{55}{ejercicio}
 \begin{frame}{Ejercicio: convolución}
-\E{Calcule \(\Lap^{-1}\{1/[s(s-1)]\}\) por convolución y compruebe con fracciones parciales.}
-\pause
-\Solu{\((1*e^t)(t)=\int_0^t e^{t-u}\,\dd u=e^t-1\).
-\[
-\frac1{s(s-1)}=\frac1{s-1}-\frac1s.
-\]}
+\E{Calcule \(\Lap^{-1}\{1/[s(s-1)]\}\) mediante convolución.}
 \end{frame}
 
-% Tiempo previsto: Impulsos y problemas integradores (30 min)
+\Actividad{67}{solucion}
+\begin{frame}{Solución del ejercicio: convolución}
+Los factores son \(1/s\) y \(1/(s-1)\). Sus inversas son \(1\) y \(e^t\).
+\[
+(1*e^t)(t)=\int_0^t e^{t-u}\,\dd u
+=e^t-1.
+\]
+Así, \(\boxed{\Lap^{-1}\{1/[s(s-1)]\}=e^t-1}\).
+\end{frame}
+
 \Actividad{70}{tema}
-\begin{frame}{Impulsos y problemas integradores}
-La delta de Dirac \(\delta_a\), \(a>0\), es una distribución, no una función ordinaria infinita en \(a\).
+\begin{frame}{Motivación: una entrada impulsiva}
+Una fuerza de duración muy pequeña puede transferir un impulso finito. Queremos representar ese efecto idealizado sin asignar un valor infinito a una función ordinaria.
+\par\medskip
+La delta de Dirac \(\delta_a\), \(a>0\), es una distribución:
 \[
 \langle\delta_a,\varphi\rangle=\varphi(a)
 \]
-para funciones de prueba suaves.
-\par\medskip
-Interpretada como medida puntual de masa uno en \(a\), su transformada es
+para funciones de prueba suaves. Como medida puntual de masa uno en \(a\), su transformada es
 \[
-\boxed{\Lap\{\delta(t-a)\}=e^{-as}}.
+\boxed{\Lap\{\delta(t-a)\}=e^{-as}.}
 \]
-Una fuerza impulsiva puede producir un salto en la velocidad.
+Una entrada impulsiva puede ocasionar un salto de la solución o de alguna derivada.
 \end{frame}
 
-\Actividad{77}{ejemplo}
-\begin{frame}{Ejemplo: ecuación con una fuerza escalón}
+\Actividad{74}{tema}
+\begin{frame}{Cómo resolver PVI con entradas escalón o impulso}
+\begin{enumerate}
+\item Transformar la EDO usando los datos iniciales.
+\item Transformar cada entrada: \(H(t-a)\mapsto e^{-as}/s\) y \(\delta(t-a)\mapsto e^{-as}\).
+\item Despejar \(Y(s)\) y separar el factor de retardo.
+\item Aplicar la inversa del factor restante y después la traslación en \(t\).
+\item Interpretar continuidad y saltos según el orden de la ecuación. En el caso impulsivo, entender la EDO en sentido distribucional.
+\end{enumerate}
+\end{frame}
+
+\Actividad{78}{ejemplo}
+\begin{frame}{Ejemplo: ecuación con una entrada escalón}
+\textbf{Objetivo.} Resolver \(y'+2y=H(t-1)\), \(y(0)=0\).
+\par\medskip
+\textbf{Resolución.} Transformamos y despejamos:
 \[
-y'+2y=H(t-1),\quad y(0)=0.
+(s+2)Y=e^{-s}/s,\quad Y=e^{-s}\frac1{s(s+2)}.
 \]
-\[
-(s+2)Y=\frac{e^{-s}}s,\quad
-Y=\frac{e^{-s}}{s(s+2)}.
-\]
-Por traslación,
-\[
-y=\tfrac12 H(t-1)(1-e^{-2(t-1)}).
-\]
-Es continua en \(1\), y satisface la ecuación clásica en ambos lados del punto de salto.
+La inversa del factor restante es \((1-e^{-2t})/2\). Aplicamos el retardo \(a=1\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=\frac12 H(t-1)(1-e^{-2(t-1)})}\). Es continua en \(1\); satisface la EDO clásica fuera del punto de salto.
 \end{frame}
 
 \Actividad{84}{ejemplo}
-\begin{frame}{Ejemplo: impulso en un sistema de segundo orden}
-\[
-y''+4y=\delta(t-1),\quad y(0)=y'(0)=0.
-\]
-\[
-(s^2+4)Y=e^{-s},\quad
-y=\tfrac12H(t-1)\sin(2(t-1)).
-\]
-La posición es continua, pero \(y'(1^+)-y'(1^-)=1\). El salto produce la delta en la segunda derivada distribucional.
+\begin{frame}{Ejemplo: impulso en segundo orden}
+\textbf{Objetivo.} Resolver \(y''+4y=\delta(t-1)\), \(y(0)=y'(0)=0\).
 \par\medskip
-No se exige que \(y''\) exista clásicamente en el instante del impulso.
+\textbf{Resolución.} Transformamos:
+\[
+(s^2+4)Y=e^{-s},\quad Y=e^{-s}\frac1{s^2+4}.
+\]
+La inversa del factor restante es \(\sin2t/2\). Aplicamos el retardo.
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=\tfrac12 H(t-1)\sin(2(t-1))}\). La posición es continua y el salto de velocidad en \(1\) es \(1\). La segunda derivada se interpreta distribucionalmente.
 \end{frame}
 
 \Actividad{90}{ejercicio}
-\begin{frame}{Ejercicio: impulsos y problemas integradores}
-\E{Resuelva \(y'+3y=\delta(t-2)\), \(y(0)=0\). Determine el salto de \(y\).}
-\pause
-\Solu{\(Y=e^{-2s}/(s+3)\), por lo tanto
+\begin{frame}{Ejercicio: impulsos}
+\E{Resuelva \(y'+3y=\delta(t-2)\), \(y(0)=0\), e indique el salto de la solución en \(t=2\).}
+\end{frame}
+
+\Actividad{98}{solucion}
+\begin{frame}{Solución del ejercicio: impulsos}
+Transformamos: \((s+3)Y=e^{-2s}\).
 \[
-y=H(t-2)e^{-3(t-2)}.
+Y=e^{-2s}\frac1{s+3},\qquad
+\boxed{y=H(t-2)e^{-3(t-2)}}.
 \]
-El salto en \(t=2\) es uno; fuera del impulso \(y'+3y=0\).}
+El límite izquierdo en \(2\) es \(0\) y el derecho es \(1\), por lo que el salto es \(1\). La EDO se satisface en sentido distribucional.
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item Traslación en \(s\): multiplicación por exponencial.
-\item Traslación en \(t\): retardo con Heaviside.
-\item Convolución: producto de transformadas.
-\item Delta: impulso distribucional.
+\item Traslación en \(s\): multiplicar por una exponencial.
+\item Traslación en \(t\): retrasar la función con Heaviside.
+\item Convolución: invertir un producto de transformadas.
+\item Delta: modelar un impulso puntual.
 \end{itemize}
-En el taller habrá que elegir el método y verificar el resultado, no solo aplicar una tabla.
+¿Qué cambia en la interpretación de la solución cuando la entrada contiene una delta?
+\end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto: propiedades de Laplace}
+\EjercicioPropuesto{Invierta \(e^{-3s}/[s(s+1)]\). Resuelva \(y''+y=\delta(t-2)\), \(y(0)=y'(0)=0\).}
 \end{frame}
 
 \Actividad{110}{tema}

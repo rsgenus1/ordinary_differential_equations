@@ -5,143 +5,216 @@
 \begin{frame}\titlepage\end{frame}
 
 \Actividad{30}{tema}
-\begin{frame}{Repaso}
-¿Cuál es la diferencia entre \(\Lap\{y'\}\) y \(Y'(s)\)?
+\begin{frame}{Repaso y objetivos}
+¿Cuál es la diferencia entre \(\Lap\{y'\}\) y \(Y'(s)\)? Recuerde las transformadas de \(1,t^n,e^{at},\cos bt,\sin bt\).
 \par\medskip
-Hoy: invertir transformadas por reconocimiento y fracciones parciales, y resolver problemas de valor inicial lineales.
+Hoy aprenderemos a recuperar la función original a partir de su transformada y resolveremos PVI con ese procedimiento.
 \end{frame}
 
-% Tiempo previsto: Transformada inversa (20 min)
 \Actividad{35}{tema}
-\begin{frame}{Transformada inversa}
-Si \(F=\Lap\{f\}\), escribimos \(f=\Lap^{-1}\{F\}\) en la clase de funciones consideradas.
+\begin{frame}{Motivación: recuperar la función original}
+En la clase anterior vimos que transformar una EDO permite pasar de derivadas a expresiones algebraicas. Si llegamos, por ejemplo, a
+\[
+Y(s)=\frac{3}{s^2+9},
+\]
+todavía necesitamos hallar \(y(t)\).
 \par\medskip
-La transformada determina una función continua de orden exponencial de manera única. Para funciones continuas a trozos, la igualdad se entiende en puntos de continuidad (o casi en todas partes).
-\par\medskip
+Si \(F=\Lap\{f\}\), escribimos \(f=\Lap^{-1}\{F\}\). En la clase de funciones continuas de orden exponencial, la inversa es única. Para funciones continuas a trozos, la igualdad vale en los puntos de continuidad.
 \[
 \Lap^{-1}\{\alpha F+\beta G\}=\alpha f+\beta g.
 \]
 \end{frame}
 
+\Actividad{39}{tema}
+\begin{frame}{Cómo calcular una transformada inversa}
+\begin{enumerate}
+\item Separar sumas y constantes mediante linealidad.
+\item Comparar cada término con una transformada conocida.
+\item Ajustar numeradores y denominadores; por ejemplo, \(1/s^{n+1}\) corresponde a \(t^n/n!\).
+\item Reescribir \(F(s)\) cuando no aparezca directamente en la tabla.
+\item Concluir con la función de \(t\), para \(t\ge0\).
+\end{enumerate}
+\end{frame}
+
 \Actividad{42}{ejemplo}
 \begin{frame}{Ejemplo: reconocer formas elementales}
+\textbf{Objetivo.} Encontrar la inversa de \(4/s^3+3s/(s^2+9)\).
+\par\medskip
+\textbf{Resolución.} Identificamos \(\Lap\{t^2\}=2/s^3\) y \(\Lap\{\cos3t\}=s/(s^2+9)\).
 \[
 \Lap^{-1}\left\{\frac{4}{s^3}+\frac{3s}{s^2+9}\right\}
 =2t^2+3\cos3t.
 \]
-Para \(\frac{5}{s^2+25}\), la inversa es \(\sin5t\).
 \par\medskip
-No confundir \(1/s^n\) con \(t^n\):
-\[
-\Lap^{-1}\{1/s^{n+1}\}=t^n/n!.
-\]
+\textbf{Conclusión.} \(\boxed{f(t)=2t^2+3\cos3t,\ t\ge0.}\)
 \end{frame}
 
-\Actividad{48}{ejercicio}
+\Actividad{46}{ejercicio}
 \begin{frame}{Ejercicio: transformada inversa}
 \E{Invierta \(F(s)=6/s^4-2/(s+3)+4/(s^2+4)\).}
-\pause
-\Solu{\[
-f(t)=t^3-2e^{-3t}+2\sin2t.
-\]}
 \end{frame}
 
-% Tiempo previsto: Fracciones parciales (25 min)
+\Actividad{53}{solucion}
+\begin{frame}{Solución del ejercicio: transformada inversa}
+Identificamos las transformadas de \(t^3\), \(e^{-3t}\) y \(\sin2t\):
+\[
+\frac{6}{s^4}=\Lap\{t^3\},\quad
+\frac1{s+3}=\Lap\{e^{-3t}\},\quad
+\frac2{s^2+4}=\Lap\{\sin2t\}.
+\]
+Por linealidad,
+\[
+\boxed{f(t)=t^3-2e^{-3t}+2\sin2t.}
+\]
+\end{frame}
+
 \Actividad{55}{tema}
-\begin{frame}{Fracciones parciales}
-Cuando \(F(s)\) es racional propia, factorice el denominador y descomponga antes de aplicar la tabla.
+\begin{frame}{Motivación: fracciones parciales}
+La expresión
 \[
-\frac{2s+1}{(s+1)(s+2)}
-=\frac{A}{s+1}+\frac{B}{s+2}.
+F(s)=\frac{2s+1}{(s+1)(s+2)}
 \]
-Por comparación: \(A+B=2,\ 2A+B=1\), luego \(A=-1,B=3\).
-\[
-f(t)=-e^{-t}+3e^{-2t}.
-\]
+no aparece directamente en la tabla. Pero si la escribimos como una suma de términos con denominadores \(s+1\) y \(s+2\), podemos invertir cada uno por separado.
+\par\medskip
+La descomposición en fracciones parciales permite convertir una función racional propia en una suma de expresiones más sencillas.
+\end{frame}
+
+\Actividad{58}{tema}
+\begin{frame}{Cómo invertir una función racional propia}
+\begin{enumerate}
+\item Factorizar el denominador.
+\item Para un factor lineal \((s+a)^m\), incluir todos los términos \(A_j/(s+a)^j\), \(1\le j\le m\).
+\item Para un factor cuadrático irreducible repetido, usar numeradores lineales sobre cada potencia del factor.
+\item Eliminar denominadores e igualar coeficientes para encontrar las constantes.
+\item Aplicar la tabla a cada término. Completar cuadrados y ajustar numeradores cuando sea necesario.
+\end{enumerate}
 \end{frame}
 
 \Actividad{62}{ejemplo}
-\begin{frame}{Ejemplo: factores repetidos}
-Para un factor \((s+a)^m\), incluya todos los denominadores \((s+a)^j\), \(1\le j\le m\).
-\[
-\frac1{s(s+1)^2}=\frac1s-\frac1{s+1}-\frac1{(s+1)^2}.
-\]
-Como \(\Lap\{te^{-t}\}=1/(s+1)^2\), resulta
-\(f=1-e^{-t}-te^{-t}\).
+\begin{frame}{Ejemplo: factores lineales distintos}
+\textbf{Objetivo.} Invertir \(F(s)=(2s+1)/[(s+1)(s+2)]\).
 \par\medskip
-La última entrada se obtiene por integración por partes o derivando la transformada de \(e^{-t}\).
+\textbf{Resolución.} Escribimos \(F=A/(s+1)+B/(s+2)\). Al eliminar denominadores,
+\[
+2s+1=A(s+2)+B(s+1).
+\]
+De \(A+B=2,\ 2A+B=1\), resulta \(A=-1,\ B=3\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{f(t)=-e^{-t}+3e^{-2t}}\).
 \end{frame}
 
-\Actividad{69}{ejercicio}
+\Actividad{66}{ejemplo}
+\begin{frame}{Ejemplo: factores repetidos}
+\textbf{Objetivo.} Invertir \(1/[s(s+1)^2]\).
+\par\medskip
+\textbf{Resolución.} Usamos \(A/s+B/(s+1)+C/(s+1)^2\). Al comparar coeficientes se obtiene \(A=1,\ B=-1,\ C=-1\).
+\[
+\Lap\{te^{-t}\}=-\frac{\dd}{\dd s}\frac1{s+1}=\frac1{(s+1)^2}.
+\]
+\par\medskip
+\textbf{Conclusión.} \(\boxed{f(t)=1-e^{-t}-te^{-t}}\).
+\end{frame}
+
+\Actividad{70}{ejercicio}
 \begin{frame}{Ejercicio: fracciones parciales}
 \E{Invierta \(F(s)=1/[s(s+2)]\) y \(G(s)=(s+1)/(s^2+4)\).}
-\pause
-\Solu{\(F=\tfrac12(1/s-1/(s+2))\), por tanto \(f(t)=(1-e^{-2t})/2\).
-\par
-\(g(t)=\cos2t+\tfrac12\sin2t\).}
 \end{frame}
 
-% Tiempo previsto: Resolver PVI por Laplace (20 min)
-\Actividad{80}{tema}
-\begin{frame}{Resolver PVI por Laplace}
-Para \(y''+ay'+by=g(t)\) con \(y(0)=y_0,\ y'(0)=v_0\),
+\Actividad{78}{solucion}
+\begin{frame}{Solución del ejercicio: fracciones parciales}
+Para \(F\), descomponemos:
 \[
-(s^2+as+b)Y(s)=G(s)+(s+a)y_0+v_0.
+\frac1{s(s+2)}=\frac12\left(\frac1s-\frac1{s+2}\right)
+\Rightarrow \boxed{f(t)=\frac{1-e^{-2t}}2}.
 \]
+Para \(G\), separamos \(s/(s^2+4)+1/(s^2+4)\).
+\[
+\boxed{g(t)=\cos2t+\tfrac12\sin2t.}
+\]
+\end{frame}
+
+\Actividad{80}{tema}
+\begin{frame}{Motivación: resolver un PVI por Laplace}
+Queremos resolver \(y''+ay'+by=g(t)\) con \(y(0)=y_0,\ y'(0)=v_0\). Antes resolvíamos primero la familia y luego las constantes.
+\par\medskip
+Con Laplace podemos incorporar los datos desde el comienzo:
+\[
+(s^2Y-sy_0-v_0)+a(sY-y_0)+bY=G.
+\]
+Así obtenemos
+\[
+\boxed{Y(s)=\frac{G(s)+(s+a)y_0+v_0}{s^2+as+b}.}
+\]
+Suponemos que las transformadas necesarias existen en un semieje común.
+\end{frame}
+
+\Actividad{83}{tema}
+\begin{frame}{Cómo resolver un PVI por Laplace}
 \begin{enumerate}
-\item Transformar la ecuación y usar condiciones iniciales.
-\item Despejar \(Y(s)\).
-\item Invertir y verificar el PVI.
+\item Transformar ambos lados de la EDO usando linealidad.
+\item Reemplazar las transformadas de derivadas e introducir los datos iniciales.
+\item Despejar \(Y(s)\) en la ecuación algebraica.
+\item Descomponer o reescribir \(Y(s)\) si hace falta.
+\item Aplicar la transformada inversa y concluir con \(y(t)\).
 \end{enumerate}
-Suponemos que las funciones y derivadas necesarias tienen transformada en un semieje común.
 \end{frame}
 
 \Actividad{86}{ejemplo}
 \begin{frame}{Ejemplo: ecuación de segundo orden}
+\textbf{Objetivo.} Resolver \(y''+y=0\), \(y(0)=2,\ y'(0)=3\), mediante Laplace.
+\par\medskip
+\textbf{Resolución.} Transformamos:
 \[
-y''+y=0,\quad y(0)=2,\ y'(0)=3.
+s^2Y-2s-3+Y=0.
 \]
+Despejamos y separamos:
 \[
-(s^2+1)Y=2s+3,\qquad
-Y=\frac{2s}{s^2+1}+\frac3{s^2+1}.
+Y=\frac{2s+3}{s^2+1}=\frac{2s}{s^2+1}+\frac3{s^2+1}.
 \]
-\[
-y=2\cos t+3\sin t.
-\]
-Verificación: \(y''=-y\), los datos iniciales son \(2,3\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=2\cos t+3\sin t,\ t\ge0}\).
 \end{frame}
 
 \Actividad{91}{ejercicio}
-\begin{frame}{Ejercicio: resolver pvi por laplace}
-\E{Resuelva \(y'+2y=1,\ y(0)=0\) por Laplace.}
-\pause
-\Solu{\((s+2)Y=1/s\).
+\begin{frame}{Ejercicio: resolver un PVI por Laplace}
+\E{Resuelva \(y'+2y=1,\ y(0)=0\), utilizando la transformada de Laplace.}
+\end{frame}
+
+\Actividad{98}{solucion}
+\begin{frame}{Solución del ejercicio: resolver un PVI por Laplace}
+Transformamos: \(sY-0+2Y=1/s\). Despejamos:
 \[
-Y=\frac1{s(s+2)},\quad y=\tfrac12(1-e^{-2t}).
+Y=\frac1{s(s+2)}=\frac12\left(\frac1s-\frac1{s+2}\right).
 \]
-Se verifica \(y(0)=0\), \(y'+2y=1\).}
+Aplicamos la inversa a cada término:
+\[
+\boxed{y(t)=\tfrac12(1-e^{-2t}),\quad t\ge0.}
+\]
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item Invertir significa identificar una función cuya transformada es \(F\).
-\item Las fracciones parciales transforman una expresión racional en formas conocidas.
-\item Laplace incorpora condiciones iniciales en la ecuación algebraica para \(Y\).
+\item Invertir una transformada significa recuperar la función original.
+\item Las fracciones parciales permiten reconocer formas de la tabla.
+\item Laplace incorpora los datos iniciales en la ecuación algebraica.
 \end{itemize}
-¿Qué ventaja ofrece este procedimiento respecto del método de la ecuación característica?
+¿Qué ventaja ofrece este procedimiento respecto del método característico?
+\end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto: inversa y PVI}
+\EjercicioPropuesto{Invierta \(1/[s(s+3)]\). Resuelva \(y''+4y=0,\ y(0)=1,\ y'(0)=2\) mediante Laplace.}
 \end{frame}
 
 \Actividad{110}{tema}
 \begin{frame}{Primer teorema de traslación}
 \opcional
-Si \(\Lap\{f\}=F(s)\), entonces, donde exista,
+¿Cómo invertir expresiones en las que aparece \(s-a\) en lugar de \(s\)? Si \(F=\Lap\{f\}\), entonces
 \[
 \Lap\{e^{at}f(t)\}=F(s-a).
 \]
-Se deduce reemplazando \(e^{-st}e^{at}\) por \(e^{-(s-a)t}\).
-\par\medskip
-Ejemplo: \(\Lap^{-1}\{1/[(s-2)^2+9]\}=e^{2t}\sin(3t)/3\).
+Lo retomaremos en la clase 16.
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}

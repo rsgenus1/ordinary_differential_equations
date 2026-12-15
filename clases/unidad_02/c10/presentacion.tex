@@ -3,97 +3,124 @@
 \begin{document}
 \Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+
 \Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos}
-¿Cuándo deja de ser práctico el método de coeficientes indeterminados? ¿Qué información aporta un Wronskiano no nulo?
+¿Por qué no podemos aplicar la tabla de coeficientes indeterminados a cualquier término derecho? ¿Cómo se obtiene el Wronskiano de dos soluciones?
 \par\medskip
-Hoy: deducir variación de parámetros y modelar, resolver e interpretar un sistema masa-resorte.
+Hoy encontraremos particulares por variación de parámetros y aplicaremos las ecuaciones de segundo orden a un sistema masa-resorte.
 \end{frame}
 
-% Tiempo previsto: Variación de parámetros (35 min)
 \Actividad{10}{tema}
-\begin{frame}{Variación de parámetros}
-En \(I\), considere
+\begin{frame}{Motivación: variación de parámetros}
+Queremos resolver
 \[
 y''+p(x)y'+q(x)y=g(x)
 \]
-con \(p,q,g\) continuas. Sean \(y_1,y_2\) una base de soluciones homogéneas.
+en un intervalo donde \(p,q,g\) son continuas, incluso cuando la tabla de ensayos no funciona.
+\par\medskip
+Si conocemos dos soluciones independientes \(y_1,y_2\) de la homogénea, su familia es \(C_1y_1+C_2y_2\).
+\par\medskip
+La idea es permitir que las constantes varíen con \(x\):
 \[
 y_p=u_1(x)y_1(x)+u_2(x)y_2(x).
 \]
-Imponemos \(u_1'y_1+u_2'y_2=0\) para simplificar la primera derivada. Al sustituir en la EDO resulta \(u_1'y_1'+u_2'y_2'=g\).
 \end{frame}
 
-\Actividad{17}{tema}
-\begin{frame}{Resolver el sistema para los parámetros}
+\Actividad{14}{tema}
+\begin{frame}{Cómo obtener las funciones de los parámetros}
+Imponemos \(u_1'y_1+u_2'y_2=0\). Entonces \(y_p'=u_1y_1'+u_2y_2'\).
+\par\medskip
+Al derivar otra vez y sustituir en la EDO, se anulan los términos correspondientes a las homogéneas. Queda
 \[
-\begin{pmatrix}y_1&y_2\\y_1'&y_2'\end{pmatrix}
-\begin{pmatrix}u_1'\\u_2'\end{pmatrix}=
-\begin{pmatrix}0\\g\end{pmatrix}.
+\begin{cases}
+u_1'y_1+u_2'y_2=0,\\
+u_1'y_1'+u_2'y_2'=g.
+\end{cases}
 \]
-Como \(W\ne0\) en \(I\),
+El determinante es el Wronskiano \(W\ne0\), de donde
 \[
 \boxed{u_1'=-\frac{y_2g}{W},\qquad u_2'=\frac{y_1g}{W}.}
 \]
-Integrar en \(I\), elegir constantes cero (se absorben en \(y_h\)).
-\par\medskip
-Si la ecuación original tiene coeficiente principal \(a_2(x)\), primero normalizar y usar \(g/a_2\).
+\end{frame}
+
+\Actividad{18}{tema}
+\begin{frame}{Procedimiento de variación de parámetros}
+\begin{enumerate}
+\item Normalizar la EDO e identificar el término derecho \(g\).
+\item Resolver la homogénea y elegir una base \(y_1,y_2\).
+\item Calcular \(W=y_1y_2'-y_1'y_2\).
+\item Calcular \(u_1',u_2'\) mediante las fórmulas e integrar sin constantes adicionales.
+\item Formar \(y_p=u_1y_1+u_2y_2\).
+\item Concluir con \(y=C_1y_1+C_2y_2+y_p\) en el intervalo regular; imponer datos si procede.
+\end{enumerate}
 \end{frame}
 
 \Actividad{23}{ejemplo}
-\begin{frame}{Ejemplo: fuera de coeficientes indeterminados}
+\begin{frame}{Ejemplo: resolver fuera de la tabla de ensayos}
+\textbf{Objetivo.} Resolver \(y''+y=\sec x\) en \((-\pi/2,\pi/2)\).
+\par\medskip
+\textbf{Resolución.} La ecuación está normalizada, \(g=\sec x\). La base homogénea es \(y_1=\cos x,\ y_2=\sin x\) y
 \[
-y''+y=\sec x,\quad -\pi/2<x<\pi/2.
+W=\cos^2x+\sin^2x=1.
 \]
-\(y_1=\cos x,\ y_2=\sin x,\ W=1\).
+Por las fórmulas:
 \[
-u_1'=-\tan x,\quad u_2'=1,
-\quad u_1=\ln(\cos x),\ u_2=x.
+u_1'=-\sin x\sec x=-\tan x,\quad
+u_2'=\cos x\sec x=1.
 \]
+\end{frame}
+
+\Actividad{28}{ejemplo}
+\begin{frame}{Ejemplo: integrar y formar la solución}
+\textbf{Resolución (continuación).} Integramos:
+\[
+u_1=\ln(\cos x),\qquad u_2=x.
+\]
+En el intervalo elegido, \(\cos x>0\). Por ello
 \[
 y_p=\cos x\ln(\cos x)+x\sin x.
 \]
-La general añade \(C_1\cos x+C_2\sin x\).
+\textbf{Conclusión.} La familia general es
+\[
+\boxed{y=C_1\cos x+C_2\sin x+\cos x\ln(\cos x)+x\sin x}
+\]
+en \((-\pi/2,\pi/2)\).
 \end{frame}
 
-\Actividad{32}{ejemplo}
-\begin{frame}{Ejemplo: verificación de la solución particular}
-Para \(y_p=\cos x\ln(\cos x)+x\sin x\),
-\[
-y_p'=-\sin x\ln(\cos x)+x\cos x.
-\]
-\[
-y_p''=-\cos x\ln(\cos x)
-+\frac{\sin^2 x}{\cos x}+\cos x-x\sin x.
-\]
-Sumando \(y_p''+y_p\):
-\[
-\frac{\sin^2 x+\cos^2 x}{\cos x}=\sec x.
-\]
-\end{frame}
-
-\Actividad{36}{ejercicio}
+\Actividad{33}{ejercicio}
 \begin{frame}{Ejercicio: variación de parámetros}
-\E{Use variación de parámetros en \(y''=1/x\), \(x>0\), con \(y_1=1,y_2=x\).}
-\pause
-\Solu{\(W=1,\ u_1'=-1,\ u_2'=1/x\).
-Así \(y_p=-x+x\ln x\), y \(y=C_1+C_2x+x\ln x-x\). La segunda derivada es \(1/x\).}
+\E{Resuelva \(y''=1/x\), para \(x>0\), por variación de parámetros. Use \(y_1=1,y_2=x\).}
 \end{frame}
 
-% Tiempo previsto: Modelo masa-resorte (25 min)
+\Actividad{42}{solucion}
+\begin{frame}{Solución del ejercicio: variación de parámetros}
+Como \(W=1\) y \(g=1/x\),
+\[
+u_1'=-1,\quad u_2'=1/x,\quad
+u_1=-x,\quad u_2=\ln x.
+\]
+La particular es \(y_p=-x+x\ln x\).
+\[
+\boxed{y=C_1+C_2x-x+x\ln x,\qquad x>0.}
+\]
+\end{frame}
+
 \Actividad{45}{tema}
-\begin{frame}{Modelo masa-resorte}
-Sea \(x(t)\) el desplazamiento respecto del equilibrio estático.
+\begin{frame}{Motivación: modelo masa-resorte}
+Queremos describir el movimiento de una masa unida a un resorte a partir de su posición y velocidad iniciales.
+\par\medskip
+Sea \(x(t)\) el desplazamiento desde el equilibrio. Por la ley de Hooke, la fuerza del resorte es \(-kx\). Si hay amortiguamiento viscoso, la fuerza adicional es \(-cx'\).
 \[
 mx''=-kx-cx'+F(t).
 \]
+La segunda ley de Newton da
 \[
 \boxed{mx''+cx'+kx=F(t)},\quad m,k>0,\ c\ge0.
 \]
-Sistema ideal: ley de Hooke lineal, amortiguamiento viscoso y masa constante.
 \end{frame}
 
-\Actividad{50}{tema}
+\Actividad{48}{tema}
 \begin{frame}{Convención física y unidades}
 \begin{columns}[T]
 \column{.46\textwidth}
@@ -120,41 +147,55 @@ Si \(x\) se mide desde el equilibrio, la gravedad constante ya se ha compensado.
 \end{columns}
 \end{frame}
 
+\Actividad{52}{tema}
+\begin{frame}{Cómo resolver un movimiento libre}
+\begin{enumerate}
+\item Identificar \(m,k,c\), el desplazamiento inicial y la velocidad inicial.
+\item Para movimiento libre \(F=0\), escribir \(mx''+cx'+kx=0\).
+\item Resolver el polinomio \(mr^2+cr+k=0\) y construir la familia.
+\item Imponer los datos iniciales.
+\item Interpretar el movimiento. Si \(c=0\), \(\omega=\sqrt{k/m}\), \(T=2\pi/\omega\), y para \(A\cos\omega t+B\sin\omega t\), amplitud \(=\sqrt{A^2+B^2}\).
+\end{enumerate}
+\end{frame}
+
 \Actividad{55}{ejemplo}
 \begin{frame}{Ejemplo: movimiento libre no amortiguado}
-\(m=2\,\mathrm{kg}\), \(k=18\,\mathrm{N/m}\), \(c=0\), \(F=0\).
-\[
-x''+9x=0,\qquad x(0)=0.1,\ x'(0)=0.
-\]
-\[
-x(t)=0.1\cos(3t),\qquad T=2\pi/3\ \mathrm{s}.
-\]
-El movimiento tiene amplitud \(0.1\) m y frecuencia angular \(3\) rad/s.
+\textbf{Objetivo.} Para \(m=2\), \(k=18\), \(c=0\) y \(F=0\), hallar el movimiento con \(x(0)=0.1\) m y \(x'(0)=0\).
+\par\medskip
+\textbf{Resolución.} La EDO es \(x''+9x=0\). Sus raíces son \(\pm3i\); la familia es \(A\cos3t+B\sin3t\). Los datos dan \(A=0.1,\ 3B=0\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{x(t)=0.1\cos3t}\) m, \(t\ge0\). Amplitud \(0.1\) m y período \(2\pi/3\) s.
 \end{frame}
 
-\Actividad{62}{ejercicio}
+\Actividad{60}{ejercicio}
 \begin{frame}{Ejercicio: modelo masa-resorte}
-\E{Para \(m=1,\ k=4,\ c=0,\ F=0\), \(x(0)=0,\ x'(0)=2\), determine el desplazamiento y la amplitud.}
-\pause
-\Solu{\(x''+4x=0\). Se obtiene \(x(t)=\sin(2t)\) m, amplitud \(1\) m y período \(\pi\) s.}
+\E{Para \(m=1\) kg, \(k=4\) N/m, \(c=0,\ F=0\), \(x(0)=0,\ x'(0)=2\) m/s, determine el desplazamiento, la amplitud y el período.}
 \end{frame}
 
-% Tiempo previsto: Amortiguamiento (30 min)
-\Actividad{70}{tema}
-\begin{frame}{Amortiguamiento}
-Para \(F=0\), el polinomio característico es \(mr^2+cr+k\).
+\Actividad{67}{solucion}
+\begin{frame}{Solución del ejercicio: modelo masa-resorte}
+La ecuación es \(x''+4x=0\), con raíces \(\pm2i\). La familia es \(A\cos2t+B\sin2t\).
 \[
-\Delta=c^2-4mk.
+A=0,\quad 2B=2,\qquad \boxed{x(t)=\sin2t}.
 \]
+La amplitud es \(1\) m y el período es \(\pi\) s.
+\end{frame}
+
+\Actividad{70}{tema}
+\begin{frame}{Amortiguamiento: clasificar el movimiento}
+¿Qué cambia cuando existe una fuerza que se opone a la velocidad?
+\par\medskip
+Para \(F=0\), \(mr^2+cr+k=0\). Calculamos \(\Delta=c^2-4mk\):
 \begin{itemize}
-\item \(\Delta>0\): sobreamortiguado; dos raíces reales negativas.
-\item \(\Delta=0\): amortiguamiento crítico; raíz doble negativa.
-\item \(\Delta<0,\ c>0\): subamortiguado; par complejo con parte real negativa.
+\item \(\Delta>0\): sobreamortiguado, dos raíces reales negativas.
+\item \(\Delta=0\): crítico, raíz real doble negativa.
+\item \(\Delta<0,\ c>0\): subamortiguado, par complejo con parte real negativa.
 \item \(c=0\): oscilación sin amortiguamiento.
 \end{itemize}
+Una vez identificado el régimen, usamos el método característico y los datos iniciales.
 \end{frame}
 
-\Actividad{78}{tema}
+\Actividad{76}{tema}
 \begin{frame}{Comparar respuestas con los mismos datos}
 \centering
 \begin{tikzpicture}[x=.95cm,y=1.9cm]
@@ -171,34 +212,51 @@ Para \(F=0\), el polinomio característico es \(mr^2+cr+k\).
 \(m=1,k=4,x(0)=1,x'(0)=0\); \(c=1,4,5\), respectivamente.
 \end{frame}
 
-\Actividad{85}{ejercicio}
-\begin{frame}{Ejemplo y ejercicio: amortiguamiento}
-Para \(x''+4x'+4x=0\), \(x(0)=1,\ x'(0)=0\), la raíz es \(-2\) doble:
+\Actividad{81}{ejemplo}
+\begin{frame}{Ejemplo: amortiguamiento crítico}
+\textbf{Objetivo.} Resolver \(x''+4x'+4x=0\), con \(x(0)=1,\ x'(0)=0\), y clasificar el movimiento.
+\par\medskip
+\textbf{Resolución.} El polinomio es \((r+2)^2\); hay amortiguamiento crítico. Escribimos \(x=(A+Bt)e^{-2t}\). Los datos dan \(A=1,\ B-2A=0\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{x=(1+2t)e^{-2t}}\), para \(t\ge0\).
+\end{frame}
+
+\Actividad{86}{ejercicio}
+\begin{frame}{Ejercicio: clasificar y resolver el movimiento}
+\E{Clasifique \(x''+2x'+5x=0\), con \(x(0)=1,\ x'(0)=0\), y resuelva.}
+\end{frame}
+
+\Actividad{97}{solucion}
+\begin{frame}{Solución del ejercicio: clasificar y resolver el movimiento}
+Las raíces son \(-1\pm2i\), así que el movimiento es subamortiguado.
 \[
-x=(1+2t)e^{-2t}.
+x=e^{-t}(A\cos2t+B\sin2t).
 \]
-\E{Clasifique \(x''+2x'+5x=0\), con los mismos datos, y resuelva.}
-\pause
-\Solu{Raíces \(-1\pm2i\), subamortiguado.
-\(x=e^{-t}(\cos2t+\tfrac12\sin2t)\).}
+Los datos dan \(A=1,\ -A+2B=0\), por lo que \(B=1/2\).
+\[
+\boxed{x=e^{-t}(\cos2t+\tfrac12\sin2t).}
+\]
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item Variación de parámetros: normalizar, usar una base, resolver el sistema.
-\item Masa-resorte: plantear el modelo antes de calcular.
-\item Discriminante y raíces describen el régimen dinámico.
+\item Variación de parámetros usa una base homogénea y permite términos derechos generales bajo regularidad.
+\item En masa-resorte se plantea el modelo antes de resolver.
+\item Las raíces permiten clasificar el movimiento y los datos determinan las constantes.
 \end{itemize}
-¿Qué diferencia hay entre el desplazamiento y la amplitud?
+¿Por qué la amplitud de una oscilación no es lo mismo que el desplazamiento?
+\end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto: variación de parámetros y resorte}
+\EjercicioPropuesto{Resuelva \(y''+y=\sec x\) con datos \(y(0)=1,\ y'(0)=0\). Para \(x''+6x'+9x=0\), con \(x(0)=2,\ x'(0)=0\), clasifique y resuelva.}
 \end{frame}
 
 \Actividad{110}{tema}
-\begin{frame}{Extensión: movimiento forzado}
+\begin{frame}{Movimiento forzado}
 \opcional
-Para \(x''+4x=\cos2t\), una solución particular es \(x_p=(t/4)\sin2t\).
-\par\medskip
-La frecuencia de la fuerza coincide con la natural del oscilador ideal sin amortiguamiento: aparece resonancia. El crecimiento ilimitado es una predicción del modelo ideal.
+Si \(x''+4x=\cos2t\), la particular \(x_p=(t/4)\sin2t\) se obtiene por resonancia, como en la clase anterior. El crecimiento ilimitado es una predicción de un modelo ideal sin amortiguamiento.
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}

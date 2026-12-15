@@ -3,27 +3,27 @@
 \begin{document}
 \Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+
 \Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos}
-Calcule \(\int_0^b e^{-st}\,\dd t\), para \(s>0\), y determine el límite cuando \(b\to\infty\).
+Calcule \(\int_0^b e^{-st}\,\dd t\) para \(s>0\) y tome el límite cuando \(b\to\infty\).
 \par\medskip
-Hoy: definir la transformada, verificar cuándo existe, calcular transformadas elementales y distinguir dos operaciones de derivación.
+Hoy aprenderemos a transformar funciones de \(t\) en funciones de \(s\), calcular transformadas y preparar un método algebraico para resolver PVI.
 \end{frame}
 
-% Tiempo previsto: Definición y existencia (30 min)
 \Actividad{10}{tema}
-\begin{frame}{Definición y existencia}
-Para \(f:[0,\infty)\to\R\) localmente integrable, definimos la transformada unilateral
-\[
-\boxed{\Lap\{f\}(s)=F(s)=\int_0^\infty e^{-st}f(t)\,\dd t}
-\]
-en los valores reales de \(s\) donde converge la integral impropia.
+\begin{frame}{Motivación y definición de la transformada de Laplace}
+En la unidad anterior resolvimos EDO usando derivadas y polinomios característicos. Buscamos otra herramienta que convierta las derivadas en expresiones algebraicas e incorpore los datos iniciales.
 \par\medskip
-Se trata de una función de \(s\), no de \(t\). Para esta unidad trabajaremos con \(s\) real.
+Para \(f:[0,\infty)\to\R\) localmente integrable, definimos
+\[
+\boxed{F(s)=\Lap\{f(t)\}(s)=\int_0^\infty e^{-st}f(t)\,\dd t}
+\]
+para los valores de \(s\) donde la integral impropia converge. La nueva función depende de \(s\), no de \(t\).
 \end{frame}
 
-\Actividad{17}{tema}
-\begin{frame}{Condiciones suficientes}
+\Actividad{15}{tema}
+\begin{frame}{Cuándo existe la transformada}
 \begin{block}{Teorema}
 Si \(f\) es continua a trozos en cada intervalo compacto de \([0,\infty)\) y de orden exponencial, es decir, existen \(M>0,c,T\) tales que
 \[
@@ -37,46 +37,68 @@ La estimación en la cola es
 Las condiciones son suficientes, no necesarias.
 \end{frame}
 
-\Actividad{23}{ejemplo}
-\begin{frame}{Ejemplo: cálculo desde la definición}
-Para \(f(t)=e^{at}\),
-\[
-F(s)=\lim_{b\to\infty}
-\int_0^b e^{-(s-a)t}\,\dd t
-=\frac1{s-a},\qquad s>a.
-\]
-En particular, \(\Lap\{1\}=1/s\) para \(s>0\).
+\Actividad{20}{tema}
+\begin{frame}{Cómo calcular una transformada desde la definición}
+\begin{enumerate}
+\item Identificar \(f(t)\) y escribir \(\int_0^\infty e^{-st}f(t)\,\dd t\).
+\item Reemplazar el infinito por un límite: \(\lim_{b\to\infty}\int_0^b e^{-st}f(t)\,\dd t\).
+\item Calcular la integral en el intervalo finito.
+\item Tomar el límite e indicar los valores de \(s\) para los que existe.
+\end{enumerate}
+\end{frame}
+
+\Actividad{24}{ejemplo}
+\begin{frame}{Ejemplo: calcular una transformada exponencial}
+\textbf{Objetivo.} Encontrar \(\Lap\{e^{at}\}\) a partir de la definición.
 \par\medskip
-La fórmula racional fuera de la región de convergencia no representa necesariamente la integral original.
-\end{frame}
-
-\Actividad{30}{ejercicio}
-\begin{frame}{Linealidad y ejercicio}
-Si ambas transformadas existen en un valor de \(s\),
+\textbf{Resolución.} Para \(s\ne a\),
 \[
-\Lap\{\alpha f+\beta g\}=\alpha F+\beta G.
+\int_0^b e^{-(s-a)t}\,\dd t
+=\frac{1-e^{-(s-a)b}}{s-a}.
 \]
-\E{Calcule \(\Lap\{3e^{2t}-2\}\) y dé una región de convergencia.}
-\pause
-\Solu{\(3/(s-2)-2/s\), para \(s>2\).}
+El límite es finito si \(s>a\); para \(s=a\) la integral es \(b\), y para \(s<a\) diverge.
+\par\medskip
+\textbf{Conclusión.} \(\boxed{F(s)=1/(s-a),\ s>a}\). Con \(a=0\), resulta \(\Lap\{1\}=1/s\).
 \end{frame}
 
-% Tiempo previsto: Potencias y funciones trigonométricas (30 min)
+\Actividad{29}{tema}
+\begin{frame}{Linealidad}
+Para evitar repetir integraciones, podemos aprovechar las transformadas ya conocidas. Si \(F=\Lap\{f\}\) y \(G=\Lap\{g\}\) existen en un valor de \(s\),
+\[
+\boxed{\Lap\{\alpha f+\beta g\}=\alpha F+\beta G.}
+\]
+Esto se deduce de la linealidad de la integral y del límite.
+\par\medskip
+Para calcular una combinación, transformar cada término por separado y trabajar en una región común de convergencia.
+\end{frame}
+
+\Actividad{32}{ejercicio}
+\begin{frame}{Ejercicio: linealidad}
+\E{Calcule \(\Lap\{3e^{2t}-2\}\) e indique una región de convergencia.}
+\end{frame}
+
+\Actividad{38}{solucion}
+\begin{frame}{Solución del ejercicio: linealidad}
+Usamos \(\Lap\{e^{2t}\}=1/(s-2)\), para \(s>2\), y \(\Lap\{1\}=1/s\), para \(s>0\).
+\[
+\boxed{\Lap\{3e^{2t}-2\}=\frac3{s-2}-\frac2s,\qquad s>2.}
+\]
+\end{frame}
+
 \Actividad{40}{tema}
-\begin{frame}{Potencias y funciones trigonométricas}
-Por integración por partes, para \(s>0\),
+\begin{frame}{Transformadas de potencias}
+Queremos calcular \(\Lap\{t^n\}\) sin integrar desde cero cada vez. Para \(s>0\), por partes,
 \[
-I_n=\int_0^\infty t^ne^{-st}\,\dd t
-=\frac ns I_{n-1},\quad I_0=\frac1s.
+I_n=\int_0^\infty t^ne^{-st}\,\dd t=\frac ns I_{n-1}\quad(n\ge1).
 \]
-El término de borde se anula para \(n\ge1\).
+Como \(I_0=1/s\), resulta
 \[
-\boxed{\Lap\{t^n\}=\frac{n!}{s^{n+1}},\quad n=0,1,\dots}
+\boxed{\Lap\{t^n\}=\frac{n!}{s^{n+1}},\qquad n=0,1,\dots.}
 \]
 \end{frame}
 
-\Actividad{47}{tema}
-\begin{frame}{Seno y coseno}
+\Actividad{45}{tema}
+\begin{frame}{Transformadas de seno y coseno}
 Por integración directa o usando \(e^{ibt}=\cos bt+i\sin bt\),
 \[
 \int_0^\infty e^{-st}e^{ibt}\,\dd t
@@ -89,7 +111,7 @@ Separar partes real e imaginaria:
 \]
 \end{frame}
 
-\Actividad{53}{tema}
+\Actividad{50}{tema}
 \begin{frame}{Tabla mínima de trabajo}
 \[
 \begin{array}{c|c|c}
@@ -104,80 +126,122 @@ e^{at}&1/(s-a)&s>a\\
 No es una tabla para memorizar sin comprender: cada entrada se obtiene de la integral.
 \end{frame}
 
-\Actividad{58}{ejercicio}
-\begin{frame}{Ejercicio: potencias y funciones trigonométricas}
-\E{Halle la transformada de \(f(t)=2t^3-4\sin(2t)+e^{-t}\) para \(s>0\).}
-\pause
-\Solu{\[
-F(s)=\frac{12}{s^4}-\frac8{s^2+4}+\frac1{s+1}.
-\]}
+\Actividad{54}{ejemplo}
+\begin{frame}{Ejemplo: usar la tabla y la linealidad}
+\textbf{Objetivo.} Calcular \(\Lap\{t^2+3\cos(2t)\}\).
+\par\medskip
+\textbf{Resolución.} Por linealidad, identificamos la potencia \(n=2\) y la frecuencia \(b=2\):
+\[
+\Lap\{t^2\}=2/s^3,\quad \Lap\{\cos2t\}=s/(s^2+4).
+\]
+\par\medskip
+\textbf{Conclusión.} \(\boxed{F(s)=2/s^3+3s/(s^2+4),\ s>0}\).
 \end{frame}
 
-% Tiempo previsto: Derivada de la transformada (30 min)
+\Actividad{59}{ejercicio}
+\begin{frame}{Ejercicio: potencias y funciones trigonométricas}
+\E{Halle la transformada de \(2t^3-4\sin(2t)+e^{-t}\) para \(s>0\).}
+\end{frame}
+
+\Actividad{67}{solucion}
+\begin{frame}{Solución del ejercicio: potencias y funciones trigonométricas}
+Identificamos \(n=3,\ b=2,\ a=-1\) en la tabla y aplicamos linealidad:
+\[
+\boxed{F(s)=\frac{12}{s^4}-\frac8{s^2+4}+\frac1{s+1},\quad s>0.}
+\]
+\end{frame}
+
 \Actividad{70}{tema}
 \begin{frame}{Derivada de la transformada}
-Bajo las hipótesis de continuidad a trozos y orden exponencial, para \(s>c\), se puede derivar bajo la integral:
+Queremos calcular transformadas de productos como \(t\sin3t\), usando una transformada conocida. Bajo las hipótesis de continuidad a trozos y orden exponencial \(c\),
 \[
-F'(s)=\int_0^\infty -t e^{-st}f(t)\,\dd t.
+F'(s)=\int_0^\infty -te^{-st}f(t)\,\dd t,\quad s>c.
 \]
-En general,
+La derivación bajo el signo integral da
 \[
-\boxed{\Lap\{t^nf(t)\}=(-1)^n F^{(n)}(s)}.
+\boxed{\Lap\{t^nf(t)\}=(-1)^n F^{(n)}(s).}
 \]
-En un entorno de cada \(s>c\), los integrandos derivados se dominan por una función integrable.
+Para aplicarla, hallar primero \(F(s)\), derivar \(n\) veces respecto de \(s\) y multiplicar por \((-1)^n\).
 \end{frame}
 
-\Actividad{77}{ejemplo}
-\begin{frame}{Ejemplo: una multiplicación por \(t\)}
+\Actividad{74}{ejemplo}
+\begin{frame}{Ejemplo: multiplicación por t}
+\textbf{Objetivo.} Calcular \(\Lap\{t\sin3t\}\).
+\par\medskip
+\textbf{Resolución.} Partimos de \(F(s)=3/(s^2+9)\). Derivamos respecto de \(s\):
 \[
-\Lap\{\sin 3t\}=\frac3{s^2+9}.
+-F'(s)=-\frac{\dd}{\dd s}\left(\frac3{s^2+9}\right)
+=\frac{6s}{(s^2+9)^2}.
 \]
-Por la regla anterior,
-\[
-\Lap\{t\sin3t\}=-\frac{\dd}{\dd s}
-\left(\frac3{s^2+9}\right)=\frac{6s}{(s^2+9)^2}.
-\]
-Esta derivación es respecto de \(s\), no de \(t\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{\Lap\{t\sin3t\}=6s/(s^2+9)^2,\ s>0}\).
 \end{frame}
 
-\Actividad{84}{tema}
+\Actividad{79}{tema}
 \begin{frame}{Transformada de una derivada}
-Si \(f\) es continua, \(f'\) es continua a trozos, y ambas son de orden exponencial, para \(s\) suficientemente grande:
+Ahora queremos transformar la derivada de la función original, no derivar su transformada.
+\par\medskip
+Si \(f\) es de clase \(C^1\) a trozos y continua, y \(f,f'\) son de orden exponencial, por integración por partes, para \(s\) suficientemente grande,
 \[
-\Lap\{f'\}=\left[e^{-st}f(t)\right]_0^\infty+
-s\int_0^\infty e^{-st}f(t)\,\dd t.
+\Lap\{f'\}=[e^{-st}f(t)]_0^\infty+sF(s).
 \]
+El borde en infinito se anula. Por tanto,
 \[
-\boxed{\Lap\{f'\}=sF(s)-f(0)}.
+\boxed{\Lap\{f'\}=sF-f(0).}
 \]
-Con regularidad y crecimiento análogos para las derivadas,
+Con regularidad análoga de las derivadas,
 \(\Lap\{f''\}=s^2F-sf(0)-f'(0)\).
 \end{frame}
 
-\Actividad{90}{ejercicio}
-\begin{frame}{Ejercicio: derivada de la transformada}
-\E{Determine \(\Lap\{t\cos2t\}\). Si \(y(0)=3\) y \(y'(0)=-1\), exprese \(\Lap\{y''+2y'\}\) en términos de \(Y(s)\).}
-\pause
-\Solu{\((s^2-4)/(s^2+4)^2\).
+\Actividad{85}{ejemplo}
+\begin{frame}{Ejemplo: transformar una expresión diferencial}
+\textbf{Objetivo.} Expresar \(\Lap\{y''+y\}\) si \(y(0)=2,\ y'(0)=3\).
+\par\medskip
+\textbf{Resolución.} Sea \(Y=\Lap\{y\}\). Por linealidad y la regla para la segunda derivada:
 \[
-\Lap\{y''+2y'\}=(s^2+2s)Y(s)-3s-5.
-\]}
+\Lap\{y''+y\}=s^2Y-2s-3+Y.
+\]
+\par\medskip
+\textbf{Conclusión.} \(\boxed{(s^2+1)Y-2s-3}\). Los datos iniciales ya están incorporados.
+\end{frame}
+
+\Actividad{90}{ejercicio}
+\begin{frame}{Ejercicio: distinguir las dos derivaciones}
+\E{Calcule \(\Lap\{t\cos2t\}\). Si \(y(0)=3,\ y'(0)=-1\), exprese \(\Lap\{y''+2y'\}\) en términos de \(Y(s)\).}
+\end{frame}
+
+\Actividad{98}{solucion}
+\begin{frame}{Solución del ejercicio: distinguir las dos derivaciones}
+Primero, \(-\frac{\dd}{\dd s}\frac{s}{s^2+4}=\frac{s^2-4}{(s^2+4)^2}\).
+\par\medskip
+Para la segunda expresión, aplicamos las reglas de las derivadas de \(y\):
+\[
+\begin{aligned}
+\Lap\{y''+2y'\}&=s^2Y-3s+1+2(sY-3)\\
+&=\boxed{(s^2+2s)Y-3s-5}.
+\end{aligned}
+\]
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item La transformada es una integral impropia con una región de convergencia.
-\item Linealidad y tablas agilizan el cálculo.
+\item Laplace es una integral impropia y tiene una región de convergencia.
+\item Podemos calcular desde la definición o mediante linealidad y tablas.
 \item \(F'(s)=-\Lap\{tf\}\) y \(\Lap\{f'\}=sF-f(0)\) son propiedades distintas.
 \end{itemize}
-¿Por qué las condiciones iniciales aparecen en la segunda identidad?
+¿Cómo ayuda la segunda identidad a resolver una EDO con condiciones iniciales?
+\end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto: transformadas y derivadas}
+\EjercicioPropuesto{Calcule \(\Lap\{5t^2+2e^{-3t}\}\), \(\Lap\{t\sin t\}\) y exprese \(\Lap\{y''-y'\}\) si \(y(0)=1,\ y'(0)=2\).}
 \end{frame}
 
 \Actividad{110}{tema}
-\begin{frame}{Extensión: existencia}
+\begin{frame}{Un caso sin transformada}
 \opcional
-\(f(t)=e^{t^2}\) no tiene transformada para ningún \(s\in\R\): para \(t\) suficientemente grande, \(t^2-st\ge t^2/2\). Compare con funciones de orden exponencial.
+\(f(t)=e^{t^2}\) no tiene transformada para ningún \(s\in\R\): para \(t\) suficientemente grande, \(t^2-st\ge t^2/2\). La integral de la cola diverge.
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}

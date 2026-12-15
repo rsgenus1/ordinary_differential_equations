@@ -3,173 +3,236 @@
 \begin{document}
 \Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+
 \Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos}
-Calcule \(W(e^x,e^{-x})\). ¿Qué permite concluir si ambas funciones resuelven una EDO lineal homogénea de segundo orden?
+Calcule \(W(e^x,e^{-x})\). ¿Qué implica que sea no nulo para dos soluciones de una EDO lineal homogénea de segundo orden?
 \par\medskip
-Hoy: usar Abel para obtener otra solución y resolver ecuaciones de coeficientes constantes según el tipo y multiplicidad de sus raíces.
+Hoy obtendremos una segunda solución mediante Abel y resolveremos ecuaciones homogéneas de coeficientes constantes.
 \end{frame}
 
-% Tiempo previsto: Identidad de Abel (30 min)
 \Actividad{10}{tema}
+\begin{frame}{Identidad de Abel: motivación}
+Si conocemos una solución \(y_1\) de
+\[
+y''+p(x)y'+q(x)y=0,
+\]
+queremos encontrar otra independiente sin adivinarla.
+\par\medskip
+La clase anterior mostró que el Wronskiano decide independencia. Ahora veremos que el propio Wronskiano satisface una ecuación de primer orden.
+\end{frame}
+
+\Actividad{14}{tema}
 \begin{frame}{Identidad de Abel}
-Sean \(y_1,y_2\) soluciones de
+Sean \(p,q\) continuas en \(I\), y \(y_1,y_2\) soluciones. Al derivar
+\(W=y_1y_2'-y_1'y_2\), obtenemos
 \[
-y''+p(x)y'+q(x)y=0
+W'=y_1y_2''-y_1''y_2=-p(x)W.
 \]
-con \(p,q\) continuas en \(I\). Definimos \(W=y_1y_2'-y_1'y_2\).
+Esta ecuación de primer orden se resuelve por separación:
 \[
-W'=y_1y_2''-y_1''y_2=-pW.
+\boxed{W(x)=Ce^{-\int p(x)\,\dd x}.}
 \]
-Por la solución de esta ecuación lineal:
-\[
-\boxed{W(x)=W(x_0)e^{-\int_{x_0}^x p(t)\,\dd t}.}
-\]
+En particular, para \(x_0\in I\), \(W(x)=W(x_0)e^{-\int_{x_0}^x p(t)\,\dd t}\).
 \end{frame}
 
-\Actividad{16}{tema}
-\begin{frame}{Obtener una segunda solución}
-Si \(y_1\) no se anula en un subintervalo \(J\), use \(y_2=v y_1\).
+\Actividad{18}{tema}
+\begin{frame}{Cómo obtener una segunda solución}
+\begin{enumerate}
+\item Normalizar la EDO e identificar \(p(x)\). Elegir un intervalo \(J\) donde la solución conocida \(y_1\) no se anule.
+\item Proponer \(y_2=v(x)y_1(x)\). Entonces \(W=y_1^2v'\).
+\item Elegir un Wronskiano no nulo mediante Abel, por ejemplo \(W=e^{-\int p(x)\,\dd x}\).
+\item Integrar \(v'=W/y_1^2\) y obtener
 \[
-W(y_1,vy_1)=y_1^2v'.
+\boxed{y_2=y_1\int\frac{e^{-\int p(x)\,\dd x}}{y_1^2}\,\dd x.}
 \]
-Eligiendo \(W(x_0)=1\):
-\[
-y_2(x)=y_1(x)\int_{x_0}^x
-\frac{\exp(-\int_{x_0}^t p(r)\,\dd r)}{y_1(t)^2}\,\dd t.
-\]
-La fórmula produce una solución: al sustituir \(y_2=vy_1\), queda
-\(y_1v''+(2y_1'+py_1)v'=0\).
+\item Formar \(y=C_1y_1+C_2y_2\) en \(J\). Las constantes internas de las integrales pueden omitirse.
+\end{enumerate}
 \end{frame}
 
-\Actividad{22}{ejemplo}
+\Actividad{21}{tema}
+\begin{frame}{Por qué la segunda solución funciona}
+Al sustituir \(y_2=vy_1\), los términos que contienen \(v\) se anulan porque \(y_1\) ya es solución. Queda
+\[
+y_1v''+(2y_1'+py_1)v'=0.
+\]
+Esta ecuación para \(v'\) tiene precisamente la solución
+\(v'=e^{-\int p\,\dd x}/y_1^2\).
+\par\medskip
+Como el Wronskiano elegido no se anula, la nueva solución es independiente. Aquí la reducción de orden aprovecha una solución conocida, no una variable ausente.
+\end{frame}
+
+\Actividad{24}{ejemplo}
 \begin{frame}{Ejemplo: reducción mediante Abel}
-Para \(y''-2y'+y=0\), se conoce \(y_1=e^x\).
-Con \(x_0=0\), \(p=-2\),
+\textbf{Objetivo.} Obtener una segunda solución de \(y''-2y'+y=0\), con \(y_1=e^x\).
+\par\medskip
+\textbf{Resolución.} Identificamos \(p=-2\). Aplicamos la fórmula:
 \[
 v'=\frac{e^{2x}}{e^{2x}}=1,\quad v=x,\quad y_2=xe^x.
 \]
-\[
-W=e^{2x},\qquad y=(C_1+C_2x)e^x.
-\]
-Aquí reducción de orden significa construir otra solución a partir de una conocida, no buscar una variable ausente.
+El Wronskiano es \(e^{2x}\ne0\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=(C_1+C_2x)e^x}\), en \(\R\).
 \end{frame}
 
 \Actividad{28}{ejercicio}
-\begin{frame}{Ejercicio: identidad de abel}
-\E{En \(y''-4y=0\), use \(y_1=e^{2x}\) y Abel para encontrar una segunda solución independiente.}
-\pause
-\Solu{\(p=0\), \(v' =e^{-4x}\). Una primitiva es \(-e^{-4x}/4\), por lo que \(y_2=-e^{-2x}/4\). Puede reescalarse a \(e^{-2x}\).}
+\begin{frame}{Ejercicio: identidad de Abel}
+\E{En \(y''-4y=0\), use \(y_1=e^{2x}\) y la identidad de Abel para obtener una segunda solución independiente.}
 \end{frame}
 
-% Tiempo previsto: Operador y polinomio característico (30 min)
+\Actividad{37}{solucion}
+\begin{frame}{Solución del ejercicio: identidad de Abel}
+En este caso \(p=0\) y \(y_1\ne0\) en \(\R\).
+\[
+v'=e^{-4x},\qquad v=-\frac14e^{-4x}.
+\]
+Así \(y_2=-e^{-2x}/4\). Podemos multiplicar esta solución por \(-4\) sin perder independencia y usar \(e^{-2x}\).
+\[
+\boxed{y=C_1e^{2x}+C_2e^{-2x}.}
+\]
+\end{frame}
+
 \Actividad{40}{tema}
-\begin{frame}{Operador y polinomio característico}
-Para coeficientes constantes:
+\begin{frame}{Motivación: ecuaciones de coeficientes constantes}
+Queremos resolver una EDO homogénea como \(y''-5y'+6y=0\) sin conocer previamente una solución.
+\par\medskip
+Como al derivar \(e^{rx}\) obtenemos múltiplos de la misma función, proponemos \(y=e^{rx}\). Al sustituir,
 \[
-P(D)y=0,\qquad P(r)=a_nr^n+\cdots+a_0.
+(r^2-5r+6)e^{rx}=0.
 \]
-Como \(D^je^{rx}=r^je^{rx}\),
-\[
-P(D)e^{rx}=P(r)e^{rx}.
-\]
-Una raíz de \(P\) produce una solución exponencial. La factorización de polinomios corresponde a la composición de operadores de coeficientes constantes.
+El problema de encontrar soluciones exponenciales se reduce a resolver una ecuación polinómica.
 \end{frame}
 
-\Actividad{47}{ejemplo}
+\Actividad{44}{tema}
+\begin{frame}{Polinomio característico y notación de operadores}
+Para \(a_ny^{(n)}+\cdots+a_1y'+a_0y=0\), con coeficientes constantes y \(a_n\ne0\), definimos
+\[
+P(r)=a_nr^n+\cdots+a_1r+a_0.
+\]
+Usaremos \(D\) para representar la derivación: \(Dy=y'\), \(D^2y=y''\). La ecuación se abrevia como \(P(D)y=0\); este símbolo representa la suma de derivadas indicada.
+\par\medskip
+Así \(P(D)e^{rx}=P(r)e^{rx}\). Cada raíz \(r\) del polinomio produce una solución exponencial.
+\end{frame}
+
+\Actividad{48}{tema}
+\begin{frame}{Cómo resolver con raíces reales}
+\begin{enumerate}
+\item Identificar los coeficientes y escribir el polinomio característico \(P(r)\).
+\item Factorizar y calcular raíces con sus multiplicidades.
+\item Para cada raíz real \(r\) de multiplicidad \(m\), usar \(e^{rx},xe^{rx},\dots,x^{m-1}e^{rx}\).
+\item Sumar las funciones obtenidas con constantes arbitrarias. Si todas las raíces son reales, se obtiene la familia general en \(\R\).
+\item Si hay datos iniciales, determinar las constantes.
+\end{enumerate}
+\end{frame}
+
+\Actividad{52}{ejemplo}
 \begin{frame}{Ejemplo: raíces reales distintas}
-\[
-y''-5y'+6y=0,\quad P(r)=(r-2)(r-3).
-\]
-\[
-y=C_1e^{2x}+C_2e^{3x}.
-\]
-Wronskiano \(W=e^{5x}\ne0\).
+\textbf{Objetivo.} Resolver \(y''-5y'+6y=0\).
 \par\medskip
-Con \(y(0)=1,\ y'(0)=0\): \(C_1+C_2=1\), \(2C_1+3C_2=0\), de donde
-\(y=3e^{2x}-2e^{3x}\).
+\textbf{Resolución.} El polinomio es \(P(r)=r^2-5r+6=(r-2)(r-3)\). Las raíces son simples y distintas: \(2,3\). Las soluciones \(e^{2x},e^{3x}\) son independientes.
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=C_1e^{2x}+C_2e^{3x}}\) en \(\R\).
 \end{frame}
 
-\Actividad{53}{tema}
-\begin{frame}{Raíces reales repetidas}
-La identidad
-\[
-(D-r)(e^{rx}v)=e^{rx}v'
-\]
-implica por iteración que
-\((D-r)^m(e^{rx}v)=e^{rx}v^{(m)}\).
+\Actividad{55}{ejemplo}
+\begin{frame}{Ejemplo: raíces reales repetidas}
+\textbf{Objetivo.} Resolver \(y''+4y'+4y=0\).
 \par\medskip
-Si \(r\) es raíz de multiplicidad \(m\), aparecen
-\[
-e^{rx},xe^{rx},\dots,x^{m-1}e^{rx}.
-\]
-Ejemplo: \(P(r)=(r+2)^2\) da
-\(y=(C_1+C_2x)e^{-2x}\).
+\textbf{Resolución.} El polinomio es \(P(r)=(r+2)^2\). La raíz \(-2\) tiene multiplicidad dos; usamos \(e^{-2x},xe^{-2x}\). Esto funciona porque \((D-r)(e^{rx}v)=e^{rx}v'\), y dos aplicaciones anulan un \(v\) lineal.
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=(C_1+C_2x)e^{-2x}}\) en \(\R\).
 \end{frame}
 
 \Actividad{58}{ejercicio}
-\begin{frame}{Ejercicio: operador y polinomio característico}
-\E{Resuelva \(y''-y'-6y=0\) y \(y'''-3y''+3y'-y=0\).}
-\pause
-\Solu{Primera: raíces \(3,-2\), \(y=C_1e^{3x}+C_2e^{-2x}\).
-\par
-Segunda: \(P(r)=(r-1)^3\), \(y=e^x(C_1+C_2x+C_3x^2)\).}
+\begin{frame}{Ejercicio: raíces reales}
+\E{Resuelva \(y''-y'-6y=0\) y \(y'''-3y''+3y'-y=0\). Indique las multiplicidades.}
 \end{frame}
 
-% Tiempo previsto: Raíces complejas (30 min)
+\Actividad{67}{solucion}
+\begin{frame}{Solución del ejercicio: raíces reales}
+Primera: \(P(r)=(r-3)(r+2)\), con dos raíces simples.
+\[
+y=C_1e^{3x}+C_2e^{-2x}.
+\]
+Segunda: \(P(r)=(r-1)^3\), raíz \(1\) triple.
+\[
+y=e^x(C_1+C_2x+C_3x^2).
+\]
+Ambas familias están definidas en \(\R\).
+\end{frame}
+
 \Actividad{70}{tema}
-\begin{frame}{Raíces complejas}
-Si los coeficientes son reales y \(r=\alpha+i\beta\) (\(\beta\ne0\)) es raíz, también lo es su conjugada.
+\begin{frame}{Raíces complejas: obtener soluciones reales}
+¿Qué hacemos si el polinomio no tiene raíces reales?
+\par\medskip
+Con coeficientes reales, una raíz \(r=\alpha+i\beta\) (\(\beta\ne0\)) viene acompañada de su conjugada.
 \[
 e^{(\alpha+i\beta)x}=e^{\alpha x}(\cos\beta x+i\sin\beta x).
 \]
-Por linealidad real, ambas partes son soluciones.
+Por linealidad real, las partes real e imaginaria son soluciones independientes.
 \[
 \boxed{y=e^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)}
 \]
-para una ecuación de segundo orden con ese par.
+para una EDO de segundo orden con ese par.
 \end{frame}
 
-\Actividad{77}{ejemplo}
+\Actividad{74}{tema}
+\begin{frame}{Cómo construir una base con todas las raíces}
+\begin{enumerate}
+\item Calcular las raíces del polinomio característico con sus multiplicidades.
+\item Por cada raíz real \(r\) de multiplicidad \(m\), incluir \(x^je^{rx}\), \(0\le j<m\).
+\item Por cada par \(\alpha\pm i\beta\) de multiplicidad \(m\), incluir
+\[
+x^je^{\alpha x}\cos\beta x,\quad x^je^{\alpha x}\sin\beta x,\quad 0\le j<m.
+\]
+\item Sumar con constantes arbitrarias. El número de funciones es el orden de la EDO; forman una base en \(\R\).
+\end{enumerate}
+\end{frame}
+
+\Actividad{78}{ejemplo}
 \begin{frame}{Ejemplo: raíces complejas}
-\[
-y''+4y'+13y=0,\qquad P(r)=(r+2)^2+9.
-\]
-Raíces \(-2\pm3i\); entonces
-\[
-y=e^{-2x}(A\cos3x+B\sin3x).
-\]
-Con \(y(0)=1,\ y'(0)=1\): \(A=1\), \(-2A+3B=1\), \(B=1\).
+\textbf{Objetivo.} Resolver \(y''+4y'+13y=0\).
+\par\medskip
+\textbf{Resolución.} El polinomio es \(P(r)=(r+2)^2+9\), con raíces \(-2\pm3i\). Luego \(\alpha=-2,\ \beta=3\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=e^{-2x}(A\cos3x+B\sin3x)}\) en \(\R\).
 \end{frame}
 
-\Actividad{82}{tema}
-\begin{frame}{Orden superior: construir una base}
-Por cada raíz real \(r\) de multiplicidad \(m\): \(x^je^{rx}\), \(0\le j<m\).
+\Actividad{82}{ejemplo}
+\begin{frame}{Ejemplo: un PVI con raíces complejas}
+\textbf{Objetivo.} Resolver el PVI anterior con \(y(0)=1,\ y'(0)=1\).
 \par\medskip
-Por cada par complejo \(\alpha\pm i\beta\) de multiplicidad \(m\):
-\[
-x^je^{\alpha x}\cos\beta x,\quad
-x^je^{\alpha x}\sin\beta x,\quad 0\le j<m.
-\]
-Estas funciones forman una base; la independencia sigue de la independencia de exponenciales polinómicas con exponentes distintos. El número total es el grado de \(P\).
+\textbf{Resolución.} El primer dato da \(A=1\); el segundo, \(-2A+3B=1\), de modo que \(B=1\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=e^{-2x}(\cos3x+\sin3x)}\) en \(\R\).
 \end{frame}
 
 \Actividad{87}{ejercicio}
-\begin{frame}{Ejercicio: raíces complejas}
+\begin{frame}{Ejercicio: raíces reales y complejas}
 \E{Para \(P(r)=(r-1)^2(r^2+4)\), escriba la solución general real de \(P(D)y=0\).}
-\pause
-\Solu{\(y=(C_1+C_2x)e^x+C_3\cos 2x+C_4\sin 2x\). Hay cuatro parámetros; se incluyen las multiplicidades.}
+\end{frame}
+
+\Actividad{97}{solucion}
+\begin{frame}{Solución del ejercicio: raíces reales y complejas}
+La raíz \(1\) tiene multiplicidad dos; el par \(2i,-2i\) tiene multiplicidad uno.
+\[
+\boxed{y=(C_1+C_2x)e^x+C_3\cos2x+C_4\sin2x.}
+\]
+El polinomio tiene grado cuatro, y se obtienen cuatro funciones de una base en \(\R\).
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item Abel: determina cómo evoluciona el Wronskiano.
-\item Polinomio característico: resuelve la parte homogénea de coeficientes constantes.
-\item Multiplicidad: introduce potencias de \(x\).
-\item Raíces complejas: producen pares de senos y cosenos.
+\item Abel permite construir una segunda solución cuando se conoce una.
+\item El polinomio característico transforma la EDO de coeficientes constantes en un problema algebraico.
+\item Las multiplicidades introducen potencias de \(x\), y los pares complejos producen senos y cosenos.
 \end{itemize}
-¿Por qué el polinomio característico no se aplica directamente a coeficientes variables?
+\end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto: polinomio característico}
+\EjercicioPropuesto{Resuelva \(y''-6y'+9y=0\) y \(y''+2y'+5y=0\). En la segunda, imponga \(y(0)=0,\ y'(0)=1\).}
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}

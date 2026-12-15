@@ -6,148 +6,198 @@
 
 \Actividad{30}{tema}
 \begin{frame}{Repaso y objetivos}
-Resuelva \(y''-y=0\). ¿Qué ocurre al aplicar \(D-1\) a \(e^x\)?
+Resuelva \(y''-y=0\) mediante el polinomio característico. ¿Qué ocurre al aplicar \(D-1\) a \(e^x\)?
 \par\medskip
-Hoy: descomponer la solución de una EDO no homogénea, elegir un ensayo de solución particular y justificar la resonancia mediante anuladores.
+Hoy resolveremos ecuaciones no homogéneas con coeficientes constantes, seleccionando una forma adecuada para la solución particular.
 \end{frame}
 
-% Tiempo previsto: Solución general no homogénea (20 min)
 \Actividad{35}{tema}
-\begin{frame}{Solución general no homogénea}
-Si \(L[y_p]=g\), entonces
+\begin{frame}{Motivación: pasar de homogénea a no homogénea}
+Ya sabemos resolver \(P(D)y=0\). Queremos resolver, por ejemplo,
 \[
-L[y-y_p]=0\quad\Longleftrightarrow\quad L[y]=g.
+y''+y=2x+3.
 \]
-Por consiguiente, bajo las hipótesis regulares,
+El lado derecho impide aplicar directamente el método anterior. Si encontramos una solución particular \(y_p\), la diferencia entre cualquier solución y \(y_p\) satisface la homogénea.
 \[
-\boxed{y=y_h+y_p,\quad y_h\in\ker L.}
+\boxed{y=y_h+y_p.}
 \]
-El conjunto de soluciones es un espacio afín, no un espacio vectorial cuando \(g\ne0\).
-\par\medskip
-\(y_p\) no es única; la diferencia de dos soluciones particulares es homogénea.
+Así basta encontrar una particular y la familia general de la homogénea asociada.
+\end{frame}
+
+\Actividad{38}{tema}
+\begin{frame}{Cómo construir la solución general}
+\begin{enumerate}
+\item Resolver la ecuación homogénea asociada \(P(D)y=0\).
+\item Encontrar una sola solución particular de \(P(D)y=g(x)\).
+\item Sumar \(y_h+y_p\), manteniendo las constantes arbitrarias de \(y_h\).
+\item Si se dan condiciones iniciales, imponerlas a la suma completa.
+\end{enumerate}\par\medskip La diferencia de dos particulares resuelve la homogénea. Por eso no necesitamos todas las particulares.
 \end{frame}
 
 \Actividad{41}{ejemplo}
 \begin{frame}{Ejemplo: término polinómico}
+\textbf{Objetivo.} Resolver \(y''+y=2x+3\).
+\par\medskip
+\textbf{Resolución.} La homogénea da \(y_h=C_1\cos x+C_2\sin x\).
+Como el término derecho es lineal en \(x\), ensayamos \(y_p=Ax+B\). Entonces
 \[
-y''+y=2x+3.
+y_p''+y_p=Ax+B=2x+3,
 \]
-La homogénea da \(y_h=C_1\cos x+C_2\sin x\).
-Ensaye \(y_p=Ax+B\). Entonces \(L[y_p]=Ax+B\).
-\[
-A=2,\quad B=3,\quad
-y=C_1\cos x+C_2\sin x+2x+3.
-\]
+de donde \(A=2,\ B=3\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=C_1\cos x+C_2\sin x+2x+3}\), en \(\R\).
 \end{frame}
 
-\Actividad{48}{ejercicio}
+\Actividad{45}{ejercicio}
 \begin{frame}{Ejercicio: solución general no homogénea}
-\E{Halle una particular de \(y''-y=4x\) y escriba la general.}
-\pause
-\Solu{\(y_p=-4x\); por tanto \(y=C_1e^x+C_2e^{-x}-4x\). Verificación: \(y_p''-y_p=4x\).}
+\E{Halle una particular de \(y''-y=4x\) y escriba la familia general.}
 \end{frame}
 
-% Tiempo previsto: Ensayos y coeficientes (25 min)
+\Actividad{52}{solucion}
+\begin{frame}{Solución del ejercicio: solución general no homogénea}
+La homogénea tiene raíces \(1,-1\). Para \(y_p=Ax+B\) se obtiene \(-Ax-B=4x\), así que \(A=-4,\ B=0\).
+\[
+\boxed{y=C_1e^x+C_2e^{-x}-4x.}
+\]
+\end{frame}
+
 \Actividad{55}{tema}
-\begin{frame}{Ensayos y coeficientes}
-Para \(P(D)y=g\), se buscan ensayos en espacios invariantes bajo \(D\), asociados a términos polinómico-exponenciales.
+\begin{frame}{Motivación: coeficientes indeterminados}
+Si el término derecho es un polinomio, una exponencial o una combinación trigonométrica, sus derivadas permanecen en un conjunto de funciones del mismo tipo.
+\par\medskip
+Queremos elegir una expresión con coeficientes desconocidos que pueda producir el término derecho al derivarla y combinarla.
+\par\medskip
+Por ejemplo, aunque \(g=\cos x\), incluimos \(A\cos x+B\sin x\) porque la derivada del coseno introduce un seno.
+\end{frame}
+
+\Actividad{58}{tema}
+\begin{frame}{Elegir el ensayo sin resonancia}
 \[
 \begin{array}{c|c}
-g(x)&\text{ensayo sin resonancia}\\ \hline
+g(x)&\text{ensayo para }y_p\\ \hline
 p_m(x)&Q_m(x)\\
 e^{ax}p_m(x)&e^{ax}Q_m(x)\\
-e^{ax}\cos bx& e^{ax}(A\cos bx+B\sin bx)
+e^{ax}\cos bx,\ e^{ax}\sin bx&e^{ax}(A\cos bx+B\sin bx)
 \end{array}
 \]
-\(Q_m\) contiene todos los coeficientes desconocidos hasta grado \(m\). Para \(p_m\) por seno/coseno, use dos polinomios de grado \(m\).
+\(p_m,Q_m\) son polinomios de grado a lo más \(m\); \(Q_m\) incluye todas las potencias hasta \(m\).
+\par\medskip
+Si el término trigonométrico lleva un polinomio de grado \(m\), use dos polinomios de grado a lo más \(m\) en lugar de \(A,B\). Para sumas, combine los ensayos.
 \end{frame}
 
-\Actividad{63}{ejemplo}
+\Actividad{61}{tema}
+\begin{frame}{Cómo determinar los coeficientes}
+\begin{enumerate}
+\item Identificar el tipo de \(g(x)\) y el polinomio característico.
+\item Elegir el ensayo completo de la tabla. Si coincide con soluciones homogéneas, corregirlo según la multiplicidad (lo estudiaremos a continuación).
+\item Derivar el ensayo y sustituirlo en la EDO original.
+\item Comparar los coeficientes de las funciones correspondientes y resolver el sistema.
+\item Concluir con \(y_p\); si se pide la general, agregar \(y_h\).
+\end{enumerate}
+\end{frame}
+
+\Actividad{64}{ejemplo}
 \begin{frame}{Ejemplo: respuesta trigonométrica}
-\[
-y''+y'=2\cos x.
-\]
-Ensaye \(y_p=A\cos x+B\sin x\).
+\textbf{Objetivo.} Encontrar una particular de \(y''+y'=2\cos x\).
+\par\medskip
+\textbf{Resolución.} Ensayamos \(y_p=A\cos x+B\sin x\). No hay raíces \(\pm i\) en \(P(r)=r^2+r\).
 \[
 y_p''+y_p'=(-A+B)\cos x+(-B-A)\sin x.
 \]
+Igualamos coeficientes: \(-A+B=2,\ -B-A=0\). Resulta \(A=-1,\ B=1\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y_p=-\cos x+\sin x}\), en \(\R\).
+\end{frame}
+
+\Actividad{69}{ejercicio}
+\begin{frame}{Ejercicio: coeficientes indeterminados}
+\E{Halle una particular de \(y''-3y'+2y=e^{3x}\) y escriba la familia general.}
+\end{frame}
+
+\Actividad{77}{solucion}
+\begin{frame}{Solución del ejercicio: coeficientes indeterminados}
+Las raíces homogéneas son \(1,2\). El ensayo \(Ae^{3x}\) no coincide con ellas. Al sustituir:
 \[
--A+B=2,\quad -B-A=0
-\Rightarrow A=-1,\ B=1.
+(9-9+2)Ae^{3x}=e^{3x},\quad A=\tfrac12.
 \]
-Así \(y_p=-\cos x+\sin x\).
+\[
+\boxed{y=C_1e^x+C_2e^{2x}+\tfrac12e^{3x}.}
+\]
 \end{frame}
 
-\Actividad{70}{ejercicio}
-\begin{frame}{Ejercicio: ensayos y coeficientes}
-\E{Halle una particular de \(y''-3y'+2y=e^{3x}\).}
-\pause
-\Solu{Ensaye \(Ae^{3x}\). Entonces \(P(3)A=2A=1\); \(y_p=e^{3x}/2\).
-La general añade \(C_1e^x+C_2e^{2x}\).}
-\end{frame}
-
-% Tiempo previsto: Anuladores y resonancia (20 min)
 \Actividad{80}{tema}
-\begin{frame}{Anuladores y resonancia}
-Un anulador de \(g\) es un operador \(A(D)\ne0\) con \(A(D)g=0\).
-\[
-D^{m+1}p_m=0,\quad
-(D-a)^{m+1}(e^{ax}p_m)=0.
-\]
-Para seno/coseno de frecuencia \(b\), un anulador es \(D^2+b^2\).
+\begin{frame}{Motivación: resonancia y anuladores}
+En \(y''-2y'+y=e^x\), el ensayo \(Ae^x\) falla: es solución homogénea y produce cero.
 \par\medskip
-Aplicar \(A(D)\) a \(P(D)y=g\) da \(A(D)P(D)y=0\), condición necesaria, no suficiente. Hay que sustituir el ensayo en la ecuación original.
+Un \textbf{anulador} de \(g\) es un operador no nulo \(A(D)\) con \(A(D)g=0\). Por ejemplo,
+\[
+D^{m+1}p_m=0,\quad (D-a)^{m+1}(e^{ax}p_m)=0.
+\]
+Para \(\sin bx,\cos bx\), usamos \(D^2+b^2\).
+\par\medskip
+Aplicar \(A(D)\) a \(P(D)y=g\) da \(A(D)P(D)y=0\), una ecuación homogénea ampliada. Es una condición necesaria, no suficiente.
 \end{frame}
 
-\Actividad{84}{tema}
-\begin{frame}{Por qué multiplicar por \(x^s\)}
-Si \(a\) es raíz de \(P\) de multiplicidad \(s\) y \(g=e^{ax}p_m(x)\), entonces
-\[
-P(D)(e^{ax}v)=e^{ax}P(D+a)v.
-\]
-El factor \(D^s\) de \(P(D+a)\) elimina polinomios de grado menor que \(s\).
-\par\medskip
-El ensayo correcto es \(y_p=x^se^{ax}Q_m(x)\). Análogamente para el par complejo \(a\pm ib\). Si no hay raíz coincidente, \(s=0\).
+\Actividad{83}{tema}
+\begin{frame}{Cómo corregir el ensayo cuando hay resonancia}
+\begin{enumerate}
+\item Identificar la raíz asociada al término derecho: \(a\) para \(e^{ax}p_m\), \(a\pm ib\) para seno/coseno con factor \(e^{ax}\) (para un polinomio, \(a=0\)).
+\item Calcular su multiplicidad \(s\) en el polinomio característico; si no es raíz, \(s=0\).
+\item Multiplicar el ensayo habitual por \(x^s\).
+\item Sustituir en la ecuación original y determinar los coeficientes.
+\end{enumerate}\par\medskip La ecuación ampliada incorpora precisamente potencias adicionales de \(x\) para esas raíces.
 \end{frame}
 
-\Actividad{88}{ejemplo}
+\Actividad{87}{ejemplo}
 \begin{frame}{Ejemplo: resonancia}
-\[
-y''-2y'+y=e^x,\qquad P(D)=(D-1)^2.
-\]
-\(s=2\): ensaye \(y_p=Ax^2e^x\).
+\textbf{Objetivo.} Resolver \(y''-2y'+y=e^x\).
+\par\medskip
+\textbf{Resolución.} Como \(P(r)=(r-1)^2\), la multiplicidad de \(1\) es dos. Ensayamos \(y_p=Ax^2e^x\).
 \[
 (D-1)^2(Ax^2e^x)=2Ae^x.
 \]
-Así \(A=1/2\) y
-\[
-y=e^x(C_1+C_2x+x^2/2).
-\]
+Igualamos a \(e^x\): \(A=1/2\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=e^x(C_1+C_2x+x^2/2)}\) en \(\R\).
 \end{frame}
 
-\Actividad{92}{ejercicio}
-\begin{frame}{Ejercicio: anuladores y resonancia}
-\E{Halle una particular de \(y''+4y=\cos 2x\). Justifique el ensayo.}
-\pause
-\Solu{Las raíces \(\pm2i\) son simples; se necesita multiplicar por \(x\).
-Para \(y_p=Ax\sin2x\), \(y_p''+4y_p=4A\cos2x\); \(A=1/4\).}
+\Actividad{91}{ejercicio}
+\begin{frame}{Ejercicio: resonancia trigonométrica}
+\E{Halle una particular de \(y''+4y=\cos 2x\). Justifique la forma del ensayo.}
+\end{frame}
+
+\Actividad{98}{solucion}
+\begin{frame}{Solución del ejercicio: resonancia trigonométrica}
+Las raíces \(\pm2i\) son simples. Ensayamos \(y_p=x(A\cos2x+B\sin2x)\).
+\[
+y_p''+4y_p=-4A\sin2x+4B\cos2x.
+\]
+Igualando coeficientes, \(A=0,\ B=1/4\). Por tanto,
+\[
+\boxed{y_p=\tfrac{x}{4}\sin2x.}
+\]
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
-\begin{itemize}
-\item Resolver la homogénea asociada.
-\item Elegir el espacio de ensayo y corregirlo por multiplicidades.
-\item Sustituir y determinar coeficientes.
-\item Sumar \(y_h+y_p\), verificar y aplicar datos iniciales.
-\end{itemize}
-\Clave{Los anuladores justifican la forma del ensayo; no sustituyen la verificación en la EDO original.}
+Para resolver una ecuación no homogénea:
+\begin{enumerate}
+\item Resolver la homogénea.
+\item Elegir el ensayo y corregirlo por resonancia.
+\item Determinar los coeficientes en la ecuación original.
+\item Sumar la particular y la familia homogénea.
+\end{enumerate}\par\medskip ¿Por qué no basta resolver la ecuación ampliada por el anulador?
+\end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto: coeficientes indeterminados}
+\EjercicioPropuesto{Resuelva \(y''-y=3x^2\) y \(y''-2y'+y=xe^x\).}
 \end{frame}
 
 \Actividad{110}{tema}
-\begin{frame}{Extensión: limitaciones}
+\begin{frame}{Limitaciones del método}
 \opcional
-Para \(y''+y=\tan x\) en \((-\pi/2,\pi/2)\), el método de coeficientes indeterminados usual no ofrece un ensayo finito de los tipos anteriores. La próxima clase introduce variación de parámetros.
+Para \(y''+y=\tan x\) en \((-\pi/2,\pi/2)\), la tabla no ofrece un ensayo finito de los tipos estudiados. La próxima clase veremos variación de parámetros.
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}

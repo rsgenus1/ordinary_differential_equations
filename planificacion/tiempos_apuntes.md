@@ -125,20 +125,31 @@ Control: 30 minutos; repaso: 5; Leibniz: 25; Bernoulli: 25; reducción de orden:
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | Ausencia de la variable dependiente |
-| 18 | Ejemplo: solución elemental |
+| 10 | Reducir el orden cuando no aparece la función |
+| 13 | Cómo resolver cuando no aparece la variable dependiente |
+| 17 | Ejemplo: reducción a una ecuación separable |
+| 21 | Ejemplo: resolver el PVI |
 | 25 | Ejercicio: ausencia de la variable dependiente |
-| 40 | Ausencia de la variable independiente |
-| 48 | Ejemplo: ecuación autónoma de orden dos |
+| 35 | Solución del ejercicio: ausencia de la variable dependiente |
+| 40 | Reducir el orden cuando no aparece la variable independiente |
+| 44 | Cómo resolver cuando no aparece la variable independiente |
+| 48 | Ejemplo: ecuación sin x explícita |
 | 55 | Ejercicio: ausencia de la variable independiente |
-| 70 | Crecimiento y decrecimiento |
-| 77 | Ejemplo aplicado |
+| 65 | Solución del ejercicio: ausencia de la variable independiente |
+| 70 | Modelar crecimiento y decrecimiento |
+| 74 | Cómo usar el modelo exponencial |
+| 77 | Ejemplo: predicción de una población |
 | 82 | Comparación gráfica |
 | 87 | Ejercicio: crecimiento y decrecimiento |
+| 97 | Solución del ejercicio: crecimiento y decrecimiento |
 | 100 | Cierre |
+| 110 | Ejercicio propuesto: reducción y modelación |
+| 110 | Ejemplo: una solución no elemental |
 | 110 | Referencia |
 
 Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
+
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
 
 ## Clase 07
 
@@ -148,20 +159,31 @@ Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de 
 | 0 | Repaso y objetivos |
 | 10 | EDO lineal de orden superior |
 | 15 | Existencia y unicidad para el PVI lineal |
-| 20 | Ejemplo: intervalo garantizado |
-| 25 | Ejercicio: edo lineal de orden superior |
-| 40 | Independencia y superposición |
-| 46 | Dimensión del espacio de soluciones |
-| 51 | Ejemplo: una base de soluciones |
-| 57 | Ejercicio: independencia y superposición |
-| 70 | Wronskiano |
-| 76 | Wronskiano de soluciones de una misma EDO |
-| 82 | Ejemplo: Wronskiano y sus limitaciones |
-| 87 | Ejercicio: wronskiano |
+| 19 | Cómo encontrar un intervalo garantizado |
+| 23 | Ejemplo: intervalo garantizado |
+| 28 | Ejercicio: existencia y unicidad |
+| 37 | Solución del ejercicio: existencia y unicidad |
+| 40 | Superposición de soluciones |
+| 45 | Independencia y base de soluciones |
+| 49 | Cómo construir la familia general a partir de una base |
+| 53 | Ejemplo: familia general de una ecuación homogénea |
+| 56 | Ejemplo: determinar las constantes |
+| 59 | Ejercicio: independencia y superposición |
+| 67 | Solución del ejercicio: independencia y superposición |
+| 70 | Wronskiano: motivación y definición |
+| 75 | Wronskiano de soluciones de una misma EDO |
+| 79 | Cómo usar el Wronskiano |
+| 83 | Ejemplo: calcular el Wronskiano |
+| 87 | Ejercicio: Wronskiano |
+| 97 | Solución del ejercicio: Wronskiano |
 | 100 | Cierre |
+| 110 | Ejercicio propuesto: soluciones independientes |
+| 110 | Ejemplo: limitaciones del Wronskiano |
 | 110 | Referencia |
 
 Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
+
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
 
 ## Clase 08
 
@@ -169,22 +191,33 @@ Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de 
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | Identidad de Abel |
-| 16 | Obtener una segunda solución |
-| 22 | Ejemplo: reducción mediante Abel |
-| 28 | Ejercicio: identidad de abel |
-| 40 | Operador y polinomio característico |
-| 47 | Ejemplo: raíces reales distintas |
-| 53 | Raíces reales repetidas |
-| 58 | Ejercicio: operador y polinomio característico |
-| 70 | Raíces complejas |
-| 77 | Ejemplo: raíces complejas |
-| 82 | Orden superior: construir una base |
-| 87 | Ejercicio: raíces complejas |
+| 10 | Identidad de Abel: motivación |
+| 14 | Identidad de Abel |
+| 18 | Cómo obtener una segunda solución |
+| 21 | Por qué la segunda solución funciona |
+| 24 | Ejemplo: reducción mediante Abel |
+| 28 | Ejercicio: identidad de Abel |
+| 37 | Solución del ejercicio: identidad de Abel |
+| 40 | Motivación: ecuaciones de coeficientes constantes |
+| 44 | Polinomio característico y notación de operadores |
+| 48 | Cómo resolver con raíces reales |
+| 52 | Ejemplo: raíces reales distintas |
+| 55 | Ejemplo: raíces reales repetidas |
+| 58 | Ejercicio: raíces reales |
+| 67 | Solución del ejercicio: raíces reales |
+| 70 | Raíces complejas: obtener soluciones reales |
+| 74 | Cómo construir una base con todas las raíces |
+| 78 | Ejemplo: raíces complejas |
+| 82 | Ejemplo: un PVI con raíces complejas |
+| 87 | Ejercicio: raíces reales y complejas |
+| 97 | Solución del ejercicio: raíces reales y complejas |
 | 100 | Cierre |
+| 110 | Ejercicio propuesto: polinomio característico |
 | 110 | Referencia |
 
 Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
+
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
 
 ## Clase 09
 
@@ -193,23 +226,30 @@ Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de 
 | 0 | Control 2 (instrumento independiente, no aparece en Beamer) |
 | 30 | Portada |
 | 30 | Repaso y objetivos |
-| 35 | Solución general no homogénea |
+| 35 | Motivación: pasar de homogénea a no homogénea |
+| 38 | Cómo construir la solución general |
 | 41 | Ejemplo: término polinómico |
-| 48 | Ejercicio: solución general no homogénea |
-| 55 | Ensayos y coeficientes |
-| 63 | Ejemplo: respuesta trigonométrica |
-| 70 | Ejercicio: ensayos y coeficientes |
-| 80 | Anuladores y resonancia |
-| 84 | Por qué multiplicar por \(x^s\) |
-| 88 | Ejemplo: resonancia |
-| 92 | Ejercicio: anuladores y resonancia |
+| 45 | Ejercicio: solución general no homogénea |
+| 52 | Solución del ejercicio: solución general no homogénea |
+| 55 | Motivación: coeficientes indeterminados |
+| 58 | Elegir el ensayo sin resonancia |
+| 61 | Cómo determinar los coeficientes |
+| 64 | Ejemplo: respuesta trigonométrica |
+| 69 | Ejercicio: coeficientes indeterminados |
+| 77 | Solución del ejercicio: coeficientes indeterminados |
+| 80 | Motivación: resonancia y anuladores |
+| 83 | Cómo corregir el ensayo cuando hay resonancia |
+| 87 | Ejemplo: resonancia |
+| 91 | Ejercicio: resonancia trigonométrica |
+| 98 | Solución del ejercicio: resonancia trigonométrica |
 | 100 | Cierre |
-| 110 | Extensión: limitaciones |
+| 110 | Ejercicio propuesto: coeficientes indeterminados |
+| 110 | Limitaciones del método |
 | 110 | Referencia |
 
-Después: 5 min de repaso, 65 min de contenidos y ejercicios y 10 min de cierre, con 10 min de reserva.
-
 Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.
+
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
 
 ## Clase 10
 
@@ -217,23 +257,32 @@ Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | Variación de parámetros |
-| 17 | Resolver el sistema para los parámetros |
-| 23 | Ejemplo: fuera de coeficientes indeterminados |
-| 32 | Ejemplo: verificación de la solución particular |
-| 36 | Ejercicio: variación de parámetros |
-| 45 | Modelo masa-resorte |
-| 50 | Convención física y unidades |
+| 10 | Motivación: variación de parámetros |
+| 14 | Cómo obtener las funciones de los parámetros |
+| 18 | Procedimiento de variación de parámetros |
+| 23 | Ejemplo: resolver fuera de la tabla de ensayos |
+| 28 | Ejemplo: integrar y formar la solución |
+| 33 | Ejercicio: variación de parámetros |
+| 42 | Solución del ejercicio: variación de parámetros |
+| 45 | Motivación: modelo masa-resorte |
+| 48 | Convención física y unidades |
+| 52 | Cómo resolver un movimiento libre |
 | 55 | Ejemplo: movimiento libre no amortiguado |
-| 62 | Ejercicio: modelo masa-resorte |
-| 70 | Amortiguamiento |
-| 78 | Comparar respuestas con los mismos datos |
-| 85 | Ejemplo y ejercicio: amortiguamiento |
+| 60 | Ejercicio: modelo masa-resorte |
+| 67 | Solución del ejercicio: modelo masa-resorte |
+| 70 | Amortiguamiento: clasificar el movimiento |
+| 76 | Comparar respuestas con los mismos datos |
+| 81 | Ejemplo: amortiguamiento crítico |
+| 86 | Ejercicio: clasificar y resolver el movimiento |
+| 97 | Solución del ejercicio: clasificar y resolver el movimiento |
 | 100 | Cierre |
-| 110 | Extensión: movimiento forzado |
+| 110 | Ejercicio propuesto: variación de parámetros y resorte |
+| 110 | Movimiento forzado |
 | 110 | Referencia |
 
 Minutos previstos: 10 + 35 + 25 + 30 + 10 + 10. El último bloque es reserva de seguridad.
+
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
 
 ## Clase 13
 
@@ -241,23 +290,33 @@ Minutos previstos: 10 + 35 + 25 + 30 + 10 + 10. El último bloque es reserva de 
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | Definición y existencia |
-| 17 | Condiciones suficientes |
-| 23 | Ejemplo: cálculo desde la definición |
-| 30 | Linealidad y ejercicio |
-| 40 | Potencias y funciones trigonométricas |
-| 47 | Seno y coseno |
-| 53 | Tabla mínima de trabajo |
-| 58 | Ejercicio: potencias y funciones trigonométricas |
+| 10 | Motivación y definición de la transformada de Laplace |
+| 15 | Cuándo existe la transformada |
+| 20 | Cómo calcular una transformada desde la definición |
+| 24 | Ejemplo: calcular una transformada exponencial |
+| 29 | Linealidad |
+| 32 | Ejercicio: linealidad |
+| 38 | Solución del ejercicio: linealidad |
+| 40 | Transformadas de potencias |
+| 45 | Transformadas de seno y coseno |
+| 50 | Tabla mínima de trabajo |
+| 54 | Ejemplo: usar la tabla y la linealidad |
+| 59 | Ejercicio: potencias y funciones trigonométricas |
+| 67 | Solución del ejercicio: potencias y funciones trigonométricas |
 | 70 | Derivada de la transformada |
-| 77 | Ejemplo: una multiplicación por \(t\) |
-| 84 | Transformada de una derivada |
-| 90 | Ejercicio: derivada de la transformada |
+| 74 | Ejemplo: multiplicación por t |
+| 79 | Transformada de una derivada |
+| 85 | Ejemplo: transformar una expresión diferencial |
+| 90 | Ejercicio: distinguir las dos derivaciones |
+| 98 | Solución del ejercicio: distinguir las dos derivaciones |
 | 100 | Cierre |
-| 110 | Extensión: existencia |
+| 110 | Ejercicio propuesto: transformadas y derivadas |
+| 110 | Un caso sin transformada |
 | 110 | Referencia |
 
 Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
+
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
 
 ## Clase 14
 
@@ -265,25 +324,31 @@ Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de 
 |---:|---|
 | 0 | Control 3 (instrumento independiente, no aparece en Beamer) |
 | 30 | Portada |
-| 30 | Repaso |
-| 35 | Transformada inversa |
+| 30 | Repaso y objetivos |
+| 35 | Motivación: recuperar la función original |
+| 39 | Cómo calcular una transformada inversa |
 | 42 | Ejemplo: reconocer formas elementales |
-| 48 | Ejercicio: transformada inversa |
-| 55 | Fracciones parciales |
-| 62 | Ejemplo: factores repetidos |
-| 69 | Ejercicio: fracciones parciales |
-| 80 | Resolver PVI por Laplace |
+| 46 | Ejercicio: transformada inversa |
+| 53 | Solución del ejercicio: transformada inversa |
+| 55 | Motivación: fracciones parciales |
+| 58 | Cómo invertir una función racional propia |
+| 62 | Ejemplo: factores lineales distintos |
+| 66 | Ejemplo: factores repetidos |
+| 70 | Ejercicio: fracciones parciales |
+| 78 | Solución del ejercicio: fracciones parciales |
+| 80 | Motivación: resolver un PVI por Laplace |
+| 83 | Cómo resolver un PVI por Laplace |
 | 86 | Ejemplo: ecuación de segundo orden |
-| 91 | Ejercicio: resolver pvi por laplace |
+| 91 | Ejercicio: resolver un PVI por Laplace |
+| 98 | Solución del ejercicio: resolver un PVI por Laplace |
 | 100 | Cierre |
+| 110 | Ejercicio propuesto: inversa y PVI |
 | 110 | Primer teorema de traslación |
 | 110 | Referencia |
 
-Después: 5 min de repaso, 65 min de contenidos y ejercicios, 10 min de cierre y 10 min de reserva.
-
-Si no hay tiempo, se desarrolla al comenzar la clase 16.
-
 Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.
+
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
 
 ## Clase 15
 
@@ -291,23 +356,32 @@ Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | Centro y convergencia |
-| 18 | Ejemplo: cálculo del radio |
-| 24 | Gráfico: distinguir radio e intervalo |
+| 10 | Motivación: resolver mediante series |
+| 14 | Centro, radio e intervalo de convergencia |
+| 18 | Cómo determinar el intervalo de convergencia |
+| 22 | Ejemplo: cálculo del radio y los extremos |
+| 26 | Gráfico: distinguir radio e intervalo |
 | 29 | Ejercicio: centro y convergencia |
-| 40 | Derivación e índices |
-| 47 | Alinear potencias |
+| 38 | Solución del ejercicio: centro y convergencia |
+| 40 | Derivación de series de potencias |
+| 44 | Cómo alinear las potencias |
+| 48 | Ejemplo: reindexar una derivada |
 | 54 | Ejercicio: derivación e índices |
-| 65 | Puntos ordinarios y recurrencias |
+| 63 | Solución del ejercicio: derivación e índices |
+| 65 | Puntos ordinarios y soluciones analíticas |
+| 68 | Cómo resolver una EDO por series |
 | 72 | Ejemplo: obtener la recurrencia |
 | 77 | Ejemplo: calcular coeficientes |
 | 82 | Ejercicio: resolución mediante series |
 | 94 | Solución del ejercicio: resolución mediante series |
 | 100 | Cierre |
-| 110 | Extensión: centro distinto de cero |
+| 110 | Ejercicio propuesto: series de potencias |
+| 110 | Centro distinto de cero |
 | 110 | Referencia |
 
 Minutos previstos: 10 + 30 + 25 + 35 + 10 + 10. El último bloque es reserva de seguridad.
+
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
 
 ## Clase 16
 
@@ -315,24 +389,30 @@ Minutos previstos: 10 + 30 + 25 + 35 + 10 + 10. El último bloque es reserva de 
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | Traslación en \(s\) |
-| 17 | Heaviside: encender una entrada |
-| 24 | Traslación en \(t\) |
-| 30 | Ejercicio: traslación en \(s\) |
-| 40 | Convolución |
+| 10 | Primer teorema de traslación: motivación |
+| 13 | Ejemplo: traslación en s |
+| 16 | Heaviside: encender una entrada |
+| 20 | Segundo teorema de traslación |
+| 23 | Cómo invertir una transformada con retardo |
+| 26 | Ejemplo: traslación en t |
+| 30 | Ejercicio: escalones y traslaciones |
+| 38 | Solución del ejercicio: escalones y traslaciones |
+| 40 | Motivación y definición de convolución |
+| 45 | Cómo invertir un producto mediante convolución |
 | 49 | Ejemplo: producto de transformadas |
 | 55 | Ejercicio: convolución |
-| 70 | Impulsos y problemas integradores |
-| 77 | Ejemplo: ecuación con una fuerza escalón |
-| 84 | Ejemplo: impulso en un sistema de segundo orden |
-| 90 | Ejercicio: impulsos y problemas integradores |
+| 67 | Solución del ejercicio: convolución |
+| 70 | Motivación: una entrada impulsiva |
+| 74 | Cómo resolver PVI con entradas escalón o impulso |
+| 78 | Ejemplo: ecuación con una entrada escalón |
+| 84 | Ejemplo: impulso en segundo orden |
+| 90 | Ejercicio: impulsos |
+| 98 | Solución del ejercicio: impulsos |
 | 100 | Cierre |
+| 110 | Ejercicio propuesto: propiedades de Laplace |
 | 110 | Puesta al día: series de potencias |
 | 110 | Referencia |
 
-Si la clase 14 no alcanzó a introducir la primera traslación, se comienza por ella.
-
-Si algún tema de Laplace quedó pendiente, priorícelo sobre esta extensión. No utilizar el margen de seguridad para añadir contenido obligatorio.
-
 Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
 
+Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.

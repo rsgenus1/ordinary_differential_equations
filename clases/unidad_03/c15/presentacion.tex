@@ -3,42 +3,65 @@
 \begin{document}
 \Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+
 \Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos}
 Recuerde la serie geométrica: ¿para qué valores de \(x\) converge \(\sum_{n\ge0}x^n\)? ¿Qué ocurre en \(x=\pm1\)?
 \par\medskip
-Hoy: calcular intervalos de convergencia, derivar series, ajustar índices y resolver EDO por recurrencias.
+Hoy estudiaremos series de potencias, sus intervalos de convergencia y cómo utilizarlas para obtener soluciones de EDO.
 \end{frame}
 
-% Tiempo previsto: Centro y convergencia (30 min)
 \Actividad{10}{tema}
-\begin{frame}{Centro y convergencia}
-Una serie de potencias centrada en \(a\) tiene forma
+\begin{frame}{Motivación: resolver mediante series}
+Las técnicas anteriores nos permiten resolver muchas ecuaciones, pero una EDO como
+\[
+y''+xy=0
+\]
+no tiene coeficientes constantes. El polinomio característico no se aplica.
+\par\medskip
+En vez de buscar una fórmula elemental, buscaremos una solución escrita como una serie de potencias.
+\[
+y(x)=\sum_{n=0}^{\infty}a_nx^n.
+\]
+Antes de sustituir debemos entender cuándo converge una serie y cómo se deriva.
+\end{frame}
+
+\Actividad{14}{tema}
+\begin{frame}{Centro, radio e intervalo de convergencia}
+Una serie de potencias centrada en \(a\) es
 \[
 \sum_{n=0}^\infty c_n(x-a)^n.
 \]
-Existe \(R\in[0,\infty]\) tal que converge absolutamente para \(|x-a|<R\) y diverge si \(|x-a|>R\).
+Existe un radio \(R\in[0,\infty]\): la serie converge absolutamente para \(|x-a|<R\) y diverge para \(|x-a|>R\).
 \par\medskip
-Si \(0<R<\infty\), los extremos \(a-R\) y \(a+R\) se estudian por separado.
+Cuando \(0<R<\infty\), los extremos \(a\pm R\) se estudian por separado.
 \[
 \frac1R=\limsup_{n\to\infty}|c_n|^{1/n}.
 \]
+El intervalo de convergencia incluye los extremos únicamente cuando la serie converge allí.
 \end{frame}
 
-\Actividad{18}{ejemplo}
-\begin{frame}{Ejemplo: cálculo del radio}
-Si existe el límite de \(|c_{n+1}/c_n|\) (coeficientes no nulos eventualmente), el criterio del cociente determina \(R\).
-\[
-\sum_{n=1}^\infty\frac{(x-2)^n}{n3^n}:
-\quad \lim\left|\frac{u_{n+1}}{u_n}\right|=\frac{|x-2|}{3}.
-\]
-Entonces \(R=3\). En \(x=5\) aparece la armónica y diverge. En \(x=-1\), la armónica alternante converge.
-\[
-\text{Intervalo: }[-1,5).
-\]
+\Actividad{18}{tema}
+\begin{frame}{Cómo determinar el intervalo de convergencia}
+\begin{enumerate}
+\item Identificar el centro \(a\) y el término general.
+\item Aplicar el criterio del cociente cuando exista el límite correspondiente; si no, usar el criterio de la raíz u otro adecuado.
+\item Obtener la condición \(|x-a|<R\).
+\item Si \(0<R<\infty\), sustituir cada extremo y decidir su convergencia con un criterio de series numéricas.
+\item Indicar centro, radio e intervalo; si \(R=0\), solo converge en \(a\), y si \(R=\infty\), converge en \(\R\).
+\end{enumerate}
 \end{frame}
 
-\Actividad{24}{tema}
+\Actividad{22}{ejemplo}
+\begin{frame}{Ejemplo: cálculo del radio y los extremos}
+\textbf{Objetivo.} Determinar el intervalo de \(\displaystyle\sum_{n=1}^{\infty}(x-2)^n/(n3^n)\).
+\par\medskip
+\textbf{Resolución.} El centro es \(2\). Para \(x\ne2\), el límite del cociente absoluto es \(|x-2|/3\), así que \(R=3\). En \(x=5\) aparece la serie armónica; en \(x=-1\), la armónica alternante.
+\par\medskip
+\textbf{Conclusión.} \(\boxed{[-1,5)}\): incluye solo el extremo izquierdo.
+\end{frame}
+
+\Actividad{26}{tema}
 \begin{frame}{Gráfico: distinguir radio e intervalo}
 \centering
 \begin{tikzpicture}[x=1.1cm,y=1cm]
@@ -56,122 +79,166 @@ Los extremos no se deciden solo con el radio.
 
 \Actividad{29}{ejercicio}
 \begin{frame}{Ejercicio: centro y convergencia}
-\E{Halle centro, radio e intervalo de
-\(\sum_{n=1}^\infty (x+1)^n/(n^2 2^n)\).}
-\pause
-\Solu{Centro \(-1\), \(R=2\). En ambos extremos hay convergencia absoluta por comparación con \(\sum 1/n^2\). Intervalo \([-3,1]\).}
+\E{Halle centro, radio e intervalo de \(\displaystyle\sum_{n=1}^\infty (x+1)^n/(n^2 2^n)\).}
 \end{frame}
 
-% Tiempo previsto: Derivación e índices (25 min)
-\Actividad{40}{tema}
-\begin{frame}{Derivación e índices}
-Dentro del intervalo abierto de convergencia, una serie de potencias define una función analítica y puede derivarse término a término:
+\Actividad{38}{solucion}
+\begin{frame}{Solución del ejercicio: centro y convergencia}
+Centro \(a=-1\). Por el criterio del cociente, el límite es \(|x+1|/2\) para \(x\ne-1\). Así, \(R=2\).
+\par\medskip
+En \(x=-3\) se obtiene \(\sum (-1)^n/n^2\), y en \(x=1\), \(\sum 1/n^2\). Ambas convergen absolutamente.
 \[
-y=\sum_{n=0}^\infty a_n(x-a)^n,\qquad
-y'=\sum_{n=1}^\infty na_n(x-a)^{n-1}.
+\boxed{\text{Intervalo }[-3,1].}
+\]
+\end{frame}
+
+\Actividad{40}{tema}
+\begin{frame}{Derivación de series de potencias}
+Para sustituir una serie en una EDO necesitamos expresar sus derivadas también como series. Dentro del intervalo abierto de convergencia,
+\[
+y=\sum_{n=0}^\infty a_n(x-a)^n,
 \]
 \[
+y'=\sum_{n=1}^\infty na_n(x-a)^{n-1},
+\quad
 y''=\sum_{n=2}^\infty n(n-1)a_n(x-a)^{n-2}.
 \]
-Las series derivadas tienen el mismo radio de convergencia; el comportamiento en los extremos puede cambiar.
+Las derivadas tienen el mismo radio de convergencia, aunque pueden cambiar los extremos.
 \end{frame}
 
-\Actividad{47}{tema}
-\begin{frame}{Alinear potencias}
-Reindexando para comenzar en potencia cero:
+\Actividad{44}{tema}
+\begin{frame}{Cómo alinear las potencias}
+\begin{enumerate}
+\item Derivar término a término dentro del radio de convergencia.
+\item Cambiar el índice para expresar todas las series en potencias de \(x-a\) con el mismo índice.
+\item Separar los términos iniciales cuando las sumas comiencen en índices distintos.
+\item Agrupar coeficientes de potencias iguales. Si una serie es cero en un entorno del centro, cada coeficiente es cero.
+\end{enumerate}
+\end{frame}
+
+\Actividad{48}{ejemplo}
+\begin{frame}{Ejemplo: reindexar una derivada}
+\textbf{Objetivo.} Escribir \(y''\) en potencias de \(x\) comenzando en \(x^0\), si \(y=\sum_{n=0}^\infty a_nx^n\).
+\par\medskip
+\textbf{Resolución.} Derivamos dos veces:
 \[
-y'=\sum_{n=0}^\infty(n+1)a_{n+1}(x-a)^n,
+y''=\sum_{j=2}^\infty j(j-1)a_jx^{j-2}.
 \]
-\[
-y''=\sum_{n=0}^\infty(n+2)(n+1)a_{n+2}(x-a)^n.
-\]
-Si una serie de potencias es cero en un entorno de \(a\), todos sus coeficientes son cero, por unicidad de Taylor.
+Tomamos \(n=j-2\); entonces \(j=n+2\) y \(n\ge0\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y''=\sum_{n=0}^\infty(n+2)(n+1)a_{n+2}x^n}\).
 \end{frame}
 
 \Actividad{54}{ejercicio}
 \begin{frame}{Ejercicio: derivación e índices}
-\E{Escriba \(xy'\) como serie en potencias de \(x\), si \(y=\sum_{n\ge0}a_nx^n\). Determine el coeficiente de \(x^n\) en \(y''+xy'\).}
-\pause
-\Solu{\(xy'=\sum_{n\ge1}na_nx^n\); el término para \(n=0\) es cero.
-\[
-[x^n](y''+xy')=(n+2)(n+1)a_{n+2}+na_n.
-\]}
+\E{Si \(y=\sum_{n=0}^\infty a_nx^n\), escriba \(xy'\) como serie en potencias de \(x\) y determine el coeficiente de \(x^n\) en \(y''+xy'\).}
 \end{frame}
 
-% Tiempo previsto: Puntos ordinarios y recurrencias (35 min)
+\Actividad{63}{solucion}
+\begin{frame}{Solución del ejercicio: derivación e índices}
+\[
+xy'=\sum_{n=1}^\infty na_nx^n.
+\]
+El término constante es cero; podemos comenzar la suma en \(n=0\). Entonces
+\[
+y''+xy'=\sum_{n=0}^\infty
+\big[(n+2)(n+1)a_{n+2}+na_n\big]x^n.
+\]
+El coeficiente buscado es \(\boxed{(n+2)(n+1)a_{n+2}+na_n}\).
+\end{frame}
+
 \Actividad{65}{tema}
-\begin{frame}{Puntos ordinarios y recurrencias}
-Para \(A(x)y''+B(x)y'+C(x)y=0\), un punto ordinario es aquel donde los coeficientes normalizados \(B/A,C/A\) son analíticos en un entorno.
+\begin{frame}{Puntos ordinarios y soluciones analíticas}
+Consideremos \(A(x)y''+B(x)y'+C(x)y=0\). En un entorno donde la ecuación se puede normalizar, un punto \(a\) es ordinario si los coeficientes \(B/A,C/A\) son analíticos allí.
 \par\medskip
-Si \(A,B,C\) son polinomios y \(A(a)\ne0\), \(a\) es ordinario.
+Si los coeficientes son polinomios y \(A(a)\ne0\), el punto es ordinario.
 \par\medskip
-En un punto ordinario, existen soluciones analíticas locales para cualquier dato inicial \(y(a),y'(a)\). Las recurrencias de coeficientes se obtienen al sustituir una serie convergente.
+En un punto ordinario, el teorema de soluciones analíticas garantiza una solución analítica local para cada par de datos \(y(a),y'(a)\). Así podemos buscar la solución mediante una serie centrada en \(a\).
+\end{frame}
+
+\Actividad{68}{tema}
+\begin{frame}{Cómo resolver una EDO por series}
+\begin{enumerate}
+\item Elegir el centro \(a\) ordinario y proponer \(y=\sum_{n\ge0}a_n(x-a)^n\).
+\item Derivar y sustituir en la EDO.
+\item Alinear las potencias, separar términos iniciales y agrupar.
+\item Igualar los coeficientes a cero para obtener una recurrencia.
+\item Determinar los coeficientes con \(a_0=y(a),\ a_1=y'(a)\) si hay datos iniciales.
+\item Escribir la serie resultante e indicar su intervalo de validez justificado.
+\end{enumerate}
 \end{frame}
 
 \Actividad{72}{ejemplo}
 \begin{frame}{Ejemplo: obtener la recurrencia}
-Resolvamos \(y''+xy=0\) alrededor de \(0\).
+\textbf{Objetivo.} Resolver \(y''+xy=0\) alrededor de \(0\), que es ordinario.
+\par\medskip
+\textbf{Resolución.} Proponemos \(y=\sum_{n\ge0}a_nx^n\). Sustituimos:
 \[
-y''=\sum_{n=0}^\infty(n+2)(n+1)a_{n+2}x^n,
-\quad xy=\sum_{n=1}^\infty a_{n-1}x^n.
+\sum_{n=0}^\infty(n+2)(n+1)a_{n+2}x^n
++\sum_{n=1}^\infty a_{n-1}x^n=0.
 \]
-El término constante exige \(2a_2=0\).
+El término constante da \(a_2=0\). Para cada \(n\ge1\),
 \[
-\boxed{a_{n+2}=-\frac{a_{n-1}}{(n+2)(n+1)},\quad n\ge1.}
+\boxed{a_{n+2}=-\frac{a_{n-1}}{(n+2)(n+1)}.}
 \]
-\(a_0,a_1\) son libres y fijan las condiciones iniciales.
+Los coeficientes \(a_0,a_1\) quedan libres.
 \end{frame}
 
 \Actividad{77}{ejemplo}
 \begin{frame}{Ejemplo: calcular coeficientes}
+\textbf{Resolución (continuación).} De la recurrencia:
 \[
-a_2=0,\quad a_3=-a_0/6,\quad a_4=-a_1/12,
-\quad a_5=0.
+a_3=-a_0/6,\ a_4=-a_1/12,\ a_5=0,\quad
+a_6=a_0/180,\ a_7=a_1/504.
 \]
-\[
-a_6=a_0/180,\quad a_7=a_1/504.
-\]
-Por tanto,
+\textbf{Conclusión.} La familia es
 \[
 y=a_0(1-x^3/6+x^6/180+\cdots)
 +a_1(x-x^4/12+x^7/504+\cdots).
 \]
-Para \(y(0)=2,\ y'(0)=0\), use \(a_0=2,a_1=0\).
-La recurrencia, con saltos de tres, da convergencia para todo \(x\) por el criterio del cociente en cada subsecuencia.
+La recurrencia determina todos los coeficientes; en cada subsecuencia no nula, el cociente absoluto de términos separados por tres tiende a cero para todo \(x\). Por tanto, las series convergen en \(\R\).
+\par\medskip
+Para un PVI con \(y(0)=2,\ y'(0)=0\), elegir \(a_0=2,\ a_1=0\).
 \end{frame}
 
 \Actividad{82}{ejercicio}
 \begin{frame}{Ejercicio: resolución mediante series}
-\E{Resuelva por series \(y''+4y=0\), \(y(0)=1,\ y'(0)=0\). Obtenga la recurrencia y los primeros cuatro términos no nulos.}
+\E{Resuelva por series \(y''+4y=0,\ y(0)=1,\ y'(0)=0\). Obtenga la recurrencia y los primeros cuatro términos no nulos.}
 \end{frame}
 
 \Actividad{94}{solucion}
 \begin{frame}{Solución del ejercicio: resolución mediante series}
-\Solu{\[
-a_{n+2}=-\frac{4a_n}{(n+2)(n+1)},\quad a_0=1,\ a_1=0.
+Al sustituir y alinear las potencias,
+\[
+(n+2)(n+1)a_{n+2}+4a_n=0.
 \]
-Todos los impares se anulan y
+Por tanto, \(a_{n+2}=-4a_n/[(n+2)(n+1)]\). Los datos dan \(a_0=1,\ a_1=0\). Todos los impares se anulan.
 \[
 y=1-2x^2+\frac23x^4-\frac4{45}x^6+\cdots.
 \]
-En general \(a_{2k}=(-1)^k4^k/(2k)!\), de modo que \(y=\cos2x\).}
+En general \(a_{2k}=(-1)^k4^k/(2k)!\). Es la serie de \(\boxed{y=\cos2x}\), que converge en \(\R\).
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item Radio e intervalo no son sinónimos.
-\item Derivar término a término es válido dentro del radio.
-\item Reindexar permite comparar coeficientes de la misma potencia.
-\item Una recurrencia determina los coeficientes desde los datos iniciales.
+\item El radio no decide por sí solo los extremos.
+\item Derivamos dentro del intervalo abierto de convergencia.
+\item Reindexar permite comparar coeficientes.
+\item La recurrencia determina una solución analítica a partir de sus datos iniciales.
 \end{itemize}
-¿Una solución analítica tiene necesariamente una expresión elemental?
+¿Una solución analítica tiene necesariamente expresión elemental?
+\end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto: series de potencias}
+\EjercicioPropuesto{Determine radio e intervalo de \(\sum_{n\ge1}(x-1)^n/n^2\). Resuelva \(y''-y=0,\ y(0)=0,\ y'(0)=1\) por series.}
 \end{frame}
 
 \Actividad{110}{tema}
-\begin{frame}{Extensión: centro distinto de cero}
+\begin{frame}{Centro distinto de cero}
 \opcional
-En \(y''+(x-1)y=0\), centre en \(a=1\). Con \(z=x-1\), la recurrencia coincide con la del ejemplo \(y''+xy=0\) centrado en cero.
+Para \(y''+(x-1)y=0\), al centrar en \(a=1\) y usar \(z=x-1\), se obtiene la misma recurrencia que en \(y''+xy=0\) centrada en cero.
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}

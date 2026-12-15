@@ -131,15 +131,17 @@ Control: 30 minutos; repaso: 5; Leibniz: 25; Bernoulli: 25; reducción de orden:
 | 21 | Ejemplo: resolver el PVI |
 | 25 | Ejercicio: ausencia de la variable dependiente |
 | 35 | Solución del ejercicio: ausencia de la variable dependiente |
-| 40 | Reducir el orden cuando no aparece la variable independiente |
-| 44 | Cómo resolver cuando no aparece la variable independiente |
-| 48 | Ejemplo: ecuación sin x explícita |
-| 55 | Ejercicio: ausencia de la variable independiente |
-| 65 | Solución del ejercicio: ausencia de la variable independiente |
-| 70 | Modelar crecimiento y decrecimiento |
-| 74 | Cómo usar el modelo exponencial |
-| 77 | Ejemplo: predicción de una población |
-| 82 | Comparación gráfica |
+| 37 | Ejemplo: reducción a una ecuación lineal |
+| 42 | Ejercicio: reducción y ecuación lineal |
+| 48 | Solución del ejercicio: reducción y ecuación lineal |
+| 50 | Modelar crecimiento y decrecimiento |
+| 54 | Cómo usar el modelo exponencial |
+| 59 | Comparación gráfica: crecimiento y decrecimiento |
+| 64 | Ejemplo: predicción de una población |
+| 68 | Ejercicio: crecimiento exponencial |
+| 75 | Solución del ejercicio: crecimiento exponencial |
+| 78 | Decrecimiento exponencial y vida media |
+| 82 | Ejemplo: interpretar una vida media |
 | 87 | Ejercicio: crecimiento y decrecimiento |
 | 97 | Solución del ejercicio: crecimiento y decrecimiento |
 | 100 | Cierre |
@@ -147,9 +149,7 @@ Control: 30 minutos; repaso: 5; Leibniz: 25; Bernoulli: 25; reducción de orden:
 | 110 | Ejemplo: una solución no elemental |
 | 110 | Referencia |
 
-Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
-
-Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
+Distribución: 10 min de repaso, 40 min de reducción de orden cuando falta y, 50 min de modelación exponencial, 10 min de cierre y 10 min de reserva. Se retiró el caso de ausencia de x. Ejercicios propuestos para casa; ejemplo no elemental complementario.
 
 ## Clase 07
 

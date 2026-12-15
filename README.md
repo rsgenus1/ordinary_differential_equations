@@ -38,10 +38,12 @@ Compilar los apuntes disponibles con `bash scripts/compilar_apuntes.sh` desde la
 - [Bibliografía y originales](referencias/README.md)
 - [Instrucciones de producción](AGENTS.md)
 
-Requisitos locales: TeX Live con XeLaTeX, Beamer, AMS, Latin Modern, Polyglossia español y TikZ. Ejecutar `bash scripts/compilar.sh`.
+Requisitos locales: TeX Live con XeLaTeX, Beamer, AMS, Latin Modern, STIX Two Math, unicode-math, Polyglossia español y TikZ. Ejecutar `bash scripts/compilar.sh`.
 
 El libro de Zill no se incluye en esta repo pública. Los demás apuntes, talleres, controles, pruebas y ampliación de guías se desarrollarán en etapas separadas.
 
 ## Identidad visual
 
-Se reutiliza el estilo y logo originales de CSInference (`recursos/estilo-beamer.tex` y `recursos/logo-UA.png`), con portada institucional, tipografía y paleta original, ampliada con ciruela `#78205F` para ecuaciones y gris `black!80` para las soluciones. Los alias y bloques propios de EDO se adaptan en `plantillas/beamer/base.tex`.
+Se reutiliza el estilo y logo originales de CSInference (`recursos/estilo-beamer.tex` y `recursos/logo-UA.png`), con portada institucional, Latin Modern Sans para texto, STIX Two Math para matemáticas y paleta original, ampliada con ciruela `#78205F` para ecuaciones y gris `black!80` para las soluciones. Los alias y bloques propios de EDO se adaptan en `plantillas/beamer/base.tex`.
+
+Para instalar STIX Two Math: Arch Linux `sudo pacman -S texlive-fontsextra`; Ubuntu `sudo apt install texlive-fonts-extra`; TeX Live independiente `tlmgr install stix2-otf`. No se distribuyen archivos de fuentes en el repositorio.

@@ -3,162 +3,226 @@
 \begin{document}
 \Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
+
 \Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos}
-Resuelva \(y''=0\) y describa el conjunto de soluciones. ¿Qué estructura algebraica tiene?
+Resuelva \(y''=0\). ¿Cuántas constantes aparecen? ¿Cómo determinarlas con \(y(0)\) e \(y'(0)\)?
 \par\medskip
-Hoy: interpretar existencia y unicidad, caracterizar la independencia de soluciones y construir una base del espacio de soluciones.
+Hoy estudiaremos por qué aparecen esas constantes, cómo reconocer familias independientes y cómo determinar una base de soluciones.
 \end{frame}
 
-% Tiempo previsto: EDO lineal de orden superior (30 min)
 \Actividad{10}{tema}
 \begin{frame}{EDO lineal de orden superior}
+Recordemos la definición de clase 1:
 \[
 a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y=g(x).
 \]
-Si \(a_n\ne0\) en \(I\), normalizamos dividiendo por \(a_n\).
+Si \(a_n(x)\ne0\) en un intervalo \(I\), podemos normalizar dividiendo por \(a_n\).
 \par\medskip
-La ecuación es homogénea si \(g=0\) en \(I\), no si los coeficientes son funciones homogéneas.
-\[
-L[y]=g,\quad L=\sum_{j=0}^n a_j(x)D^j,\quad D=\frac{\dd}{\dd x}.
-\]
+Es \textbf{homogénea} si \(g(x)=0\) en \(I\). Es \textbf{no homogénea} si \(g\) no es idénticamente cero.
+\par\medskip
+Queremos saber si los datos iniciales determinan una solución antes de buscar una fórmula explícita.
 \end{frame}
 
 \Actividad{15}{tema}
 \begin{frame}{Existencia y unicidad para el PVI lineal}
 \begin{block}{Teorema}
-Si \(a_j,g\) son continuas en el intervalo abierto \(I\) y \(a_n\) no se anula allí, dados \(x_0\in I\) y \(b_0,\dots,b_{n-1}\in\R\), existe una única solución en \(I\) de
+Si los coeficientes \(a_j\) y \(g\) son continuos en un intervalo abierto \(I\), y \(a_n(x)\ne0\) en \(I\), dados \(x_0\in I\) y \(b_0,\dots,b_{n-1}\), existe una única solución en \(I\) de la EDO lineal con
 \[
-L[y]=g,\qquad y^{(j)}(x_0)=b_j\ (0\le j<n).
+y(x_0)=b_0,\ y'(x_0)=b_1,\ \dots,\ y^{(n-1)}(x_0)=b_{n-1}.
 \]
 \end{block}
-No se garantiza una solución en un intervalo que cruza un cero del coeficiente principal.
+El intervalo garantizado se obtiene estudiando los coeficientes normalizados; no necesariamente es el intervalo máximo de cada solución.
 \end{frame}
 
-\Actividad{20}{ejemplo}
+\Actividad{19}{tema}
+\begin{frame}{Cómo encontrar un intervalo garantizado}
+\begin{enumerate}
+\item Identificar el coeficiente principal \(a_n(x)\) y los datos iniciales.
+\item Localizar los ceros de \(a_n\) y las discontinuidades de los coeficientes.
+\item Elegir la componente abierta que contiene \(x_0\), donde los coeficientes normalizados son continuos y \(a_n\ne0\).
+\item Aplicar el teorema; si sus hipótesis fallan, no concluir automáticamente inexistencia.
+\end{enumerate}
+\end{frame}
+
+\Actividad{23}{ejemplo}
 \begin{frame}{Ejemplo: intervalo garantizado}
-\[
-(x-2)y''+xy'+y=\cos x,\quad y(0)=1,\ y'(0)=0.
-\]
-Tras normalizar, los coeficientes son continuos en \((-\infty,2)\).
+\textbf{Objetivo.} Determinar dónde se garantiza la solución de \((x-2)y''+xy'+y=\cos x\), \(y(0)=1,\ y'(0)=0\).
 \par\medskip
-El teorema garantiza existencia y unicidad en dicho intervalo. No afirma que toda solución sea imposible de extender más allá de \(2\).
+\textbf{Resolución.} El coeficiente principal se anula en \(x=2\). Al dividir por \(x-2\), todos los coeficientes son continuos en los intervalos \((-\infty,2)\) y \((2,\infty)\). El punto inicial es \(0\).
+\par\medskip
+\textbf{Conclusión.} Existe una única solución en \((-\infty,2)\); el teorema no descarta una extensión en casos particulares.
 \end{frame}
 
-\Actividad{25}{ejercicio}
-\begin{frame}{Ejercicio: edo lineal de orden superior}
-\E{Para \(x(x-1)y''+y'+y=e^x\), \(y(2)=0,\ y'(2)=3\), indique el intervalo máximo garantizado por el teorema. ¿Y si \(x_0=1/2\)?}
-\pause
-\Solu{Respectivamente \((1,\infty)\) y \((0,1)\), pues los ceros del coeficiente principal son \(0,1\).}
+\Actividad{28}{ejercicio}
+\begin{frame}{Ejercicio: existencia y unicidad}
+\E{Para \(x(x-1)y''+y'+y=e^x\), encuentre el intervalo garantizado si \(x_0=2\) y si \(x_0=1/2\), con datos iniciales arbitrarios.}
 \end{frame}
 
-% Tiempo previsto: Independencia y superposición (30 min)
+\Actividad{37}{solucion}
+\begin{frame}{Solución del ejercicio: existencia y unicidad}
+El coeficiente principal se anula en \(0\) y \(1\). Al normalizar, los coeficientes son continuos en cada componente de \(\R\setminus\{0,1\}\).
+\[
+x_0=2:\ (1,\infty),\qquad x_0=\tfrac12:\ (0,1).
+\]
+En cada intervalo el teorema garantiza una solución única para los datos correspondientes.
+\end{frame}
+
 \Actividad{40}{tema}
-\begin{frame}{Independencia y superposición}
-\(L\) es lineal:
-\[
-L[c_1f+c_2h]=c_1L[f]+c_2L[h].
-\]
-Por tanto, \(\ker L\) es un espacio vectorial.
+\begin{frame}{Superposición de soluciones}
+Si \(f\) y \(h\) resuelven una misma EDO lineal homogénea, también lo hace \(c_1f+c_2h\), para constantes \(c_1,c_2\).
 \par\medskip
-Las funciones \(f_1,\ldots,f_m\) son independientes en \(I\) si
-\[
-\sum_{j=1}^m c_j f_j(x)=0\ \forall x\in I
-\Rightarrow c_1=\cdots=c_m=0.
-\]
-\end{frame}
-
-\Actividad{46}{tema}
-\begin{frame}{Dimensión del espacio de soluciones}
-Bajo las hipótesis de existencia y unicidad,
-\[
-T:\ker L\to\R^n,\qquad
-y\mapsto(y(x_0),y'(x_0),\dots,y^{(n-1)}(x_0))
-\]
-es un isomorfismo lineal.
+Esto se deduce de la linealidad de la derivación: al sustituir la combinación, se obtiene la misma combinación de los lados izquierdos, ambos cero.
 \par\medskip
-Sobreyectividad: existencia para cualquier dato inicial.
-\par
-Inyectividad: unicidad para datos iniciales cero.
-\[
-\boxed{\dim\ker L=n}.
-\]
+\textbf{Objetivo.} Construir todas las soluciones a partir de un conjunto pequeño de soluciones conocidas.
 \end{frame}
 
-\Actividad{51}{ejemplo}
-\begin{frame}{Ejemplo: una base de soluciones}
-Para \(y''+y=0\), \(\cos x\) y \(\sin x\) son soluciones. Si
-\(A\cos x+B\sin x=0\) para todo \(x\),
-evaluar en \(0\) y derivar en \(0\) da \(A=B=0\).
+\Actividad{45}{tema}
+\begin{frame}{Independencia y base de soluciones}
+Las funciones \(f_1,\dots,f_m\) son linealmente independientes en \(I\) si
 \[
-y=A\cos x+B\sin x.
+c_1f_1(x)+\cdots+c_mf_m(x)=0\quad\forall x\in I
 \]
-Con \(y(0)=3,\ y'(0)=-2\):
-\(y=3\cos x-2\sin x\).
+implica \(c_1=\cdots=c_m=0\).
+\par\medskip
+Bajo las hipótesis del teorema anterior, el espacio de soluciones de la EDO homogénea de orden \(n\) tiene dimensión \(n\): cada vector de \(n\) datos iniciales determina exactamente una solución.
+\par\medskip
+Por tanto, \(n\) soluciones independientes forman una base.
 \end{frame}
 
-\Actividad{57}{ejercicio}
+\Actividad{49}{tema}
+\begin{frame}{Cómo construir la familia general a partir de una base}
+\begin{enumerate}
+\item Identificar el orden \(n\) y el intervalo regular \(I\).
+\item Obtener \(n\) soluciones de la ecuación homogénea.
+\item Establecer que son linealmente independientes.
+\item Formar \(y=C_1y_1+\cdots+C_ny_n\).
+\item Para un PVI, sustituir los datos y resolver el sistema de constantes.
+\end{enumerate}
+\end{frame}
+
+\Actividad{53}{ejemplo}
+\begin{frame}{Ejemplo: familia general de una ecuación homogénea}
+\textbf{Objetivo.} Construir la familia de \(y''+y=0\) a partir de \(\cos x,\sin x\).
+\par\medskip
+\textbf{Resolución.} Ambas son soluciones. Si \(A\cos x+B\sin x=0\) para todo \(x\), al evaluar en cero resulta \(A=0\), y al derivar y evaluar en cero, \(B=0\). Son independientes.
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=A\cos x+B\sin x,\ x\in\R}\), pues la dimensión es dos.
+\end{frame}
+
+\Actividad{56}{ejemplo}
+\begin{frame}{Ejemplo: determinar las constantes}
+\textbf{Objetivo.} Resolver el PVI anterior con \(y(0)=3,\ y'(0)=-2\).
+\par\medskip
+\textbf{Resolución.} De la familia \(y=A\cos x+B\sin x\) se tiene \(y'=-A\sin x+B\cos x\). Los datos dan \(A=3,\ B=-2\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=3\cos x-2\sin x}\) en \(\R\).
+\end{frame}
+
+\Actividad{59}{ejercicio}
 \begin{frame}{Ejercicio: independencia y superposición}
-\E{Compruebe que \(1,x,x^2\) forman una base de soluciones de \(y'''=0\). Resuelva el PVI \(y(0)=1,\ y'(0)=2,\ y''(0)=6\).}
-\pause
-\Solu{Las tres terceras derivadas son cero; una combinación polinómica idénticamente nula tiene coeficientes cero. La dimensión es tres, de modo que \(y=1+2x+3x^2\).}
+\E{Explique por qué \(1,x,x^2\) forman una base de soluciones de \(y'''=0\). Resuelva el PVI con \(y(0)=1,\ y'(0)=2,\ y''(0)=6\).}
 \end{frame}
 
-% Tiempo previsto: Wronskiano (30 min)
+\Actividad{67}{solucion}
+\begin{frame}{Solución del ejercicio: independencia y superposición}
+Las terceras derivadas de las tres funciones son cero. Si \(A+Bx+Cx^2\equiv0\), los tres coeficientes son cero. Como la dimensión es tres, la familia general es \(A+Bx+Cx^2\).
+\[
+A=1,\quad B=2,\quad 2C=6.
+\]
+Así, \(\boxed{y=1+2x+3x^2}\) en \(\R\).
+\end{frame}
+
 \Actividad{70}{tema}
-\begin{frame}{Wronskiano}
-Para \(f_j\in C^{m-1}(I)\), definimos
+\begin{frame}{Wronskiano: motivación y definición}
+Para construir una base necesitamos decidir si las soluciones son independientes. ¿Podemos hacerlo usando sus derivadas en un punto?
+\par\medskip
+Para \(m\) funciones de clase \(C^{m-1}\), definimos
 \[
 W(f_1,\dots,f_m)(x)=
-\det\begin{pmatrix}
-f_1&\cdots&f_m\\
+\det\begin{pmatrix}f_1&\cdots&f_m\\
 f_1'&\cdots&f_m'\\
 \vdots&&\vdots\\
 f_1^{(m-1)}&\cdots&f_m^{(m-1)}
 \end{pmatrix}.
 \]
-Si \(W(x_0)\ne0\) en algún punto, las funciones son independientes en \(I\). Una dependencia implicaría dependencia de las columnas en todo punto.
+Si \(W(x_0)\ne0\) en algún punto de \(I\), las funciones son independientes.
 \end{frame}
 
-\Actividad{76}{tema}
+\Actividad{75}{tema}
 \begin{frame}{Wronskiano de soluciones de una misma EDO}
-Sean \(y_1,\dots,y_n\) soluciones de una EDO lineal homogénea de orden \(n\) con las hipótesis anteriores.
+Sean \(n\) soluciones de una misma EDO lineal homogénea regular de orden \(n\) en \(I\).
 \par\medskip
-Si \(W(x_0)=0\), existe una combinación no trivial con datos iniciales cero. Por unicidad, esta combinación es idénticamente cero en \(I\).
+Si \(W(x_0)=0\), existe una combinación no trivial con todos sus datos iniciales iguales a cero. Por unicidad, esa combinación es idénticamente cero.
 \[
-\text{Independencia}\ \Longleftrightarrow\
-W(x_0)\ne0\ \text{para todo }x_0\in I.
+\boxed{\text{Independencia}\iff W(x_0)\ne0\text{ para todo }x_0\in I.}
 \]
-La equivalencia requiere las hipótesis de soluciones de la misma EDO regular.
+Para funciones arbitrarias, un Wronskiano idénticamente nulo no basta para concluir dependencia.
 \end{frame}
 
-\Actividad{82}{ejemplo}
-\begin{frame}{Ejemplo: Wronskiano y sus limitaciones}
-\[
-W(e^{2x},e^{-x})=
-\det\begin{pmatrix}e^{2x}&e^{-x}\\2e^{2x}&-e^{-x}\end{pmatrix}
-=-3e^x\ne0.
-\]
-Ambas resuelven \(y''-y'-2y=0\).
+\Actividad{79}{tema}
+\begin{frame}{Cómo usar el Wronskiano}
+\begin{enumerate}
+\item Colocar cada función en una columna y sus derivadas sucesivas en las filas.
+\item Calcular el determinante.
+\item Si es no nulo en algún punto, concluir independencia.
+\item Si es nulo, usar el recíproco solo para las \(n\) soluciones de una misma EDO homogénea regular de orden \(n\).
+\item Con \(n\) soluciones independientes de esa EDO, escribir su combinación lineal general.
+\end{enumerate}
+\end{frame}
+
+\Actividad{83}{ejemplo}
+\begin{frame}{Ejemplo: calcular el Wronskiano}
+\textbf{Objetivo.} Determinar si \(e^{2x},e^{-x}\), soluciones de \(y''-y'-2y=0\), forman una base.
 \par\medskip
-El recíproco general es falso: \(f=x^2\), \(g=x|x|\) son \(C^1\), independientes en \((-1,1)\), pero su Wronskiano es cero en todo punto.
+\textbf{Resolución.} \[
+W=\det\begin{pmatrix}e^{2x}&e^{-x}\\2e^{2x}&-e^{-x}\end{pmatrix}
+=-3e^x.
+\]
+No se anula para ningún \(x\).
+\par\medskip
+\textbf{Conclusión.} Forman una base en \(\R\); \(y=C_1e^{2x}+C_2e^{-x}\).
 \end{frame}
 
 \Actividad{87}{ejercicio}
-\begin{frame}{Ejercicio: wronskiano}
-\E{Calcule \(W(e^x,xe^x)\). Verifique que son soluciones de \(y''-2y'+y=0\). ¿Forman una base?}
-\pause
-\Solu{\(W=e^{2x}\), nunca cero. Ambas satisfacen la ecuación por derivación; forman una base. Solución general \(y=(C_1+C_2x)e^x\).}
+\begin{frame}{Ejercicio: Wronskiano}
+\E{Calcule \(W(e^x,xe^x)\). Sabiendo que ambas funciones resuelven \(y''-2y'+y=0\), determine si forman una base y escriba la familia general.}
+\end{frame}
+
+\Actividad{97}{solucion}
+\begin{frame}{Solución del ejercicio: Wronskiano}
+\[
+W=\det\begin{pmatrix}e^x&xe^x\\e^x&(x+1)e^x\end{pmatrix}
+=e^{2x}\ne0.
+\]
+Son independientes. Como la EDO es de orden dos y regular en \(\R\), forman una base.
+\[
+\boxed{y=(C_1+C_2x)e^x,\quad x\in\R.}
+\]
 \end{frame}
 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item ¿Cuándo es válida la dimensión \(n\)?
-\item ¿Por qué un Wronskiano nulo en un punto no basta para funciones arbitrarias?
-\item ¿Qué propiedad permite construir soluciones por combinación lineal?
-\end{itemize}
-\Clave{Existencia y unicidad conectan los datos iniciales con el espacio de soluciones.}
+\item El teorema de existencia y unicidad garantiza una solución para cada vector de datos iniciales.
+\item Las soluciones de la homogénea forman un espacio vectorial de dimensión igual al orden, bajo regularidad.
+\item El Wronskiano permite reconocer una base.
+\end{itemize}\par\medskip ¿Qué hipótesis permiten usar el recíproco del criterio del Wronskiano?
+\end{frame}
+
+\Actividad{110}{tarea}
+\begin{frame}{Ejercicio propuesto: soluciones independientes}
+\EjercicioPropuesto{Para \(y''-4y=0\), calcule el Wronskiano de \(e^{2x}\) y \(e^{-2x}\), y resuelva el PVI con \(y(0)=2,\ y'(0)=0\).}
+\end{frame}
+
+\Actividad{110}{ejemplo}
+\begin{frame}{Ejemplo: limitaciones del Wronskiano}
+\opcional
+\textbf{Objetivo.} Decidir si \(f=x^2,\ g=x|x|\) son independientes en \((-1,1)\).
+\par\medskip
+\textbf{Resolución.} Para \(x>0\), \(g=f\); para \(x<0\), \(g=-f\). Una combinación nula en ambos tramos obliga \(A+B=A-B=0\). Sin embargo, \(W=0\) en todo el intervalo, incluido cero.
+\par\medskip
+\textbf{Conclusión.} Son independientes, aunque \(W\equiv0\). No son dos soluciones de una misma EDO lineal homogénea regular de orden dos en ese intervalo.
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}

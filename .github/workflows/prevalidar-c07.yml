@@ -1,0 +1,31 @@
+name: Precompilar corrección clase 07
+on:
+  push:
+    branches: [revision-c07-definicion]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern
+      - name: Compilar clase 07
+        run: |
+          mkdir -p .build/c07
+          for pass in 1 2; do
+            xelatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory=.build/c07 -jobname=c07 clases/unidad_02/c07/presentacion.tex > ".build/c07/pass-$pass.txt" || { tail -60 ".build/c07/pass-$pass.txt"; exit 1; }
+          done
+          if grep -E 'Overfull|Missing character' .build/c07/c07.log; then exit 1; fi
+          cp .build/c07/c07.pdf material_compilado/presentaciones/c07.pdf
+          echo "Compilado: c07"
+      - name: Guardar PDF validado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones/c07.pdf
+          git commit -m "Precompilar clase 07 [skip ci]"
+          git push origin HEAD:revision-c07-definicion

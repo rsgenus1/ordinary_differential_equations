@@ -13,11 +13,15 @@ Hoy estudiaremos por qué aparecen esas constantes, cómo reconocer familias ind
 
 \Actividad{10}{tema}
 \begin{frame}{EDO lineal de orden superior}
-Recordemos la definición de clase 1:
+Recordemos la definición de la clase 1.
+
+Una EDO de orden \(n\) es \textbf{lineal} si puede escribirse en la forma
 \[
-a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y=g(x).
+a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y=g(x),
 \]
-Si \(a_n(x)\ne0\) en un intervalo \(I\), podemos normalizar dividiendo por \(a_n\).
+donde los coeficientes \(a_j(x)\) y \(g(x)\) dependen solo de \(x\), y \(a_n(x)\) no es idénticamente cero.
+\par\medskip
+Si \(a_n(x)\ne0\) para todo \(x\in I\), podemos normalizar dividiendo por \(a_n(x)\).
 \par\medskip
 Es \textbf{homogénea} si \(g(x)=0\) en \(I\). Es \textbf{no homogénea} si \(g\) no es idénticamente cero.
 \par\medskip
@@ -27,7 +31,7 @@ Queremos saber si los datos iniciales determinan una solución antes de buscar u
 \Actividad{15}{tema}
 \begin{frame}{Existencia y unicidad para el PVI lineal}
 \begin{block}{Teorema}
-Si los coeficientes \(a_j\) y \(g\) son continuos en un intervalo abierto \(I\), y \(a_n(x)\ne0\) en \(I\), dados \(x_0\in I\) y \(b_0,\dots,b_{n-1}\), existe una única solución en \(I\) de la EDO lineal con
+Si \(a_j(x)\), para \(j=0,\dots,n\), y \(g(x)\) son funciones continuas en un intervalo abierto \(I\), y \(a_n(x)\ne0\) para todo \(x\in I\), entonces, dados \(x_0\in I\) y \(b_0,\dots,b_{n-1}\in\R\), existe una única solución en \(I\) de la EDO lineal con
 \[
 y(x_0)=b_0,\ y'(x_0)=b_1,\ \dots,\ y^{(n-1)}(x_0)=b_{n-1}.
 \]
@@ -39,8 +43,8 @@ El intervalo garantizado se obtiene estudiando los coeficientes normalizados; no
 \begin{frame}{Cómo encontrar un intervalo garantizado}
 \begin{enumerate}
 \item Identificar el coeficiente principal \(a_n(x)\) y los datos iniciales.
-\item Localizar los ceros de \(a_n\) y las discontinuidades de los coeficientes.
-\item Elegir la componente abierta que contiene \(x_0\), donde los coeficientes normalizados son continuos y \(a_n\ne0\).
+\item Localizar los ceros de \(a_n(x)\) y las discontinuidades de los coeficientes.
+\item Elegir la componente abierta que contiene \(x_0\), donde los coeficientes normalizados son continuos y \(a_n(x)\ne0\).
 \item Aplicar el teorema; si sus hipótesis fallan, no concluir automáticamente inexistencia.
 \end{enumerate}
 \end{frame}

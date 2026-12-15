@@ -44,4 +44,4 @@ El libro de Zill no se incluye en esta repo pública. Los demás apuntes, taller
 
 ## Identidad visual
 
-Se reutiliza el estilo y logo originales de CSInference (`recursos/estilo-beamer.tex` y `recursos/logo-UA.png`), con portada institucional, tipografía y paleta original. Los alias y bloques propios de EDO se adaptan en `plantillas/beamer/base.tex`.
+Se reutiliza el estilo y logo originales de CSInference (`recursos/estilo-beamer.tex` y `recursos/logo-UA.png`), con portada institucional, tipografía y paleta original, ampliada con ciruela `#78205F` para ecuaciones y gris `black!80` para las soluciones. Los alias y bloques propios de EDO se adaptan en `plantillas/beamer/base.tex`.

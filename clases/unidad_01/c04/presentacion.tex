@@ -8,7 +8,7 @@
 \begin{frame}{Repaso y objetivos}
 En la clase anterior, \(y''=3y'\) se redujo a una ecuación de primer orden. ¿Qué variable falta? ¿Cómo recuperamos \(y\) a partir de \(y'\)?
 \par\medskip
-Hoy resolveremos ecuaciones de segundo orden cuando falta una variable y construiremos modelos de crecimiento y decrecimiento.
+Hoy profundizaremos en la reducción de orden mediante \(u=y'\) cuando no aparece \(y\), y construiremos modelos de crecimiento y decrecimiento.
 \end{frame}
 
 \Actividad{10}{tema}
@@ -37,7 +37,7 @@ Por ello podemos resolver primero una EDO de primer orden para \(u\) y luego rec
 \par\medskip
 \textbf{Resolución.} Hacemos \(u=y'\). Entonces \(u'=2u/x\). La solución \(u=0\) se incluye en la familia obtenida por separación:
 \[
-\ln|u|=2\ln x+C,\qquad u=C_1x^2.
+\ln|u|=2\ln x+C,\qquad u=C_1x^2,\quad C_1\in\R.
 \]
 Integramos \(y'=C_1x^2\).
 \par\medskip
@@ -75,59 +75,50 @@ Como \(y(1)=0\), se obtiene \(C_2=-5/4\).
 \]
 \end{frame}
 
-\Actividad{40}{tema}
-\begin{frame}{Reducir el orden cuando no aparece la variable independiente}
-Consideremos \(y''=F(y,y')\), por ejemplo \(y''=2yy'\). Ahora \(x\) no aparece explícitamente.
+\Actividad{37}{ejemplo}
+\begin{frame}{Ejemplo: reducción a una ecuación lineal}
+\textbf{Objetivo.} Resolver \(y''+y'=2x\) en \(\R\).
 \par\medskip
-En un tramo donde \(y'\ne0\), podemos usar \(y\) como variable local. Si \(u(y)=y'\), la regla de la cadena da
+\textbf{Resolución.} Sustituimos \(u=y'\), pues no aparece \(y\). Obtenemos
 \[
-y''=\frac{\dd u}{\dd y}\frac{\dd y}{\dd x}=u\frac{\dd u}{\dd y}.
+u'+u=2x.
 \]
-Así obtenemos una EDO de primer orden para \(u\) en función de \(y\).
-\end{frame}
-
-\Actividad{44}{tema}
-\begin{frame}{Cómo resolver cuando no aparece la variable independiente}
-\begin{enumerate}
-\item Identificar \(y''=F(y,y')\) y considerar las soluciones constantes \(y=c\) que satisfagan \(F(c,0)=0\).
-\item En un tramo con \(y'\ne0\), sustituir \(u(y)=y'\) y \(y''=u\,\dd u/\dd y\).
-\item Resolver \(u\,\dd u/\dd y=F(y,u)\).
-\item Recuperar \(y(x)\) resolviendo \(y'=u(y)\) por separación si procede.
-\item Imponer datos iniciales y precisar ramas e intervalos. Los puntos donde \(y'=0\) requieren análisis separado.
-\end{enumerate}
-\end{frame}
-
-\Actividad{48}{ejemplo}
-\begin{frame}{Ejemplo: ecuación sin x explícita}
-\textbf{Objetivo.} Resolver \(y''=(y')^2\) con \(y(0)=0,\ y'(0)=1\).
-\par\medskip
-\textbf{Resolución.} En la rama inicial \(u\ne0\), \(u\,\dd u/\dd y=u^2\), así que \(\dd u/\dd y=u\). Por separación, \(u=Ce^y\); el dato \(u(0)=1\) da \(C=1\).
+Aplicamos la fórmula de Leibniz, con \(p(x)=1\) y \(q(x)=2x\):
 \[
-e^{-y}\,\dd y=\dd x,\qquad -e^{-y}=x-1.
+u=e^{-x}\left(\int 2xe^x\,\dd x+C_1\right)
+=2x-2+C_1e^{-x}.
 \]
-\par\medskip
-\textbf{Conclusión.} \(\boxed{y=-\ln(1-x),\ x<1}\). Las soluciones constantes de la EDO no cumplen los datos.
-\end{frame}
-
-\Actividad{55}{ejercicio}
-\begin{frame}{Ejercicio: ausencia de la variable independiente}
-\E{Resuelva \(y''=2yy'\), con \(y(0)=0,\ y'(0)=1\), mediante \(u(y)=y'\).}
-\end{frame}
-
-\Actividad{65}{solucion}
-\begin{frame}{Solución del ejercicio: ausencia de la variable independiente}
-En la rama inicial, \(u\,\dd u/\dd y=2yu\). Dividimos por \(u\ne0\):
+Recuperamos \(y\) integrando \(y'=u\).
 \[
-\frac{\dd u}{\dd y}=2y,\quad u=y^2+C,\quad u(0)=1.
+\boxed{y=x^2-2x-C_1e^{-x}+C_2.}
 \]
-Entonces \(y'=y^2+1\). Separamos e integramos:
-\[
-\arctan y=x+C_2,\qquad C_2=0.
-\]
-La solución es \(\boxed{y=\tan x}\), en \((-\pi/2,\pi/2)\).
+\textbf{Conclusión.} Esta es la familia general en \(\R\).
 \end{frame}
 
-\Actividad{70}{tema}
+\Actividad{42}{ejercicio}
+\begin{frame}{Ejercicio: reducción y ecuación lineal}
+\E{Resuelva \(y''+2y'=4\), con \(y(0)=0\) y \(y'(0)=0\). Use \(u=y'\), resuelva la ecuación para \(u\) y recupere \(y\).}
+\end{frame}
+
+\Actividad{48}{solucion}
+\begin{frame}{Solución del ejercicio: reducción y ecuación lineal}
+Con \(u=y'\), tenemos \(u'+2u=4\).
+Por Leibniz,
+\[
+u=e^{-2x}\left(\int 4e^{2x}\,\dd x+C_1\right)
+=2+C_1e^{-2x}.
+\]
+Como \(u(0)=0\), \(C_1=-2\). Integramos:
+\[
+y=2x+e^{-2x}+C_2.
+\]
+El dato \(y(0)=0\) da \(C_2=-1\).
+\[
+\boxed{y=2x+e^{-2x}-1,\quad x\in\R.}
+\]
+\end{frame}
+
+\Actividad{50}{tema}
 \begin{frame}{Modelar crecimiento y decrecimiento}
 Queremos predecir la cantidad \(P(t)>0\) de una población o sustancia a partir de datos medidos.
 \par\medskip
@@ -142,7 +133,7 @@ Por separación, \(\ln P=kt+C\), y el dato inicial da
 \(k>0\) indica crecimiento; \(k<0\), decrecimiento.
 \end{frame}
 
-\Actividad{74}{tema}
+\Actividad{54}{tema}
 \begin{frame}{Cómo usar el modelo exponencial}
 \begin{enumerate}
 \item Declarar la hipótesis de tasa relativa constante y fijar la unidad de tiempo.
@@ -153,7 +144,33 @@ Por separación, \(\ln P=kt+C\), y el dato inicial da
 \end{enumerate}
 \end{frame}
 
-\Actividad{77}{ejemplo}
+\Actividad{59}{tema}
+\begin{frame}{Comparación gráfica: crecimiento y decrecimiento}
+\centering
+\begin{tikzpicture}[x=1.65cm,y=1.27cm,>=stealth,font=\small]
+  % Escala común, etiquetas fuera de las curvas y guías horizontales discretas.
+  \foreach \y/\lab in {0.5/{0{,}5},1/1,2/2,3/3}{
+    \draw[black!10] (0,\y)--(4,\y);
+    \draw[GrisGuia] (-.07,\y)--(0,\y) node[left=3pt,text=Tinta] {\(\lab\)};
+  }
+  \draw[eje,->] (0,0)--(4.38,0) node[below right,text=Tinta] {\(t\)};
+  \draw[eje,->] (0,0)--(0,3.2) node[above,text=Tinta] {\(P(t)/P_0\)};
+  \foreach \x in {0,1,2,3,4}{
+    \draw[GrisGuia] (\x,0)--(\x,-.065) node[below=3pt,text=Tinta] {\(\x\)};
+  }
+  \draw[Acento,line width=1.15pt,domain=0:4,samples=90] plot (\x,{exp(0.25*\x)});
+  \draw[AzulDato,line width=1.15pt,dashed,domain=0:4,samples=90] plot (\x,{exp(-0.25*\x)});
+  \fill[Tinta] (0,1) circle (1.7pt);
+  \fill[Acento] (4,{exp(1)}) circle (1.6pt);
+  \fill[AzulDato] (4,{exp(-1)}) circle (1.6pt);
+  \node[anchor=west,align=left,text=Acento] at (4.16,{exp(1)}) {Crecimiento\\[-1pt]\(\ e^{t/4}\)};
+  \node[anchor=west,align=left,text=AzulDato] at (4.16,{exp(-1)}) {Decrecimiento\\[-1pt]\(\ e^{-t/4}\)};
+\end{tikzpicture}
+\par\smallskip
+Ambas curvas parten de \(P(0)/P_0=1\). Las tasas relativas son \(k=1/4\) y \(k=-1/4\).
+\end{frame}
+
+\Actividad{64}{ejemplo}
 \begin{frame}{Ejemplo: predicción de una población}
 \textbf{Objetivo.} Una población de 800 unidades llega a 1000 en 4 h. Estimar \(P(8)\) con tasa relativa constante.
 \par\medskip
@@ -166,20 +183,57 @@ P(8)=800(5/4)^2.
 \textbf{Conclusión.} Se predicen \(\boxed{1250}\) unidades a las 8 h, si el modelo sigue siendo válido.
 \end{frame}
 
-\Actividad{82}{tema}
-\begin{frame}{Comparación gráfica}
-\centering
-\begin{tikzpicture}[x=1.25cm,y=1.0cm]
-\draw[->] (0,0)--(4.4,0) node[right] {\(t\)};
-\draw[->] (0,0)--(0,3.2) node[above] {\(P/P_0\)};
-\draw[teal,thick,domain=0:4,samples=50] plot(\x,{exp(0.25*\x)});
-\draw[navy,thick,domain=0:4,samples=50] plot(\x,{exp(-0.25*\x)});
-\node[teal,anchor=west] at (2.5,2.0) {crecimiento};
-\node[navy,anchor=west] at (2.5,0.65) {decrecimiento};
-\node[left] at (0,1) {1};
-\end{tikzpicture}
-\par
-Ambos comparten el valor inicial; sus tasas relativas tienen signos opuestos.
+\Actividad{68}{ejercicio}
+\begin{frame}{Ejercicio: crecimiento exponencial}
+\E{Una población de 500 unidades alcanza 750 unidades a las 2 horas. Si la tasa relativa es constante, determine la tasa \(k\), prediga la cantidad a las 6 horas y calcule el tiempo de duplicación.}
+\end{frame}
+
+\Actividad{75}{solucion}
+\begin{frame}{Solución del ejercicio: crecimiento exponencial}
+A partir de \(750=500e^{2k}\), obtenemos
+\[
+k=\tfrac12\ln(3/2)\ {\rm h}^{-1}.
+\]
+El modelo es \(P(t)=500(3/2)^{t/2}\), luego
+\[
+P(6)=500(3/2)^3=1687.5.
+\]
+El tiempo de duplicación satisface \(e^{kT}=2\):
+\[
+\boxed{T=\frac{2\ln 2}{\ln(3/2)}\approx3.42\ {\rm h}.}
+\]
+La predicción de 1687.5 unidades es un valor del modelo continuo, no un conteo exacto.
+\end{frame}
+
+\Actividad{78}{tema}
+\begin{frame}{Decrecimiento exponencial y vida media}
+En una desintegración con tasa relativa constante, \(k<0\). Si \(M(0)=M_0>0\), entonces
+\[
+M(t)=M_0e^{kt}.
+\]
+La vida media \(T_{1/2}\) es el tiempo necesario para reducir la cantidad a la mitad:
+\[
+M(T_{1/2})=\frac{M_0}{2}
+\quad\Longrightarrow\quad
+\boxed{T_{1/2}=-\frac{\ln2}{k}.}
+\]
+Después de \(n\) vidas medias, queda \(M_0/2^n\).
+\end{frame}
+
+\Actividad{82}{ejemplo}
+\begin{frame}{Ejemplo: interpretar una vida media}
+\textbf{Objetivo.} Una muestra de 120 mg tiene vida media de 6 h. Determine su masa a las 18 h bajo decrecimiento exponencial.
+\par\medskip
+\textbf{Resolución.} Como \(e^{6k}=1/2\), tenemos
+\[
+k=-\frac{\ln2}{6}\ {\rm h}^{-1},\qquad
+M(t)=120\,2^{-t/6}.
+\]
+A las 18 horas han transcurrido tres vidas medias.
+\[
+M(18)=120(1/2)^3.
+\]
+\textbf{Conclusión.} Quedan \(\boxed{15\ {\rm mg}}\) si se mantiene la tasa relativa constante.
 \end{frame}
 
 \Actividad{87}{ejercicio}
@@ -205,14 +259,14 @@ Queda el \(51.2\%\) de la masa inicial a los 9 días.
 \begin{frame}{Cierre}
 \begin{itemize}
 \item Si falta la variable dependiente, sustituir \(u(x)=y'\).
-\item Si falta la variable independiente, sustituir \(u(y)=y'\) en ramas monótonas.
+\item La ecuación para \(u\) puede ser separable o lineal; recuperamos \(y\) por integración.
 \item En un modelo exponencial, distinguir los datos, la hipótesis y la predicción.
 \end{itemize}\par\medskip ¿Cuándo deja de ser razonable una tasa relativa constante?
 \end{frame}
 
 \Actividad{110}{tarea}
 \begin{frame}{Ejercicio propuesto: reducción y modelación}
-\EjercicioPropuesto{Resuelva \(y''=4y'\) y \(y''=3yy'\) con \(y(0)=0,\ y'(0)=1\) en el segundo caso. Una cantidad se duplica en 5 horas: determine su tasa relativa.}
+\EjercicioPropuesto{Resuelva \(y''=4y'\) y el PVI \(y''-y'=2,\ y(0)=1,\ y'(0)=0\). Una cantidad se duplica en 5 horas: determine su tasa relativa y el factor de crecimiento en 15 horas.}
 \end{frame}
 
 \Actividad{110}{ejemplo}

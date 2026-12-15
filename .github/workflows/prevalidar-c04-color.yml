@@ -1,0 +1,39 @@
+name: Precompilar clase 04 y paleta matemática
+on:
+  push:
+    branches: [revision-c04-color-matematico]
+concurrency:
+  group: revision-c04-color
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern poppler-utils
+      - name: Compilar y revisar 12 presentaciones
+        run: |
+          bash scripts/compilar.sh
+          if grep -E 'Overfull|Missing character' .build/c*/c*.log; then exit 1; fi
+          for f in material_compilado/presentaciones/*.pdf; do echo "$f"; pdfinfo "$f" | grep Pages; done
+          pdftoppm -r 120 -png material_compilado/presentaciones/c04.pdf .build/c04/revision
+      - name: Conservar PDF y muestras
+        uses: actions/upload-artifact@v4
+        with:
+          name: revision-clase04-paleta
+          path: |
+            material_compilado/presentaciones/*.pdf
+            .build/c04/revision*.png
+            .build/c*/c*.log
+      - name: Publicar PDF precompilados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones
+          git commit -m "Precompilar 12 presentaciones con paleta matemática [skip ci]"
+          git push origin HEAD:revision-c04-color-matematico

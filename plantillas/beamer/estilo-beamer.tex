@@ -18,6 +18,11 @@
 }
 \definecolor{Tinta}{HTML}{303135}
 \definecolor{Acento}{HTML}{AC2028}
+% Ciruela oscuro: cercano a #760869, menos saturado para convivir con el rojo y el azul.
+\definecolor{TintaMatematica}{HTML}{78205F}
+\setbeamercolor{math text}{fg=TintaMatematica}
+\setbeamercolor{math text inlined}{parent=math text}
+\setbeamercolor{math text displayed}{parent=math text}
 \setbeamercolor{normal text}{fg=Tinta,bg=white}
 \setbeamercolor{structure}{fg=Acento}
 \setbeamercolor{frametitle}{fg=Tinta}
@@ -35,6 +40,7 @@
 \newcommand{\MinutoClase}[1]{\renewcommand{\MinutoActual}{#1}}
 \newcommand{\TipoFrame}[1]{%
   \setbeamercolor{normal text}{fg=Tinta,bg=white}%
+  \setbeamercolor{math text}{fg=TintaMatematica}%
   \setbeamercolor{structure}{fg=Acento}%
   \setbeamercolor{frametitle}{fg=Tinta}%
   \setbeamerfont{frametitle}{size=\Large,series=\bfseries}%
@@ -54,6 +60,7 @@
     \setbeamerfont{frametitle}{size=\large,series=\bfseries}%
     \setbeamercolor{frametitle}{fg=GrisSolucion}%
     \setbeamercolor{normal text}{fg=GrisSolucion,bg=white}%
+    \setbeamercolor{math text}{fg=GrisSolucion}%
     \setbeamercolor{structure}{fg=GrisSolucion}%
     \renewcommand{\ColorLineaFrame}{GrisSolucion!50}%
   }{}%

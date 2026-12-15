@@ -44,3 +44,5 @@
 
 - Paleta matemática Beamer: `TintaMatematica` = `#78205F` (ciruela cercano a `#760869`), para matemática en línea y centrada, incluyendo ecuaciones en bloques. Las soluciones de ejercicios, también sus ecuaciones, conservan `black!80` mediante `\Actividad{...}{solucion}` y `\Solu`. No cambiar el color general del texto. Las gráficas usan ejes legibles, escalas y unidades cuando correspondan, líneas distinguibles y etiquetas sin superposición; revisar visualmente tras compilar.
 - Clase 04: limitar reducción de orden al caso en que no aparece la variable dependiente, con `u(x)=y'`. Excluir el caso de ausencia de la variable independiente de todo material evaluable. Repartir el tiempo liberado entre práctica de reducción y crecimiento/decrecimiento exponencial.
+
+- Tipografía Beamer aprobada: Latin Modern Sans para texto, STIX Two Math para modo matemático, mediante `unicode-math` y `professionalfonts` con XeLaTeX. Mantener ciruela #78205F y soluciones black!80. Incluir STIX Two Math en las dependencias de compilación. Las clases 01–04 mantienen su aprobación de contenido tras este cambio exclusivamente visual.

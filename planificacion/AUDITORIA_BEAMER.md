@@ -36,7 +36,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -68,7 +68,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -99,7 +99,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -130,7 +130,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -162,7 +162,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -195,7 +195,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -227,7 +227,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -259,7 +259,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -291,7 +291,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -323,7 +323,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -355,7 +355,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 
@@ -387,7 +387,7 @@
 - [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
 - [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
 - [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
+- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
 
 ### Revisión matemática específica
 

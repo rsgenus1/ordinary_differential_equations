@@ -290,65 +290,70 @@ Los ejercicios propuestos son para casa. Los contenidos complementarios pueden o
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | Motivación y definición de la transformada de Laplace |
-| 15 | Cuándo existe la transformada |
-| 20 | Cómo calcular una transformada desde la definición |
-| 24 | Ejemplo: calcular una transformada exponencial |
-| 29 | Linealidad |
-| 32 | Ejercicio: linealidad |
-| 38 | Solución del ejercicio: linealidad |
-| 40 | Transformadas de potencias |
-| 45 | Transformadas de seno y coseno |
-| 50 | Tabla mínima de trabajo |
-| 54 | Ejemplo: usar la tabla y la linealidad |
-| 59 | Ejercicio: potencias y funciones trigonométricas |
-| 67 | Solución del ejercicio: potencias y funciones trigonométricas |
-| 70 | Derivada de la transformada |
-| 74 | Ejemplo: multiplicación por t |
-| 79 | Transformada de una derivada |
-| 85 | Ejemplo: transformar una expresión diferencial |
-| 90 | Ejercicio: distinguir las dos derivaciones |
-| 98 | Solución del ejercicio: distinguir las dos derivaciones |
-| 100 | Cierre |
-| 110 | Ejercicio propuesto: transformadas y derivadas |
-| 110 | Un caso sin transformada |
+| 5 | Motivación y definición de la transformada de Laplace |
+| 9 | Cuándo existe la transformada |
+| 13 | Cómo calcular una transformada desde la definición |
+| 16 | Ejemplo: calcular una transformada exponencial |
+| 20 | Linealidad |
+| 23 | Transformadas de potencias |
+| 26 | Transformadas de seno y coseno |
+| 29 | Tabla mínima de trabajo |
+| 32 | Ejemplo: usar la tabla y la linealidad |
+| 35 | Ejercicio: potencias y funciones trigonométricas |
+| 42 | Solución del ejercicio: potencias y funciones trigonométricas |
+| 44 | Derivada de la transformada |
+| 48 | Ejemplo: multiplicación por t |
+| 51 | Transformada de una derivada |
+| 55 | Ejemplo: transformar una expresión diferencial |
+| 58 | Ejercicio: distinguir las dos derivaciones |
+| 64 | Solución del ejercicio: distinguir las dos derivaciones |
+| 66 | Motivación: recuperar la función original |
+| 69 | Cómo calcular una transformada inversa |
+| 71 | Ejemplo: reconocer formas elementales |
+| 74 | Fracciones parciales: motivación y procedimiento |
+| 78 | Ejemplo: factores lineales distintos |
+| 81 | Ejemplo: factores repetidos |
+| 84 | Motivación: resolver un PVI por Laplace |
+| 87 | Cómo resolver un PVI por Laplace |
+| 90 | Ejemplo: ecuación de segundo orden |
+| 93 | Ejercicio: resolver un PVI por Laplace |
+| 100 | Solución del ejercicio: resolver un PVI por Laplace |
+| 103 | Cierre |
+| 110 | Ejercicio propuesto: transformadas y PVI |
 | 110 | Referencia |
 
-Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
-
-Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
+Distribución: 0–44 definición, cálculo y tabla; 44–66 derivadas; 66–84 inversa y fracciones parciales; 84–103 PVI; 103–110 cierre; 110–120 reserva. Práctica adicional en casa.
 
 ## Clase 14
 
 | Minuto de inicio | Actividad |
 |---:|---|
-| 0 | Control 3 (instrumento independiente, no aparece en Beamer) |
+| 0 | Control 3 (instrumento independiente) |
 | 30 | Portada |
 | 30 | Repaso y objetivos |
-| 35 | Motivación: recuperar la función original |
-| 39 | Cómo calcular una transformada inversa |
-| 42 | Ejemplo: reconocer formas elementales |
-| 46 | Ejercicio: transformada inversa |
-| 53 | Solución del ejercicio: transformada inversa |
-| 55 | Motivación: fracciones parciales |
-| 58 | Cómo invertir una función racional propia |
-| 62 | Ejemplo: factores lineales distintos |
-| 66 | Ejemplo: factores repetidos |
-| 70 | Ejercicio: fracciones parciales |
-| 78 | Solución del ejercicio: fracciones parciales |
-| 80 | Motivación: resolver un PVI por Laplace |
-| 83 | Cómo resolver un PVI por Laplace |
-| 86 | Ejemplo: ecuación de segundo orden |
-| 91 | Ejercicio: resolver un PVI por Laplace |
-| 98 | Solución del ejercicio: resolver un PVI por Laplace |
-| 100 | Cierre |
-| 110 | Ejercicio propuesto: inversa y PVI |
-| 110 | Primer teorema de traslación |
+| 34 | Primer teorema de traslación: motivación |
+| 38 | Ejemplo: traslación en s |
+| 41 | Heaviside: encender una entrada |
+| 45 | Segundo teorema de traslación |
+| 48 | Cómo invertir una transformada con retardo |
+| 51 | Ejemplo: traslación en t |
+| 54 | Ejercicio: escalones y traslaciones |
+| 61 | Solución del ejercicio: escalones y traslaciones |
+| 64 | Motivación y definición de convolución |
+| 68 | Cómo invertir un producto mediante convolución |
+| 71 | Ejemplo: producto de transformadas |
+| 74 | Ejercicio: convolución |
+| 81 | Solución del ejercicio: convolución |
+| 84 | Motivación: una entrada impulsiva |
+| 88 | Cómo resolver PVI con entradas escalón o impulso |
+| 91 | Ejemplo: impulso en segundo orden |
+| 95 | Ejercicio: impulsos |
+| 102 | Solución del ejercicio: impulsos |
+| 105 | Cierre |
+| 110 | Ejercicio propuesto: traslaciones y convolución |
 | 110 | Referencia |
 
-Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.
-
-Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
+Distribución: 0–30 control; 30–64 traslaciones y escalones; 64–84 convolución; 84–105 delta e impulsos; 105–110 cierre; 110–120 reserva.
 
 ## Clase 15
 
@@ -356,63 +361,32 @@ Los ejercicios propuestos son para casa. Los contenidos complementarios pueden o
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | Motivación: resolver mediante series |
-| 14 | Centro, radio e intervalo de convergencia |
-| 18 | Cómo determinar el intervalo de convergencia |
-| 22 | Ejemplo: cálculo del radio y los extremos |
-| 26 | Gráfico: distinguir radio e intervalo |
-| 29 | Ejercicio: centro y convergencia |
-| 38 | Solución del ejercicio: centro y convergencia |
-| 40 | Derivación de series de potencias |
-| 44 | Cómo alinear las potencias |
-| 48 | Ejemplo: reindexar una derivada |
+| 4 | Ejemplo: PVI con una entrada que se activa y desactiva |
+| 9 | Ejemplo: recuperar e interpretar la respuesta |
+| 15 | Ejercicio: aplicación integradora de Laplace |
+| 24 | Solución del ejercicio: aplicación integradora de Laplace |
+| 30 | Motivación: resolver mediante series |
+| 33 | Centro, radio e intervalo de convergencia |
+| 36 | Cómo determinar el intervalo de convergencia |
+| 39 | Ejemplo: cálculo del radio y los extremos |
+| 42 | Gráfico: distinguir radio e intervalo |
+| 45 | Derivación de series de potencias |
+| 48 | Cómo alinear las potencias |
+| 51 | Ejemplo: reindexar una derivada |
 | 54 | Ejercicio: derivación e índices |
-| 63 | Solución del ejercicio: derivación e índices |
-| 65 | Puntos ordinarios y soluciones analíticas |
-| 68 | Cómo resolver una EDO por series |
-| 72 | Ejemplo: obtener la recurrencia |
+| 59 | Solución del ejercicio: derivación e índices |
+| 62 | Puntos ordinarios y soluciones analíticas |
+| 66 | Cómo resolver una EDO por series |
+| 71 | Ejemplo: obtener la recurrencia |
 | 77 | Ejemplo: calcular coeficientes |
-| 82 | Ejercicio: resolución mediante series |
-| 94 | Solución del ejercicio: resolución mediante series |
+| 85 | Ejercicio: resolución mediante series |
+| 97 | Solución del ejercicio: resolución mediante series |
 | 100 | Cierre |
 | 110 | Ejercicio propuesto: series de potencias |
-| 110 | Centro distinto de cero |
 | 110 | Referencia |
 
-Minutos previstos: 10 + 30 + 25 + 35 + 10 + 10. El último bloque es reserva de seguridad.
+Distribución: 0–30 aplicación integradora de Laplace; 30–45 convergencia; 45–62 derivación e índices; 62–85 recurrencia y ejemplo; 85–100 ejercicio y solución; 100–110 cierre; 110–120 reserva. Práctica de extremos adicional en casa.
 
-Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
+## Semana 16
 
-## Clase 16
-
-| Minuto de inicio | Actividad |
-|---:|---|
-| 0 | Portada |
-| 0 | Repaso y objetivos |
-| 10 | Primer teorema de traslación: motivación |
-| 13 | Ejemplo: traslación en s |
-| 16 | Heaviside: encender una entrada |
-| 20 | Segundo teorema de traslación |
-| 23 | Cómo invertir una transformada con retardo |
-| 26 | Ejemplo: traslación en t |
-| 30 | Ejercicio: escalones y traslaciones |
-| 38 | Solución del ejercicio: escalones y traslaciones |
-| 40 | Motivación y definición de convolución |
-| 45 | Cómo invertir un producto mediante convolución |
-| 49 | Ejemplo: producto de transformadas |
-| 55 | Ejercicio: convolución |
-| 67 | Solución del ejercicio: convolución |
-| 70 | Motivación: una entrada impulsiva |
-| 74 | Cómo resolver PVI con entradas escalón o impulso |
-| 78 | Ejemplo: ecuación con una entrada escalón |
-| 84 | Ejemplo: impulso en segundo orden |
-| 90 | Ejercicio: impulsos |
-| 98 | Solución del ejercicio: impulsos |
-| 100 | Cierre |
-| 110 | Ejercicio propuesto: propiedades de Laplace |
-| 110 | Puesta al día: series de potencias |
-| 110 | Referencia |
-
-Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
-
-Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
+Taller grupal de preparación ER3, sin contenidos nuevos. Semana 17: ER3.

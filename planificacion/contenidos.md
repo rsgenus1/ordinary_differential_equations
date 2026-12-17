@@ -19,15 +19,15 @@
 | 10 | Variación de parámetros y resorte | Teoría |
 | 11 | Taller grupal | Taller |
 | 12 | Evaluación regular | Prueba |
-| 13 | Transformada de Laplace | Teoría |
-| 14 | Inversa y PVI | Teoría + control |
-| 15 | Series y recurrencias | Teoría |
-| 16 | Puesta al día de Laplace | Teoría |
-| 17 | Taller grupal | Taller |
-| 18 | Evaluación regular | Prueba |
+| 13 | Transformada de Laplace, propiedades, inversa, fracciones parciales y PVI | Teoría |
+| 14 | Traslaciones, Heaviside, convolución y delta de Dirac | Teoría + control |
+| 15 | Aplicaciones integradoras de Laplace (30 min); series de potencias y recurrencias | Teoría |
+| 16 | Taller grupal | Taller |
+| 17 | Evaluación regular 3 | Prueba |
+| 18 | Sin contenido nuevo de ER3; según calendario institucional | Reserva |
 
 ## Diferencias explícitas con el syllabus
 
-Control 3 movido de sesión 15 a 14; Taller 3 movido de 16 a 17. La clase 16 se dedica a puesta al día y propiedades de Laplace. Frobenius, clasificación de puntos singulares regulares/irregulares y EDP no se incorporan como contenidos obligatorios por no estar en la planificación docente proporcionada. No se consideran evaluables hasta decisión docente. La bibliografía adjunta es Zill 12 métrica, mientras el syllabus cita la 10.ª edición.
+Control 3 en sesión 14 (30 min). Por decisión docente, la ER3 dispone de tres clases teóricas (13–15), taller en 16 y evaluación en 17. La semana 18 no añade contenidos de ER3; examen de repetición en semana 19 según el cronograma acordado. Se mantienen los contenidos de Laplace y series en puntos ordinarios, con 110 minutos planificados por sesión incluida la evaluación parcial y 10 de reserva. Frobenius, clasificación de puntos singulares regulares/irregulares y EDP no se incorporan como contenidos obligatorios por no estar en la planificación docente proporcionada. No se consideran evaluables hasta decisión docente. La bibliografía adjunta es Zill 12 métrica, mientras el syllabus cita la 10.ª edición.
 
 Decisión docente (clase 04): se retira la reducción de orden mediante u(y)=y' cuando no aparece explícitamente la variable independiente. No incorporarla en ejercicios, apuntes, talleres ni evaluaciones. Se dedica el tiempo liberado a consolidar u(x)=y' y a la modelación exponencial.

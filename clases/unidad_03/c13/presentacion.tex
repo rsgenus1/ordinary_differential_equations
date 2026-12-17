@@ -1,5 +1,5 @@
 \input{plantillas/beamer/base.tex}
-\title[Clase 13]{Clase 13: Transformada de Laplace}
+\title[Clase 13]{Clase 13: Transformada de Laplace, inversa y PVI}
 \begin{document}
 \Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
@@ -8,10 +8,10 @@
 \begin{frame}{Repaso y objetivos}
 Calcule \(\int_0^b e^{-st}\,\dd t\) para \(s>0\) y tome el límite cuando \(b\to\infty\).
 \par\medskip
-Hoy aprenderemos a transformar funciones de \(t\) en funciones de \(s\), calcular transformadas y preparar un método algebraico para resolver PVI.
+Recordemos cómo se resuelve \(y''+y=0\) con datos iniciales. Hoy buscaremos un método que incorpore esos datos directamente en una ecuación algebraica.
 \end{frame}
 
-\Actividad{10}{tema}
+\Actividad{5}{tema}
 \begin{frame}{Motivación y definición de la transformada de Laplace}
 En la unidad anterior resolvimos EDO usando derivadas y polinomios característicos. Buscamos otra herramienta que convierta las derivadas en expresiones algebraicas e incorpore los datos iniciales.
 \par\medskip
@@ -22,7 +22,7 @@ Para \(f:[0,\infty)\to\R\) localmente integrable, definimos
 para los valores de \(s\) donde la integral impropia converge. La nueva función depende de \(s\), no de \(t\).
 \end{frame}
 
-\Actividad{15}{tema}
+\Actividad{9}{tema}
 \begin{frame}{Cuándo existe la transformada}
 \begin{block}{Teorema}
 Si \(f\) es continua a trozos en cada intervalo compacto de \([0,\infty)\) y de orden exponencial, es decir, existen \(M>0,c,T\) tales que
@@ -37,7 +37,7 @@ La estimación en la cola es
 Las condiciones son suficientes, no necesarias.
 \end{frame}
 
-\Actividad{20}{tema}
+\Actividad{13}{tema}
 \begin{frame}{Cómo calcular una transformada desde la definición}
 \begin{enumerate}
 \item Identificar \(f(t)\) y escribir \(\int_0^\infty e^{-st}f(t)\,\dd t\).
@@ -47,7 +47,7 @@ Las condiciones son suficientes, no necesarias.
 \end{enumerate}
 \end{frame}
 
-\Actividad{24}{ejemplo}
+\Actividad{16}{ejemplo}
 \begin{frame}{Ejemplo: calcular una transformada exponencial}
 \textbf{Objetivo.} Encontrar \(\Lap\{e^{at}\}\) a partir de la definición.
 \par\medskip
@@ -61,7 +61,7 @@ El límite es finito si \(s>a\); para \(s=a\) la integral es \(b\), y para \(s<a
 \textbf{Conclusión.} \(\boxed{F(s)=1/(s-a),\ s>a}\). Con \(a=0\), resulta \(\Lap\{1\}=1/s\).
 \end{frame}
 
-\Actividad{29}{tema}
+\Actividad{20}{tema}
 \begin{frame}{Linealidad}
 Para evitar repetir integraciones, podemos aprovechar las transformadas ya conocidas. Si \(F=\Lap\{f\}\) y \(G=\Lap\{g\}\) existen en un valor de \(s\),
 \[
@@ -72,20 +72,7 @@ Esto se deduce de la linealidad de la integral y del límite.
 Para calcular una combinación, transformar cada término por separado y trabajar en una región común de convergencia.
 \end{frame}
 
-\Actividad{32}{ejercicio}
-\begin{frame}{Ejercicio: linealidad}
-\E{Calcule \(\Lap\{3e^{2t}-2\}\) e indique una región de convergencia.}
-\end{frame}
-
-\Actividad{38}{solucion}
-\begin{frame}{Solución del ejercicio: linealidad}
-Usamos \(\Lap\{e^{2t}\}=1/(s-2)\), para \(s>2\), y \(\Lap\{1\}=1/s\), para \(s>0\).
-\[
-\boxed{\Lap\{3e^{2t}-2\}=\frac3{s-2}-\frac2s,\qquad s>2.}
-\]
-\end{frame}
-
-\Actividad{40}{tema}
+\Actividad{23}{tema}
 \begin{frame}{Transformadas de potencias}
 Queremos calcular \(\Lap\{t^n\}\) sin integrar desde cero cada vez. Para \(s>0\), por partes,
 \[
@@ -97,7 +84,7 @@ Como \(I_0=1/s\), resulta
 \]
 \end{frame}
 
-\Actividad{45}{tema}
+\Actividad{26}{tema}
 \begin{frame}{Transformadas de seno y coseno}
 Por integración directa o usando \(e^{ibt}=\cos bt+i\sin bt\),
 \[
@@ -111,7 +98,7 @@ Separar partes real e imaginaria:
 \]
 \end{frame}
 
-\Actividad{50}{tema}
+\Actividad{29}{tema}
 \begin{frame}{Tabla mínima de trabajo}
 \[
 \begin{array}{c|c|c}
@@ -126,7 +113,7 @@ e^{at}&1/(s-a)&s>a\\
 No es una tabla para memorizar sin comprender: cada entrada se obtiene de la integral.
 \end{frame}
 
-\Actividad{54}{ejemplo}
+\Actividad{32}{ejemplo}
 \begin{frame}{Ejemplo: usar la tabla y la linealidad}
 \textbf{Objetivo.} Calcular \(\Lap\{t^2+3\cos(2t)\}\).
 \par\medskip
@@ -138,12 +125,12 @@ No es una tabla para memorizar sin comprender: cada entrada se obtiene de la int
 \textbf{Conclusión.} \(\boxed{F(s)=2/s^3+3s/(s^2+4),\ s>0}\).
 \end{frame}
 
-\Actividad{59}{ejercicio}
+\Actividad{35}{ejercicio}
 \begin{frame}{Ejercicio: potencias y funciones trigonométricas}
 \E{Halle la transformada de \(2t^3-4\sin(2t)+e^{-t}\) para \(s>0\).}
 \end{frame}
 
-\Actividad{67}{solucion}
+\Actividad{42}{solucion}
 \begin{frame}{Solución del ejercicio: potencias y funciones trigonométricas}
 Identificamos \(n=3,\ b=2,\ a=-1\) en la tabla y aplicamos linealidad:
 \[
@@ -151,7 +138,7 @@ Identificamos \(n=3,\ b=2,\ a=-1\) en la tabla y aplicamos linealidad:
 \]
 \end{frame}
 
-\Actividad{70}{tema}
+\Actividad{44}{tema}
 \begin{frame}{Derivada de la transformada}
 Queremos calcular transformadas de productos como \(t\sin3t\), usando una transformada conocida. Bajo las hipótesis de continuidad a trozos y orden exponencial \(c\),
 \[
@@ -164,7 +151,7 @@ La derivación bajo el signo integral da
 Para aplicarla, hallar primero \(F(s)\), derivar \(n\) veces respecto de \(s\) y multiplicar por \((-1)^n\).
 \end{frame}
 
-\Actividad{74}{ejemplo}
+\Actividad{48}{ejemplo}
 \begin{frame}{Ejemplo: multiplicación por t}
 \textbf{Objetivo.} Calcular \(\Lap\{t\sin3t\}\).
 \par\medskip
@@ -177,7 +164,7 @@ Para aplicarla, hallar primero \(F(s)\), derivar \(n\) veces respecto de \(s\) y
 \textbf{Conclusión.} \(\boxed{\Lap\{t\sin3t\}=6s/(s^2+9)^2,\ s>0}\).
 \end{frame}
 
-\Actividad{79}{tema}
+\Actividad{51}{tema}
 \begin{frame}{Transformada de una derivada}
 Ahora queremos transformar la derivada de la función original, no derivar su transformada.
 \par\medskip
@@ -193,7 +180,7 @@ Con regularidad análoga de las derivadas,
 \(\Lap\{f''\}=s^2F-sf(0)-f'(0)\).
 \end{frame}
 
-\Actividad{85}{ejemplo}
+\Actividad{55}{ejemplo}
 \begin{frame}{Ejemplo: transformar una expresión diferencial}
 \textbf{Objetivo.} Expresar \(\Lap\{y''+y\}\) si \(y(0)=2,\ y'(0)=3\).
 \par\medskip
@@ -205,12 +192,12 @@ Con regularidad análoga de las derivadas,
 \textbf{Conclusión.} \(\boxed{(s^2+1)Y-2s-3}\). Los datos iniciales ya están incorporados.
 \end{frame}
 
-\Actividad{90}{ejercicio}
+\Actividad{58}{ejercicio}
 \begin{frame}{Ejercicio: distinguir las dos derivaciones}
 \E{Calcule \(\Lap\{t\cos2t\}\). Si \(y(0)=3,\ y'(0)=-1\), exprese \(\Lap\{y''+2y'\}\) en términos de \(Y(s)\).}
 \end{frame}
 
-\Actividad{98}{solucion}
+\Actividad{64}{solucion}
 \begin{frame}{Solución del ejercicio: distinguir las dos derivaciones}
 Primero, \(-\frac{\dd}{\dd s}\frac{s}{s^2+4}=\frac{s^2-4}{(s^2+4)^2}\).
 \par\medskip
@@ -223,29 +210,155 @@ Para la segunda expresión, aplicamos las reglas de las derivadas de \(y\):
 \]
 \end{frame}
 
-\Actividad{100}{tema}
+\Actividad{66}{tema}
+\begin{frame}{Motivación: recuperar la función original}
+En la clase anterior vimos que transformar una EDO permite pasar de derivadas a expresiones algebraicas. Si llegamos, por ejemplo, a
+\[
+Y(s)=\frac{3}{s^2+9},
+\]
+todavía necesitamos hallar \(y(t)\).
+\par\medskip
+Si \(F=\Lap\{f\}\), escribimos \(f=\Lap^{-1}\{F\}\). En la clase de funciones continuas de orden exponencial, la inversa es única. Para funciones continuas a trozos, la igualdad vale en los puntos de continuidad.
+\[
+\Lap^{-1}\{\alpha F+\beta G\}=\alpha f+\beta g.
+\]
+\end{frame}
+
+\Actividad{69}{tema}
+\begin{frame}{Cómo calcular una transformada inversa}
+\begin{enumerate}
+\item Separar sumas y constantes mediante linealidad.
+\item Comparar cada término con una transformada conocida.
+\item Ajustar numeradores y denominadores; por ejemplo, \(1/s^{n+1}\) corresponde a \(t^n/n!\).
+\item Reescribir \(F(s)\) cuando no aparezca directamente en la tabla.
+\item Concluir con la función de \(t\), para \(t\ge0\).
+\end{enumerate}
+\end{frame}
+
+\Actividad{71}{ejemplo}
+\begin{frame}{Ejemplo: reconocer formas elementales}
+\textbf{Objetivo.} Encontrar la inversa de \(4/s^3+3s/(s^2+9)\).
+\par\medskip
+\textbf{Resolución.} Identificamos \(\Lap\{t^2\}=2/s^3\) y \(\Lap\{\cos3t\}=s/(s^2+9)\).
+\[
+\Lap^{-1}\left\{\frac{4}{s^3}+\frac{3s}{s^2+9}\right\}
+=2t^2+3\cos3t.
+\]
+\par\medskip
+\textbf{Conclusión.} \(\boxed{f(t)=2t^2+3\cos3t,\ t\ge0.}\)
+\end{frame}
+
+\Actividad{74}{tema}
+\begin{frame}{Fracciones parciales: motivación y procedimiento}
+Para invertir \(\frac{2s+1}{(s+1)(s+2)}\) necesitamos expresiones de la tabla.
+\begin{enumerate}
+\item Factorizar el denominador de la fracción propia.
+\item Para \((s+a)^m\), incluir \(A_j/(s+a)^j\), \(j=1,\dots,m\). Para cada potencia de un cuadrático irreducible, usar un numerador lineal.
+\item Eliminar denominadores, igualar coeficientes y resolver.
+\item Completar cuadrados y ajustar numeradores cuando sea necesario; invertir término a término.
+\end{enumerate}
+\end{frame}
+
+\Actividad{78}{ejemplo}
+\begin{frame}{Ejemplo: factores lineales distintos}
+\textbf{Objetivo.} Invertir \(F(s)=(2s+1)/[(s+1)(s+2)]\).
+\par\medskip
+\textbf{Resolución.} Escribimos \(F=A/(s+1)+B/(s+2)\). Al eliminar denominadores,
+\[
+2s+1=A(s+2)+B(s+1).
+\]
+De \(A+B=2,\ 2A+B=1\), resulta \(A=-1,\ B=3\).
+\par\medskip
+\textbf{Conclusión.} \(\boxed{f(t)=-e^{-t}+3e^{-2t}}\).
+\end{frame}
+
+\Actividad{81}{ejemplo}
+\begin{frame}{Ejemplo: factores repetidos}
+\textbf{Objetivo.} Invertir \(1/[s(s+1)^2]\).
+\par\medskip
+\textbf{Resolución.} Usamos \(A/s+B/(s+1)+C/(s+1)^2\). Al comparar coeficientes se obtiene \(A=1,\ B=-1,\ C=-1\).
+\[
+\Lap\{te^{-t}\}=-\frac{\dd}{\dd s}\frac1{s+1}=\frac1{(s+1)^2}.
+\]
+\par\medskip
+\textbf{Conclusión.} \(\boxed{f(t)=1-e^{-t}-te^{-t}}\).
+\end{frame}
+
+\Actividad{84}{tema}
+\begin{frame}{Motivación: resolver un PVI por Laplace}
+Queremos resolver \(y''+ay'+by=g(t)\) con \(y(0)=y_0,\ y'(0)=v_0\). Antes resolvíamos primero la familia y luego las constantes.
+\par\medskip
+Con Laplace podemos incorporar los datos desde el comienzo:
+\[
+(s^2Y-sy_0-v_0)+a(sY-y_0)+bY=G.
+\]
+Así obtenemos
+\[
+\boxed{Y(s)=\frac{G(s)+(s+a)y_0+v_0}{s^2+as+b}.}
+\]
+Suponemos que las transformadas necesarias existen en un semieje común.
+\end{frame}
+
+\Actividad{87}{tema}
+\begin{frame}{Cómo resolver un PVI por Laplace}
+\begin{enumerate}
+\item Transformar ambos lados de la EDO usando linealidad.
+\item Reemplazar las transformadas de derivadas e introducir los datos iniciales.
+\item Despejar \(Y(s)\) en la ecuación algebraica.
+\item Descomponer o reescribir \(Y(s)\) si hace falta.
+\item Aplicar la transformada inversa y concluir con \(y(t)\).
+\end{enumerate}
+\end{frame}
+
+\Actividad{90}{ejemplo}
+\begin{frame}{Ejemplo: ecuación de segundo orden}
+\textbf{Objetivo.} Resolver \(y''+y=0\), \(y(0)=2,\ y'(0)=3\), mediante Laplace.
+\par\medskip
+\textbf{Resolución.} Transformamos:
+\[
+s^2Y-2s-3+Y=0.
+\]
+Despejamos y separamos:
+\[
+Y=\frac{2s+3}{s^2+1}=\frac{2s}{s^2+1}+\frac3{s^2+1}.
+\]
+\par\medskip
+\textbf{Conclusión.} \(\boxed{y=2\cos t+3\sin t,\ t\ge0}\).
+\end{frame}
+
+\Actividad{93}{ejercicio}
+\begin{frame}{Ejercicio: resolver un PVI por Laplace}
+\E{Resuelva \(y'+2y=1,\ y(0)=0\), utilizando la transformada de Laplace.}
+\end{frame}
+
+\Actividad{100}{solucion}
+\begin{frame}{Solución del ejercicio: resolver un PVI por Laplace}
+Transformamos: \(sY-0+2Y=1/s\). Despejamos:
+\[
+Y=\frac1{s(s+2)}=\frac12\left(\frac1s-\frac1{s+2}\right).
+\]
+Aplicamos la inversa a cada término:
+\[
+\boxed{y(t)=\tfrac12(1-e^{-2t}),\quad t\ge0.}
+\]
+\end{frame}
+
+\Actividad{103}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item Laplace es una integral impropia y tiene una región de convergencia.
-\item Podemos calcular desde la definición o mediante linealidad y tablas.
-\item \(F'(s)=-\Lap\{tf\}\) y \(\Lap\{f'\}=sF-f(0)\) son propiedades distintas.
-\end{itemize}
-¿Cómo ayuda la segunda identidad a resolver una EDO con condiciones iniciales?
+\item La transformada convierte derivadas en expresiones algebraicas con datos iniciales.
+\item La inversa permite recuperar la función; las fracciones parciales facilitan reconocer las formas de la tabla.
+\item El procedimiento completo es transformar, despejar e invertir.
+\end{itemize}\par\medskip ¿En qué paso aparecen las condiciones iniciales?
 \end{frame}
 
 \Actividad{110}{tarea}
-\begin{frame}{Ejercicio propuesto: transformadas y derivadas}
-\EjercicioPropuesto{Calcule \(\Lap\{5t^2+2e^{-3t}\}\), \(\Lap\{t\sin t\}\) y exprese \(\Lap\{y''-y'\}\) si \(y(0)=1,\ y'(0)=2\).}
-\end{frame}
-
-\Actividad{110}{tema}
-\begin{frame}{Un caso sin transformada}
-\opcional
-\(f(t)=e^{t^2}\) no tiene transformada para ningún \(s\in\R\): para \(t\) suficientemente grande, \(t^2-st\ge t^2/2\). La integral de la cola diverge.
+\begin{frame}{Ejercicio propuesto: transformadas y PVI}
+\EjercicioPropuesto{Calcule \(\Lap\{3e^{2t}-2\}\) y \(\Lap\{t\sin t\}\). Invierta \(6/s^4-2/(s+3)+4/(s^2+4)\) y \(1/[s(s+3)]\). Resuelva por Laplace \(y''+4y=0,\ y(0)=1,\ y'(0)=2\).}
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}
-Zill, 12.ª ed. métrica, \S 7.1, pp. 285–292; \S 7.2.2, pp. 296–301; \S 7.4.1, pp. 315–316.
+Zill, 12.ª ed. métrica, \S 7.1, pp. 285–292; \S 7.2, pp. 293–301; \S 7.4.1, pp. 315–316.
 \par\medskip
 Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
 \end{frame}

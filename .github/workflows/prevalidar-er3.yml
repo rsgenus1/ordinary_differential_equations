@@ -1,0 +1,35 @@
+name: Precompilar ER3 compactada
+on:
+  push:
+    branches: [revision-er3-tres-clases]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX y STIX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended texlive-fonts-extra lmodern poppler-utils
+      - name: Compilar y validar únicamente clases 13 a 15
+        run: |
+          for n in 13 14 15; do
+            mkdir -p ".build/c$n"
+            for pass in 1 2; do
+              xelatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory=".build/c$n" -jobname="c$n" "clases/unidad_03/c$n/presentacion.tex" > ".build/c$n/pass-$pass.txt" || { tail -80 ".build/c$n/pass-$pass.txt"; exit 1; }
+            done
+            if grep -E 'Overfull|Missing character' ".build/c$n/c$n.log"; then exit 1; fi
+            cp ".build/c$n/c$n.pdf" "material_compilado/presentaciones/c$n.pdf"
+            echo "Compilado: c$n"
+            pdfinfo "material_compilado/presentaciones/c$n.pdf" | grep Pages
+            pdffonts "material_compilado/presentaciones/c$n.pdf" | grep -i stix
+          done
+      - name: Publicar precompilados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones/c13.pdf material_compilado/presentaciones/c14.pdf material_compilado/presentaciones/c15.pdf
+          git commit -m "Precompilar ER3 compactada [skip ci]"
+          git push origin HEAD:revision-er3-tres-clases

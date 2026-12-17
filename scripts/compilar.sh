@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p .build material_compilado/presentaciones
-classes=(01 02 03 04 07 08 09 10 13 14 15 16)
+classes=(01 02 03 04 07 08 09 10 13 14 15)
 for n in "${classes[@]}"; do
   src=$(find clases -path "*/c$n/presentacion.tex" -print)
   test -n "$src"
@@ -18,4 +18,4 @@ for n in "${classes[@]}"; do
   echo "Compilado: c$n"
   grep -E 'Overfull|Missing character' "$out/c$n.log" || true
 done
-echo "Compilación de 12 presentaciones terminada."
+echo "Compilación de 11 presentaciones terminada."

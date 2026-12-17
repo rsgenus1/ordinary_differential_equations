@@ -1,17 +1,66 @@
 \input{plantillas/beamer/base.tex}
-\title[Clase 15]{Clase 15: Series de potencias y resolución de EDO}
+\title[Clase 15]{Clase 15: Aplicaciones de Laplace y series de potencias}
 \begin{document}
 \Actividad{0}{tema}
 \begin{frame}\titlepage\end{frame}
 
 \Actividad{0}{tema}
 \begin{frame}{Repaso y objetivos}
-Recuerde la serie geométrica: ¿para qué valores de \(x\) converge \(\sum_{n\ge0}x^n\)? ¿Qué ocurre en \(x=\pm1\)?
+¿Qué diferencia hay entre \(F(s-a)\) y \(e^{-as}F(s)\)? Recordemos las transformadas de las derivadas, del escalón y de la delta.
 \par\medskip
-Hoy estudiaremos series de potencias, sus intervalos de convergencia y cómo utilizarlas para obtener soluciones de EDO.
+Primero aplicaremos Laplace a entradas discontinuas. Después estudiaremos cómo resolver EDO mediante series de potencias.
 \end{frame}
 
-\Actividad{10}{tema}
+\Actividad{4}{ejemplo}
+\begin{frame}{Ejemplo: PVI con una entrada que se activa y desactiva}
+\textbf{Objetivo.} Resolver \(y'+2y=H(t-1)-H(t-3)\), \(y(0)=0\).
+\par\medskip
+\textbf{Resolución.} La entrada vale uno entre \(1\) y \(3\), y cero fuera de ese intervalo. Transformamos:
+\[
+(s+2)Y=\frac{e^{-s}-e^{-3s}}{s}.
+\]
+Despejamos y separamos ambos retardos:
+\[
+Y=(e^{-s}-e^{-3s})\frac1{s(s+2)}.
+\]
+La inversa del factor racional es \(f(t)=(1-e^{-2t})/2\).
+\end{frame}
+
+\Actividad{9}{ejemplo}
+\begin{frame}{Ejemplo: recuperar e interpretar la respuesta}
+\textbf{Resolución (continuación).} Aplicamos el segundo teorema de traslación a cada término.
+\[
+\boxed{\begin{aligned}
+y(t)={}&\tfrac12 H(t-1)(1-e^{-2(t-1)})\\
+&-\tfrac12 H(t-3)(1-e^{-2(t-3)}).
+\end{aligned}}
+\]
+\textbf{Conclusión.} La respuesta es cero antes de \(1\), crece mientras la entrada está activa y decrece exponencialmente después de \(3\). Es continua en los instantes de conmutación y satisface la EDO fuera de ellos.
+\end{frame}
+
+\Actividad{15}{ejercicio}
+\begin{frame}{Ejercicio: aplicación integradora de Laplace}
+\E{Resuelva \(y''+y=H(t-2)\), \(y(0)=0,\ y'(0)=0\). Use Laplace y, para invertir el factor racional, utilice fracciones parciales o convolución. Interprete la respuesta antes de \(t=2\).}
+\end{frame}
+
+\Actividad{24}{solucion}
+\begin{frame}{Solución del ejercicio: aplicación integradora de Laplace}
+Transformamos: \((s^2+1)Y=e^{-2s}/s\), por lo que
+\[
+Y=e^{-2s}\frac1{s(s^2+1)}.
+\]
+Por convolución, la inversa del factor racional es
+\[
+\int_0^t\sin(t-u)\,\dd u=1-\cos t.
+\]
+Por traslación,
+\[
+\boxed{y(t)=H(t-2)(1-\cos(t-2)).}
+\]
+La respuesta es cero antes de \(2\); \(y\) e \(y'\) son continuas en \(2\).
+\end{frame}
+
+\Actividad{30}{tema}
 \begin{frame}{Motivación: resolver mediante series}
 Las técnicas anteriores nos permiten resolver muchas ecuaciones, pero una EDO como
 \[
@@ -26,7 +75,7 @@ y(x)=\sum_{n=0}^{\infty}a_nx^n.
 Antes de sustituir debemos entender cuándo converge una serie y cómo se deriva.
 \end{frame}
 
-\Actividad{14}{tema}
+\Actividad{33}{tema}
 \begin{frame}{Centro, radio e intervalo de convergencia}
 Una serie de potencias centrada en \(a\) es
 \[
@@ -41,7 +90,7 @@ Cuando \(0<R<\infty\), los extremos \(a\pm R\) se estudian por separado.
 El intervalo de convergencia incluye los extremos únicamente cuando la serie converge allí.
 \end{frame}
 
-\Actividad{18}{tema}
+\Actividad{36}{tema}
 \begin{frame}{Cómo determinar el intervalo de convergencia}
 \begin{enumerate}
 \item Identificar el centro \(a\) y el término general.
@@ -52,7 +101,7 @@ El intervalo de convergencia incluye los extremos únicamente cuando la serie co
 \end{enumerate}
 \end{frame}
 
-\Actividad{22}{ejemplo}
+\Actividad{39}{ejemplo}
 \begin{frame}{Ejemplo: cálculo del radio y los extremos}
 \textbf{Objetivo.} Determinar el intervalo de \(\displaystyle\sum_{n=1}^{\infty}(x-2)^n/(n3^n)\).
 \par\medskip
@@ -61,7 +110,7 @@ El intervalo de convergencia incluye los extremos únicamente cuando la serie co
 \textbf{Conclusión.} \(\boxed{[-1,5)}\): incluye solo el extremo izquierdo.
 \end{frame}
 
-\Actividad{26}{tema}
+\Actividad{42}{tema}
 \begin{frame}{Gráfico: distinguir radio e intervalo}
 \centering
 \begin{tikzpicture}[x=1.1cm,y=1cm]
@@ -77,22 +126,7 @@ El intervalo de convergencia incluye los extremos únicamente cuando la serie co
 Los extremos no se deciden solo con el radio.
 \end{frame}
 
-\Actividad{29}{ejercicio}
-\begin{frame}{Ejercicio: centro y convergencia}
-\E{Halle centro, radio e intervalo de \(\displaystyle\sum_{n=1}^\infty (x+1)^n/(n^2 2^n)\).}
-\end{frame}
-
-\Actividad{38}{solucion}
-\begin{frame}{Solución del ejercicio: centro y convergencia}
-Centro \(a=-1\). Por el criterio del cociente, el límite es \(|x+1|/2\) para \(x\ne-1\). Así, \(R=2\).
-\par\medskip
-En \(x=-3\) se obtiene \(\sum (-1)^n/n^2\), y en \(x=1\), \(\sum 1/n^2\). Ambas convergen absolutamente.
-\[
-\boxed{\text{Intervalo }[-3,1].}
-\]
-\end{frame}
-
-\Actividad{40}{tema}
+\Actividad{45}{tema}
 \begin{frame}{Derivación de series de potencias}
 Para sustituir una serie en una EDO necesitamos expresar sus derivadas también como series. Dentro del intervalo abierto de convergencia,
 \[
@@ -106,7 +140,7 @@ y''=\sum_{n=2}^\infty n(n-1)a_n(x-a)^{n-2}.
 Las derivadas tienen el mismo radio de convergencia, aunque pueden cambiar los extremos.
 \end{frame}
 
-\Actividad{44}{tema}
+\Actividad{48}{tema}
 \begin{frame}{Cómo alinear las potencias}
 \begin{enumerate}
 \item Derivar término a término dentro del radio de convergencia.
@@ -116,7 +150,7 @@ Las derivadas tienen el mismo radio de convergencia, aunque pueden cambiar los e
 \end{enumerate}
 \end{frame}
 
-\Actividad{48}{ejemplo}
+\Actividad{51}{ejemplo}
 \begin{frame}{Ejemplo: reindexar una derivada}
 \textbf{Objetivo.} Escribir \(y''\) en potencias de \(x\) comenzando en \(x^0\), si \(y=\sum_{n=0}^\infty a_nx^n\).
 \par\medskip
@@ -134,7 +168,7 @@ Tomamos \(n=j-2\); entonces \(j=n+2\) y \(n\ge0\).
 \E{Si \(y=\sum_{n=0}^\infty a_nx^n\), escriba \(xy'\) como serie en potencias de \(x\) y determine el coeficiente de \(x^n\) en \(y''+xy'\).}
 \end{frame}
 
-\Actividad{63}{solucion}
+\Actividad{59}{solucion}
 \begin{frame}{Solución del ejercicio: derivación e índices}
 \[
 xy'=\sum_{n=1}^\infty na_nx^n.
@@ -147,7 +181,7 @@ y''+xy'=\sum_{n=0}^\infty
 El coeficiente buscado es \(\boxed{(n+2)(n+1)a_{n+2}+na_n}\).
 \end{frame}
 
-\Actividad{65}{tema}
+\Actividad{62}{tema}
 \begin{frame}{Puntos ordinarios y soluciones analíticas}
 Consideremos \(A(x)y''+B(x)y'+C(x)y=0\). En un entorno donde la ecuación se puede normalizar, un punto \(a\) es ordinario si los coeficientes \(B/A,C/A\) son analíticos allí.
 \par\medskip
@@ -156,7 +190,7 @@ Si los coeficientes son polinomios y \(A(a)\ne0\), el punto es ordinario.
 En un punto ordinario, el teorema de soluciones analíticas garantiza una solución analítica local para cada par de datos \(y(a),y'(a)\). Así podemos buscar la solución mediante una serie centrada en \(a\).
 \end{frame}
 
-\Actividad{68}{tema}
+\Actividad{66}{tema}
 \begin{frame}{Cómo resolver una EDO por series}
 \begin{enumerate}
 \item Elegir el centro \(a\) ordinario y proponer \(y=\sum_{n\ge0}a_n(x-a)^n\).
@@ -168,7 +202,7 @@ En un punto ordinario, el teorema de soluciones analíticas garantiza una soluci
 \end{enumerate}
 \end{frame}
 
-\Actividad{72}{ejemplo}
+\Actividad{71}{ejemplo}
 \begin{frame}{Ejemplo: obtener la recurrencia}
 \textbf{Objetivo.} Resolver \(y''+xy=0\) alrededor de \(0\), que es ordinario.
 \par\medskip
@@ -201,12 +235,12 @@ La recurrencia determina todos los coeficientes; en cada subsecuencia no nula, e
 Para un PVI con \(y(0)=2,\ y'(0)=0\), elegir \(a_0=2,\ a_1=0\).
 \end{frame}
 
-\Actividad{82}{ejercicio}
+\Actividad{85}{ejercicio}
 \begin{frame}{Ejercicio: resolución mediante series}
 \E{Resuelva por series \(y''+4y=0,\ y(0)=1,\ y'(0)=0\). Obtenga la recurrencia y los primeros cuatro términos no nulos.}
 \end{frame}
 
-\Actividad{94}{solucion}
+\Actividad{97}{solucion}
 \begin{frame}{Solución del ejercicio: resolución mediante series}
 Al sustituir y alinear las potencias,
 \[
@@ -222,27 +256,20 @@ En general \(a_{2k}=(-1)^k4^k/(2k)!\). Es la serie de \(\boxed{y=\cos2x}\), que 
 \Actividad{100}{tema}
 \begin{frame}{Cierre}
 \begin{itemize}
-\item El radio no decide por sí solo los extremos.
-\item Derivamos dentro del intervalo abierto de convergencia.
-\item Reindexar permite comparar coeficientes.
-\item La recurrencia determina una solución analítica a partir de sus datos iniciales.
-\end{itemize}
-¿Una solución analítica tiene necesariamente expresión elemental?
+\item Laplace permite resolver PVI con entradas discontinuas e impulsivas.
+\item El radio de convergencia no determina por sí solo los extremos del intervalo.
+\item La derivación y reindexación permiten obtener recurrencias.
+\item En un punto ordinario, los datos iniciales determinan los coeficientes de la solución analítica.
+\end{itemize}\par\medskip ¿Qué diferencia hay entre obtener una fórmula elemental y obtener una solución mediante una serie convergente?
 \end{frame}
 
 \Actividad{110}{tarea}
 \begin{frame}{Ejercicio propuesto: series de potencias}
-\EjercicioPropuesto{Determine radio e intervalo de \(\sum_{n\ge1}(x-1)^n/n^2\). Resuelva \(y''-y=0,\ y(0)=0,\ y'(0)=1\) por series.}
-\end{frame}
-
-\Actividad{110}{tema}
-\begin{frame}{Centro distinto de cero}
-\opcional
-Para \(y''+(x-1)y=0\), al centrar en \(a=1\) y usar \(z=x-1\), se obtiene la misma recurrencia que en \(y''+xy=0\) centrada en cero.
+\EjercicioPropuesto{Determine centro, radio e intervalo de \(\sum_{n=1}^\infty (x+1)^n/(n^2 2^n)\) y \(\sum_{n=1}^\infty (x-1)^n/n^2\). Resuelva por series \(y''-y=0,\ y(0)=0,\ y'(0)=1\).}
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}
-Zill, 12.ª ed. métrica, \S \S 6.1–6.2, pp. 241–255.
+Zill, 12.ª ed. métrica, \S 7.2–7.5 (Laplace); \S 6.1–6.2, pp. 241–255 (series).
 \par\medskip
 Ejemplos y ejercicios redactados para este curso. Versión pendiente de revisión docente.
 \end{frame}

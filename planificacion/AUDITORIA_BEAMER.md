@@ -12,7 +12,7 @@
 | 02 | [Homogéneas, exactas y lineales](../material_compilado/presentaciones/c02.pdf) | Aprobada |
 | 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Aprobada |
 | 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Aprobada |
-| 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Revisión favorable; ajustes solicitados aplicados, pendiente de confirmación |
+| 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Reestructurada por indicación docente; pendiente de aprobación |
 | 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Adecuada al estándar; pendiente de aprobación docente |
@@ -168,12 +168,14 @@
 - [ ] Revisar hipótesis del teorema lineal de existencia y unicidad en un intervalo; distinguir intervalo garantizado de intervalo máximo real de una solución.
 - [ ] Verificar linealidad, superposición, isomorfismo de datos iniciales y dimensión n del núcleo.
 - [ ] Wronskiano: verificar implicación general, recíproco restringido a soluciones de la misma EDO regular, y contraejemplo x², x|x|.
+- [ ] Verificar independencia y dependencia por definición, construcción explícita de W de orden m (incluidos 2 y 3), y uso del criterio general frente al recíproco restringido.
 - [ ] Comprobar bases, determinantes y PVI.
 
 ### Observaciones
 
 - Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
 - Revisión docente favorable del contenido restante; se explicita la definición de EDO lineal de orden superior y se escriben los coeficientes como funciones de x. Pendiente de confirmación final.
+- Segunda revisión docente: reducir existencia y unicidad a 13 minutos de teoría y un ejemplo breve; priorizar independencia por definición, memoria activa de W y cálculo de determinantes de orden 2 y 3. Pendiente de aprobación de la versión revisada.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.

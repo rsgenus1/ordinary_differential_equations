@@ -44,7 +44,7 @@ Talleres: 5, 11, 16. Evaluaciones regulares: 6, 12, 17. Semana 19: examen de rep
 
 ## Preparación docente (uso del profesor)
 
-**[Preparación docente — curso completo (23 páginas)](material_compilado/preparacion_docente/Preparacion_docente.pdf).** Preguntas de conducción, ejercicios alternativos resueltos, errores frecuentes y planificación de cada sesión. Se conserva el documento de C01 de tres páginas; las demás preparaciones ocupan dos páginas cada una. No incluir los tiempos internos en material de estudiantes. **Preparación docente pendiente de revisión.**
+**[Preparación docente — curso completo (23 páginas)](material_compilado/preparacion_docente/Preparacion_docente.pdf).** Preguntas de conducción, ejercicios alternativos resueltos, errores frecuentes y planificación de cada sesión. Se conserva el documento de C01 de tres páginas; las demás preparaciones ocupan dos páginas cada una. No incluir los tiempos internos en material de estudiantes. **Preparación docente aprobada por el docente (28 de diciembre de 2026), versión `00f14ea`.**
 
 | Clase | Tema | Páginas en el recopilatorio | Fuente | PDF individual |
 |---|---|---:|---|---|
@@ -60,7 +60,7 @@ Talleres: 5, 11, 16. Evaluaciones regulares: 6, 12, 17. Semana 19: examen de rep
 | 14 | Traslaciones, convolución e impulsos | 20–21 | [TeX](clases/unidad_03/c14/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c14.pdf) |
 | 15 | Aplicaciones de Laplace y series de potencias | 22–23 | [TeX](clases/unidad_03/c15/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c15.pdf) |
 
-Compilar ambos tipos de documentos y sus recopilatorios con `bash scripts/compilar_apuntes.sh` desde la raíz. Los recopilatorios tienen numeración continua y marcadores por clase; se construyen a partir de las mismas fuentes individuales, sin duplicarlas. Los ejercicios se basan en los Beamer aprobados y en los tipos de ejercicios de las guías originales de las tres unidades, sin reproducir sus enunciados. Las guías originales se mantienen fuera del repositorio y su ampliación sigue siendo una etapa independiente.
+Compilar ambos tipos de documentos y sus recopilatorios con `bash scripts/compilar_apuntes.sh` desde la raíz. Los recopilatorios tienen numeración continua y marcadores por clase; se construyen a partir de las mismas fuentes individuales, sin duplicarlas. Los ejercicios se basan en los Beamer aprobados y en los tipos de ejercicios de las guías originales de las tres unidades, sin reproducir sus enunciados. Las tres guías originales existen y se mantienen fuera del repositorio. Sigue pendiente su ampliación aproximada del 50 % de incisos, con metas provisionales de 90, 92 y 93, y la incorporación de las versiones ampliadas compiladas.
 
 ## Auditoría y desarrollo
 

@@ -384,25 +384,25 @@
 
 ## Apuntes en pocas palabras (estudiantes)
 
-Formato de C01 (dos páginas) aceptado como modelo por el docente. Colección completa de 22 páginas: [PDF](../material_compilado/apuntes/Apunte_en_pocas_palabras.pdf). Colección estudiantil aprobada explícitamente por el docente el 2026-12-28 (versión `00f14ea`). La preparación docente permanece pendiente. Se conservan íntegros los PDF revisados, incluida su leyenda original. Las presentaciones aprobadas no se alteran.
+Formato de C01 (dos páginas) aceptado como modelo por el docente. Colección completa de 22 páginas: [PDF](../material_compilado/apuntes/Apunte_en_pocas_palabras.pdf). Colección estudiantil aprobada explícitamente por el docente el 2026-12-28 (versión `00f14ea`). La preparación docente también fue aprobada explícitamente el 2026-12-28 (versión `00f14ea`). Se conservan íntegros los PDF revisados, incluida su leyenda original. Las presentaciones aprobadas no se alteran.
 
 | Clase | Apunte | Preparación docente | Estado |
 |---|---|---|---|
-| 01 | [PDF](../material_compilado/apuntes/c01.pdf) | [PDF](../material_compilado/preparacion_docente/c01.pdf) | Apunte aprobado; preparación pendiente |
-| 02 | [PDF](../material_compilado/apuntes/c02.pdf) | [PDF](../material_compilado/preparacion_docente/c02.pdf) | Apunte aprobado; preparación pendiente |
-| 03 | [PDF](../material_compilado/apuntes/c03.pdf) | [PDF](../material_compilado/preparacion_docente/c03.pdf) | Apunte aprobado; preparación pendiente |
-| 04 | [PDF](../material_compilado/apuntes/c04.pdf) | [PDF](../material_compilado/preparacion_docente/c04.pdf) | Apunte aprobado; preparación pendiente |
-| 07 | [PDF](../material_compilado/apuntes/c07.pdf) | [PDF](../material_compilado/preparacion_docente/c07.pdf) | Apunte aprobado; preparación pendiente |
-| 08 | [PDF](../material_compilado/apuntes/c08.pdf) | [PDF](../material_compilado/preparacion_docente/c08.pdf) | Apunte aprobado; preparación pendiente |
-| 09 | [PDF](../material_compilado/apuntes/c09.pdf) | [PDF](../material_compilado/preparacion_docente/c09.pdf) | Apunte aprobado; preparación pendiente |
-| 10 | [PDF](../material_compilado/apuntes/c10.pdf) | [PDF](../material_compilado/preparacion_docente/c10.pdf) | Apunte aprobado; preparación pendiente |
-| 13 | [PDF](../material_compilado/apuntes/c13.pdf) | [PDF](../material_compilado/preparacion_docente/c13.pdf) | Apunte aprobado; preparación pendiente |
-| 14 | [PDF](../material_compilado/apuntes/c14.pdf) | [PDF](../material_compilado/preparacion_docente/c14.pdf) | Apunte aprobado; preparación pendiente |
-| 15 | [PDF](../material_compilado/apuntes/c15.pdf) | [PDF](../material_compilado/preparacion_docente/c15.pdf) | Apunte aprobado; preparación pendiente |
+| 01 | [PDF](../material_compilado/apuntes/c01.pdf) | [PDF](../material_compilado/preparacion_docente/c01.pdf) | Apunte y preparación aprobados |
+| 02 | [PDF](../material_compilado/apuntes/c02.pdf) | [PDF](../material_compilado/preparacion_docente/c02.pdf) | Apunte y preparación aprobados |
+| 03 | [PDF](../material_compilado/apuntes/c03.pdf) | [PDF](../material_compilado/preparacion_docente/c03.pdf) | Apunte y preparación aprobados |
+| 04 | [PDF](../material_compilado/apuntes/c04.pdf) | [PDF](../material_compilado/preparacion_docente/c04.pdf) | Apunte y preparación aprobados |
+| 07 | [PDF](../material_compilado/apuntes/c07.pdf) | [PDF](../material_compilado/preparacion_docente/c07.pdf) | Apunte y preparación aprobados |
+| 08 | [PDF](../material_compilado/apuntes/c08.pdf) | [PDF](../material_compilado/preparacion_docente/c08.pdf) | Apunte y preparación aprobados |
+| 09 | [PDF](../material_compilado/apuntes/c09.pdf) | [PDF](../material_compilado/preparacion_docente/c09.pdf) | Apunte y preparación aprobados |
+| 10 | [PDF](../material_compilado/apuntes/c10.pdf) | [PDF](../material_compilado/preparacion_docente/c10.pdf) | Apunte y preparación aprobados |
+| 13 | [PDF](../material_compilado/apuntes/c13.pdf) | [PDF](../material_compilado/preparacion_docente/c13.pdf) | Apunte y preparación aprobados |
+| 14 | [PDF](../material_compilado/apuntes/c14.pdf) | [PDF](../material_compilado/preparacion_docente/c14.pdf) | Apunte y preparación aprobados |
+| 15 | [PDF](../material_compilado/apuntes/c15.pdf) | [PDF](../material_compilado/preparacion_docente/c15.pdf) | Apunte y preparación aprobados |
 
 ## Preparación docente
 
-[Recopilatorio de preparación docente (23 páginas)](../material_compilado/preparacion_docente/Preparacion_docente.pdf). Incluye preguntas de conducción, ejercicios alternativos resueltos, errores frecuentes y cronograma real de cada clase. Pendiente de revisión docente.
+[Recopilatorio de preparación docente (23 páginas)](../material_compilado/preparacion_docente/Preparacion_docente.pdf). Incluye preguntas de conducción, ejercicios alternativos resueltos, errores frecuentes y cronograma real de cada clase. Aprobado por el docente el 2026-12-28 (versión `00f14ea`).
 
 ### Alcance y comprobación
 - Guías originales 1, 2 y 3 consultadas para seleccionar tipos y dificultad de ejercicios, no como programa que prevalezca sobre los Beamer.
@@ -417,3 +417,7 @@ Formato de C01 (dos páginas) aceptado como modelo por el docente. Colección co
 - C14: traslaciones, convolución e impulsos; barra de sustitución.
 - C15: Laplace con retardos, radio sin extremos, recurrencias.
 - Los ejercicios nuevos se revisan respecto de las guías originales y la teoría de la sesión. La compilación no reemplaza la validación docente.
+
+## Estado de las guías
+
+Las tres guías originales aportadas son la base de trabajo. En `main` no constan aún fuentes ni PDF de las guías ampliadas. Pendiente: auditar los incisos originales, ampliar aproximadamente un 50 %, respetar el temario de cada unidad aprobado y compilar/publicar las nuevas versiones sin alterar los originales. Metas provisionales: 90, 92 y 93 incisos.

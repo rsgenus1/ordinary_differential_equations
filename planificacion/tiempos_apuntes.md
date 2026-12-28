@@ -343,6 +343,7 @@ Distribución: 0–44 definición, cálculo y tabla; 44–66 derivadas; 66–84 
 | 51 | Ejemplo: traslación en t |
 | 54 | Ejercicio: escalones y traslaciones |
 | 61 | Solución del ejercicio: escalones y traslaciones |
+| 62 | Solución del ejercicio: traslación en s |
 | 64 | Motivación y definición de convolución |
 | 68 | Cómo invertir un producto mediante convolución |
 | 71 | Ejemplo: producto de transformadas |
@@ -367,6 +368,7 @@ Distribución: 0–30 control; 30–64 traslaciones y escalones; 64–84 convolu
 | 0 | Repaso y objetivos |
 | 4 | Ejemplo: PVI con una entrada que se activa y desactiva |
 | 9 | Ejemplo: recuperar e interpretar la respuesta |
+| 13 | Ejemplo: interpretar la respuesta |
 | 15 | Ejercicio: aplicación integradora de Laplace |
 | 24 | Solución del ejercicio: aplicación integradora de Laplace |
 | 30 | Motivación: resolver mediante series |

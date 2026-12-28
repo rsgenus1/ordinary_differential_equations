@@ -26,11 +26,20 @@ Para invertir, reconocer \(F(s-a)\), obtener \(f(t)\) de la tabla y multiplicar 
 
 \Actividad{38}{ejemplo}
 \begin{frame}{Ejemplo: traslación en s}
-\textbf{Objetivo.} Invertir \((s+1)/[(s+1)^2+4]\).
+\textbf{Objetivo.} Invertir \(G(s)=(s+1)/[(s+1)^2+4]\).
 \par\medskip
-\textbf{Resolución.} La función base es \(F(s)=s/(s^2+4)=\Lap\{\cos2t\}\). La expresión es \(F(s+1)=F(s-(-1))\), por lo que \(a=-1\).
-\par\medskip
-\textbf{Conclusión.} \(\boxed{f(t)=e^{-t}\cos2t,\ t\ge0}\).
+\textbf{Resolución.} Primero quitamos el desplazamiento y buscamos la inversa de la función base:
+\[
+F(s)=\frac{s}{s^2+4},\qquad f(t)=\Lap^{-1}\{F(s)\}=\cos2t.
+\]
+Ahora identificamos \(a=-1\), pues
+\[
+G(s)=F(s-a)=F(s+1)=\frac{s+1}{(s+1)^2+4}.
+\]
+\textbf{Conclusión.} Aplicamos el primer teorema:
+\[
+\boxed{\Lap^{-1}\{G(s)\}=e^{at}f(t)=e^{-t}\cos2t},\quad t\ge0.
+\]
 \end{frame}
 
 \Actividad{41}{tema}
@@ -84,11 +93,23 @@ En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
 
 \Actividad{51}{ejemplo}
 \begin{frame}{Ejemplo: traslación en t}
-\textbf{Objetivo.} Invertir \(e^{-2s}/(s^2+1)\).
+\textbf{Objetivo.} Invertir \(G(s)=e^{-2s}/(s^2+1)\).
 \par\medskip
-\textbf{Resolución.} El factor restante es \(F(s)=1/(s^2+1)\); su inversa es \(\sin t\). El retardo es \(a=2\).
+\textbf{Resolución.} Separamos el retardo:
+\[
+G(s)=e^{-as}F(s),\qquad a=2,\quad F(s)=\frac1{s^2+1}.
+\]
+Primero invertimos solo \(F(s)\):
+\[
+f(t)=\Lap^{-1}\{F(s)\}=\sin t.
+\]
+Después sustituimos \(t\) por \(t-a\): \(f(t-a)=\sin(t-2)\).
 \par\medskip
-\textbf{Conclusión.} \(\boxed{f(t)=H(t-2)\sin(t-2)}\). Antes de \(2\), la función es cero.
+\textbf{Conclusión.} Por el segundo teorema,
+\[
+\boxed{\Lap^{-1}\{G(s)\}=H(t-a)f(t-a)=H(t-2)\sin(t-2)}.
+\]
+Antes de \(t=2\), la función es cero.
 \end{frame}
 
 \Actividad{54}{ejercicio}
@@ -100,13 +121,39 @@ En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
 \begin{frame}{Solución del ejercicio: escalones y traslaciones}
 La entrada se activa en \(1\) y se desactiva en \(4\):
 \[
-f(t)=3[H(t-1)-H(t-4)],\qquad
-F(s)=\frac{3(e^{-s}-e^{-4s})}{s}.
+f(t)=3[H(t-1)-H(t-4)].
 \]
-Para la otra inversa, \(1/(s^2+9)\) corresponde a \(\sin3t/3\). El desplazamiento \(s-2\) da
+La función base para ambos escalones es \(h(t)=1\), con \(\Lap\{h\}=1/s\). Como \(h(t-a)=1\), el segundo teorema da
 \[
-\boxed{e^{2t}\sin3t/3}.
+\begin{aligned}
+\Lap\{H(t-1)\}&=e^{-s}\frac1s,\\
+\Lap\{H(t-4)\}&=e^{-4s}\frac1s.
+\end{aligned}
 \]
+Por linealidad,
+\[
+\boxed{\Lap\{f\}(s)=3\left(\frac{e^{-s}}s-\frac{e^{-4s}}s\right)}.
+\]
+\end{frame}
+
+\Actividad{62}{solucion}
+\begin{frame}{Solución del ejercicio: traslación en s}
+Queremos invertir \(G(s)=1/[(s-2)^2+9]\).
+\par\medskip
+Identificamos la función base y calculamos su inversa:
+\[
+F(s)=\frac1{s^2+9}=\frac13\frac3{s^2+9},
+\qquad f(t)=\Lap^{-1}\{F(s)\}=\frac13\sin3t.
+\]
+Luego reconocemos la traslación:
+\[
+G(s)=F(s-a)=F(s-2),\qquad a=2.
+\]
+Por el primer teorema,
+\[
+\boxed{\Lap^{-1}\{G(s)\}=e^{at}f(t)=\frac13e^{2t}\sin3t}.
+\]
+No se reemplaza \(t\) por \(t-2\): este es un desplazamiento en \(s\).
 \end{frame}
 
 \Actividad{64}{tema}
@@ -192,13 +239,21 @@ Una entrada impulsiva puede ocasionar un salto de la solución o de alguna deriv
 \begin{frame}{Ejemplo: impulso en segundo orden}
 \textbf{Objetivo.} Resolver \(y''+4y=\delta(t-1)\), \(y(0)=y'(0)=0\).
 \par\medskip
-\textbf{Resolución.} Transformamos:
+\textbf{Resolución.} Transformamos y despejamos:
 \[
-(s^2+4)Y=e^{-s},\quad Y=e^{-s}\frac1{s^2+4}.
+(s^2+4)Y=e^{-s},\qquad Y=e^{-as}F(s),\quad a=1,\quad F(s)=\frac1{s^2+4}.
 \]
-La inversa del factor restante es \(\sin2t/2\). Aplicamos el retardo.
+Invertimos primero el factor racional:
+\[
+f(t)=\Lap^{-1}\{F(s)\}=\tfrac12\sin2t.
+\]
+Sustituimos \(t\) por \(t-1\): \(f(t-1)=\tfrac12\sin(2(t-1))\).
 \par\medskip
-\textbf{Conclusión.} \(\boxed{y=\tfrac12 H(t-1)\sin(2(t-1))}\). La posición es continua y el salto de velocidad en \(1\) es \(1\). La segunda derivada se interpreta distribucionalmente.
+\textbf{Conclusión.} Por el segundo teorema,
+\[
+\boxed{y=H(t-a)f(t-a)=\tfrac12H(t-1)\sin(2(t-1))}.
+\]
+La posición es continua; la velocidad salta en \(1\) una unidad. La EDO se interpreta en sentido distribucional.
 \end{frame}
 
 \Actividad{95}{ejercicio}
@@ -208,10 +263,16 @@ La inversa del factor restante es \(\sin2t/2\). Aplicamos el retardo.
 
 \Actividad{102}{solucion}
 \begin{frame}{Solución del ejercicio: impulsos}
-Transformamos: \((s+3)Y=e^{-2s}\).
+Transformamos: \((s+3)Y=e^{-2s}\). Separamos:
 \[
-Y=e^{-2s}\frac1{s+3},\qquad
-\boxed{y=H(t-2)e^{-3(t-2)}}.
+Y=e^{-as}F(s),\quad a=2,\quad F(s)=\frac1{s+3}.
+\]
+Primero obtenemos \(f(t)=\Lap^{-1}\{F(s)\}=e^{-3t}\).
+\par\medskip
+Después sustituimos \(t\) por \(t-2\): \(f(t-2)=e^{-3(t-2)}\).
+\[
+\boxed{y(t)=\Lap^{-1}\{e^{-as}F(s)\}=H(t-a)f(t-a)
+=H(t-2)e^{-3(t-2)}}.
 \]
 El límite izquierdo en \(2\) es \(0\) y el derecho es \(1\), por lo que el salto es \(1\). La EDO se satisface en sentido distribucional.
 \end{frame}

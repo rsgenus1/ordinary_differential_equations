@@ -21,21 +21,52 @@ Primero aplicaremos Laplace a entradas discontinuas. Después estudiaremos cómo
 \]
 Despejamos y separamos ambos retardos:
 \[
-Y=(e^{-s}-e^{-3s})\frac1{s(s+2)}.
+Y=e^{-s}F(s)-e^{-3s}F(s),\qquad F(s)=\frac1{s(s+2)}.
 \]
-La inversa del factor racional es \(f(t)=(1-e^{-2t})/2\).
+Antes de trasladar, invertimos la función base:
+\[
+F(s)=\frac12\left(\frac1s-\frac1{s+2}\right),
+\qquad f(t)=\Lap^{-1}\{F(s)\}=\frac12(1-e^{-2t}).
+\]
 \end{frame}
 
 \Actividad{9}{ejemplo}
 \begin{frame}{Ejemplo: recuperar e interpretar la respuesta}
-\textbf{Resolución (continuación).} Aplicamos el segundo teorema de traslación a cada término.
+\textbf{Resolución (continuación).} Recordemos que
+\[
+\Lap^{-1}\{e^{-as}F(s)\}=H(t-a)f(t-a).
+\]
+Trasladamos la misma función base con \(a=1\) y con \(a=3\):
+\[
+\begin{aligned}
+f(t-1)&=\tfrac12(1-e^{-2(t-1)}),\\
+f(t-3)&=\tfrac12(1-e^{-2(t-3)}).
+\end{aligned}
+\]
+Por linealidad y el segundo teorema,
+\[
+y=H(t-1)f(t-1)-H(t-3)f(t-3).
+\]
 \[
 \boxed{\begin{aligned}
 y(t)={}&\tfrac12 H(t-1)(1-e^{-2(t-1)})\\
 &-\tfrac12 H(t-3)(1-e^{-2(t-3)}).
 \end{aligned}}
 \]
-\textbf{Conclusión.} La respuesta es cero antes de \(1\), crece mientras la entrada está activa y decrece exponencialmente después de \(3\). Es continua en los instantes de conmutación y satisface la EDO fuera de ellos.
+\end{frame}
+
+\Actividad{13}{ejemplo}
+\begin{frame}{Ejemplo: interpretar la respuesta}
+\textbf{Conclusión.} La función obtenida es
+\[
+y(t)=
+\begin{cases}
+0,&0\le t<1,\\
+\tfrac12(1-e^{-2(t-1)}),&1\le t<3,\\
+\tfrac12(e^{-2(t-3)}-e^{-2(t-1)}),&t\ge3.
+\end{cases}
+\]
+La respuesta crece mientras la entrada está activa y decrece exponencialmente después de \(3\). Es continua en los instantes de conmutación y satisface la EDO fuera de ellos.
 \end{frame}
 
 \Actividad{15}{ejercicio}
@@ -45,19 +76,21 @@ y(t)={}&\tfrac12 H(t-1)(1-e^{-2(t-1)})\\
 
 \Actividad{24}{solucion}
 \begin{frame}{Solución del ejercicio: aplicación integradora de Laplace}
-Transformamos: \((s^2+1)Y=e^{-2s}/s\), por lo que
+Transformamos: \((s^2+1)Y=e^{-2s}/s\). Despejamos:
 \[
-Y=e^{-2s}\frac1{s(s^2+1)}.
+Y=e^{-as}F(s),\qquad a=2,\quad F(s)=\frac1{s(s^2+1)}.
 \]
-Por convolución, la inversa del factor racional es
+Primero invertimos \(F(s)\) mediante convolución:
 \[
-\int_0^t\sin(t-u)\,\dd u=1-\cos t.
+f(t)=\Lap^{-1}\{F(s)\}=\int_0^t\sin(t-u)\,\dd u=1-\cos t.
 \]
-Por traslación,
+Luego trasladamos \(f(t)\): \(f(t-a)=f(t-2)=1-\cos(t-2)\).
+\par\medskip
+Por el segundo teorema,
 \[
-\boxed{y(t)=H(t-2)(1-\cos(t-2)).}
+\boxed{y(t)=H(t-a)f(t-a)=H(t-2)(1-\cos(t-2))}.
 \]
-La respuesta es cero antes de \(2\); \(y\) e \(y'\) son continuas en \(2\).
+Antes de \(2\), la respuesta es cero; \(y\) e \(y'\) son continuas en \(2\).
 \end{frame}
 
 \Actividad{30}{tema}

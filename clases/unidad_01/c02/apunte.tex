@@ -1,0 +1,68 @@
+\input{plantillas/apuntes/base.tex}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Apuntes en pocas palabras - C02}}
+\begin{document}
+\encabezado{C02}{Homogéneas, exactas y lineales}
+{\small\color{gris}\textsf{Material para estudiantes · Versión para revisión docente}}
+
+\cab{1. Ecuaciones homogéneas}
+\(M\,\dd x+N\,\dd y=0\) es homogénea si \(M,N\) son homogéneas del mismo grado: \(M(tx,ty)=t^kM(x,y)\), y análogamente para \(N\), con \(t>0\).
+Para \(x\ne0\), sustituir \(y=xu\), \(\dd y=u\,\dd x+x\,\dd u\). Cancelar el factor común, separar, integrar y volver a \(y=xu\); conservar las rectas \(y=cx\).
+Si los coeficientes son afines, buscar su cero común \((x_0,y_0)\) y trasladar \(X=x-x_0,\ Y=y-y_0\) antes de aplicar el método.
+
+\cab{2. Ecuaciones exactas}
+En un rectángulo abierto, con \(M,N\) de clase \(C^1\), comprobar \(M_y=N_x\).
+Construir \(\Phi\) tal que \(\Phi_x=M,\ \Phi_y=N\):
+\[
+\Phi=\int M(x,y)\,\dd x+h(y),\qquad
+h'(y)=N-\frac{\partial}{\partial y}\int M\,\dd x.
+\]
+Integrar \(h'\) y concluir con \(\Phi(x,y)=C\), considerando ramas válidas.
+
+\cab{3. Factor integrante}
+Si no es exacta, buscar un cociente que dependa de una sola variable:
+\[
+r(x)=\frac{M_y-N_x}{N},\quad \mu(x)=e^{\int r(x)\,\dd x};
+\]
+\[
+s(y)=\frac{N_x-M_y}{M},\quad \mu(y)=e^{\int s(y)\,\dd y}.
+\]
+Si procede, multiplicar toda la ecuación por \(\mu\) y resolver por exactitud en el dominio donde el factor no se anula.
+
+\cab{4. EDO lineal de primer orden}
+Normalizar \(y'+p(x)y=q(x)\). En un intervalo regular,
+\[
+\mu=e^{\int p(x)\,\dd x},\qquad (\mu y)'=\mu q.
+\]
+Integrar \(\mu y=\int\mu q\,\dd x+C\), despejar e imponer el dato inicial si existe. No confundir lineal homogénea (\(q=0\)) con homogénea en \(x,y\).
+
+\clearpage
+\encabezado{C02}{Aplicación y práctica}
+\cab{Ejemplo resuelto}
+Resolver \( (2x-3y)\,\dd x+x\,\dd y=0\), para \(x>0\).
+Ambos coeficientes son de grado uno. Con \(y=xu,\ \dd y=u\,\dd x+x\,\dd u\):
+\[
+(2-3u)\,\dd x+u\,\dd x+x\,\dd u=0
+\ \Longrightarrow\ x\,\dd u=2(u-1)\,\dd x.
+\]
+\(u=1\) da \(y=x\). Para \(u\ne1\), \(\ln|u-1|=2\ln x+C_1\).
+Así, \(u=1+Cx^2\), y \(\boxed{y=x+Cx^3}\), incluido \(C=0\).
+\cab{Ejercicios}
+\begin{enumerate}
+\item Traslade y resuelva \((2x-y-4)\,\dd x+(x-1)\,\dd y=0\), \(x>1\).
+\item Resuelva por exactitud \((2xy+2x)\,\dd x+(x^2+4y)\,\dd y=0\).
+\item Encuentre \(\mu(x)\) y resuelva \(4y\,\dd x+2x\,\dd y=0\), \(x>0\).
+\item Resuelva \(2y'+4y=8x\) por factor integrante.
+\end{enumerate}
+\cab{Soluciones}
+{\color{solucion}
+\textbf{1.} El cero común es \((1,-2)\). Con \(X=x-1,\ Y=y+2\), queda \(Y'=Y/X-2\). \(Y=Xu\) da \(Xu'=-2\); luego \(\boxed{y=-2+(x-1)(C-2\ln(x-1))}\).
+
+\textbf{2.} \(M_y=N_x=2x\). \(\Phi=x^2y+x^2+h(y)\); \(h'=4y\), luego \(\boxed{x^2y+x^2+2y^2=C}\) en ramas admisibles.
+
+\textbf{3.} \(r=(4-2)/(2x)=1/x\); \(\mu=e^{\ln x}=x\). La exacta tiene \(\Phi=2x^2y=C_1\); \(\boxed{y=C/x^2}\).
+
+\textbf{4.} \(p=2,q=4x\); \(\mu=e^{2x}\). \(\mu y=\int4xe^{2x}\dd x+C=e^{2x}(2x-1)+C\). Así \(\boxed{y=2x-1+Ce^{-2x}}\).
+}
+
+\refmetodo{Referencia: Zill, §§ 2.3–2.5, pp. 56–76; extensión de traslación afín. Beamer aprobado C02.}
+\end{document}

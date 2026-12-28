@@ -1,0 +1,74 @@
+\input{plantillas/apuntes/base.tex}
+\renewcommand{\NombreMaterial}{Preparación docente}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Preparación docente - C03}}
+\begin{document}
+\encabezado{C03}{Leibniz, Bernoulli y reducción de orden}
+{\small\color{gris}\textsf{Uso del profesor · Versión para revisión}}
+
+\cab{Preguntas para conducir la clase}
+¿Qué se integra en los exponentes? Solo \(p(x)\), y se deja una constante final. ¿Por qué \(u=y^{1-n}\)? Su derivada absorbe \(y^{-n}y'\). ¿Qué variable falta en reducción? \(y\), no \(x\). Pedir identificar método y normalizar antes de sustituir.
+
+\cab{Ejercicios alternativos con solución}
+\textbf{1.} Resuelva \(y'+4y=xe^{-4x}\), \(y(0)=1\).
+\begin{solucion}
+\(y=e^{-4x}(\int x\dd x+C)=e^{-4x}(1+x^2/2)\).
+\end{solucion}
+
+\textbf{2.} Resuelva \(y'+2y=3y^2\), \(y(0)=2/3\).
+\begin{solucion}
+\(u=1/y\), \(u'-2u=-3\), \(u=3/2+Ce^{2x}\); \(C=0\), \(y=2/3\).
+\end{solucion}
+
+\textbf{3.} Resuelva \(y''=6x,\ y(0)=2,\ y'(0)=-1\).
+\begin{solucion}
+\(u=3x^2-1\); \(y=x^3-x+2\).
+\end{solucion}
+
+\cab{Errores frecuentes y decisiones de conducción}
+Usar \(p,q\) sin dividir por el coeficiente principal; cambiar el signo de \(1-n\); incluir \(y=0\) cuando \(1/y\) no existe; olvidar recuperar \(y\) o la segunda constante. El control ocupa el bloque previsto y no aparece en las diapositivas.
+Los ejercicios alternativos sustituyen o refuerzan actividades del Beamer según necesidad; no se agregan automáticamente al tiempo previsto.
+
+\refmetodo{Referencia: Zill, §§ 2.3, 2.5, 4.10, pp. 56–64, 73–76, 188–192. Beamer aprobado y guía original de la unidad.}
+
+\clearpage
+\encabezado{C03}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos}}
+Sesión de 120 minutos: 110 planificados y 10 de reserva. Los minutos indican el inicio previsto, no plazos rígidos.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto}&\textbf{Actividad}\\
+\midrule
+0 & Control 1 (instrumento independiente, no aparece en Beamer)\\
+30 & Portada\\
+30 & Repaso y objetivos\\
+35 & Motivación: resolver una ecuación lineal\\
+37 & Deducción de la fórmula de Leibniz\\
+40 & Cómo aplicar la fórmula de Leibniz\\
+43 & Ejemplo: aplicar la fórmula de Leibniz\\
+46 & Ejemplo: resolver el problema de valor inicial\\
+48 & Ejercicio: fórmula de Leibniz\\
+56 & Solución del ejercicio: fórmula de Leibniz\\
+60 & Ecuación de Bernoulli: motivación y definición\\
+62 & Cómo resolver una ecuación de Bernoulli\\
+65 & Por qué funciona la sustitución de Bernoulli\\
+68 & Ejemplo: transformar una ecuación de Bernoulli\\
+71 & Ejemplo: resolver y recuperar \(y\)\\
+74 & Ejercicio: ecuación de Bernoulli\\
+82 & Solución del ejercicio: ecuación de Bernoulli\\
+85 & Motivación: reducir el orden de una EDO\\
+87 & Cómo reducir el orden cuando no aparece \(y\)\\
+89 & Ejemplo: reducción de orden\\
+92 & Ejercicio: reducción de orden\\
+98 & Solución del ejercicio: reducción de orden\\
+100 & Cierre\\
+110 & Ejercicio propuesto\\
+110 & Referencia\\
+110--120 & Reserva de seguridad.\\
+\bottomrule
+\end{tabularx}
+}
+\end{document}

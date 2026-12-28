@@ -1,0 +1,80 @@
+\input{plantillas/apuntes/base.tex}
+\renewcommand{\NombreMaterial}{Preparación docente}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Preparación docente - C07}}
+\begin{document}
+\encabezado{C07}{Independencia lineal y Wronskiano}
+{\small\color{gris}\textsf{Uso del profesor · Versión para revisión}}
+
+\cab{Preguntas para conducir la clase}
+¿Cuántas funciones necesita una base? El orden de la EDO regular. ¿Cuándo un Wronskiano nulo permite concluir dependencia? Cuando se trata de las soluciones de una misma EDO regular con la hipótesis de orden indicada, o hay prueba adicional. Pedir reconstruir la matriz sin mirar la fórmula.
+
+\cab{Ejercicios alternativos con solución}
+\textbf{1.} Determine por definición si \(x,x^2,4x-x^2\) son independientes.
+\begin{solucion}
+\(4x-x^2-(4x-x^2)=0\) con constantes \(4,-1,-1\); dependientes.
+\end{solucion}
+
+\textbf{2.} Calcule \(W(e^{4x},e^{-2x})\).
+\begin{solucion}
+\(W=(-2-4)e^{2x}=-6e^{2x}\ne0\).
+\end{solucion}
+
+\textbf{3.} Con las soluciones dadas \(\cos3x,\sin3x\) de \(y''+9y=0\), resuelva \(y(0)=2,y'(0)=-3\).
+\begin{solucion}
+\(W=3\ne0\); \(A=2,3B=-3\), \(y=2\cos3x-\sin3x\).
+\end{solucion}
+
+\cab{Errores frecuentes y decisiones de conducción}
+Confundir independencia de funciones con independencia de valores en un único punto; invertir filas y columnas inconsistentemente; deducir dependencia por \(W(0)=0\) para funciones arbitrarias. Mantener existencia y unicidad como antecedente breve; priorizar definición, determinantes y bases.
+Los ejercicios alternativos sustituyen o refuerzan actividades del Beamer según necesidad; no se agregan automáticamente al tiempo previsto.
+
+\refmetodo{Referencia: Zill, § 4.1, pp. 119–131. Beamer aprobado y guía original de la unidad.}
+
+\clearpage
+\encabezado{C07}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos}}
+Sesión de 120 minutos: 110 planificados y 10 de reserva. Los minutos indican el inicio previsto, no plazos rígidos.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto}&\textbf{Actividad}\\
+\midrule
+0 & Portada\\
+0 & Repaso y objetivos\\
+5 & EDO lineal de orden superior\\
+10 & Existencia y unicidad para el PVI lineal\\
+14 & Ejemplo: intervalo garantizado\\
+18 & Superposición de soluciones\\
+22 & Motivación: soluciones redundantes\\
+25 & Independencia y dependencia lineal\\
+29 & Cómo aplicar la definición\\
+33 & Ejemplo: reconocer dependencia\\
+37 & Ejemplo: demostrar independencia\\
+41 & Ejercicio: independencia mediante la definición\\
+49 & Solución del ejercicio: independencia mediante la definición\\
+52 & Wronskiano: definición general\\
+57 & Wronskianos de dos y tres funciones\\
+60 & Criterio general de independencia\\
+64 & Cómo calcular y utilizar el Wronskiano\\
+67 & Ejemplo: Wronskiano de dos funciones\\
+71 & Ejemplo: Wronskiano de tres funciones\\
+75 & Ejercicio: construcción del Wronskiano\\
+83 & Solución del ejercicio: construcción del Wronskiano\\
+86 & Conjunto fundamental de soluciones\\
+89 & Wronskiano de soluciones de una misma EDO\\
+92 & Cómo construir la familia general a partir de una base\\
+94 & Ejemplo: familia general y PVI\\
+98 & Ejercicio: base de soluciones\\
+105 & Solución del ejercicio: base de soluciones\\
+107 & Cierre\\
+110 & Ejercicio propuesto: independencia y Wronskiano\\
+110 & Ejemplo: limitaciones del Wronskiano\\
+110 & Referencia\\
+110--120 & Reserva de seguridad.\\
+\bottomrule
+\end{tabularx}
+}
+\end{document}

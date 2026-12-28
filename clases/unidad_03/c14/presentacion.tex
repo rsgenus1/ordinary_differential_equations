@@ -21,7 +21,11 @@ Si \(F(s)=\Lap\{f(t)\}\), entonces
 \]
 en la región de convergencia correspondiente (si \(F(s)\) existe para \(s>c\), la nueva existe para \(s>c+a\)). Basta escribir \(e^{-st}e^{at}=e^{-(s-a)t}\) en la definición.
 \par\medskip
-Para invertir, reconocer \(F(s-a)\), obtener \(f(t)\) de la tabla y multiplicar por \(e^{at}\).
+La barra indica sustituir todas las apariciones de la variable:
+\[
+F(s-a)=\left.F(s)\right|_{s\to s-a}.
+\]
+Para invertir, recuperar \(f(t)\) de la tabla y multiplicar por \(e^{at}\).
 \end{frame}
 
 \Actividad{38}{ejemplo}
@@ -34,7 +38,8 @@ F(s)=\frac{s}{s^2+4},\qquad f(t)=\Lap^{-1}\{F(s)\}=\cos2t.
 \]
 Ahora identificamos \(a=-1\), pues
 \[
-G(s)=F(s-a)=F(s+1)=\frac{s+1}{(s+1)^2+4}.
+G(s)=F(s-a)=\left.\frac{s}{s^2+4}\right|_{s\to s+1}
+=\frac{s+1}{(s+1)^2+4}.
 \]
 \textbf{Conclusión.} Aplicamos el primer teorema:
 \[
@@ -78,6 +83,7 @@ Por tanto,
 \[
 \boxed{\Lap\{H(t-a)f(t-a)\}=e^{-as}F(s).}
 \]
+Aquí \(f(t-a)=\left.f(t)\right|_{t\to t-a}\): trasladamos toda la función.
 En particular, \(\Lap\{H(t-a)\}=e^{-as}/s\), para \(s>0\).
 \end{frame}
 
@@ -103,7 +109,10 @@ Primero invertimos solo \(F(s)\):
 \[
 f(t)=\Lap^{-1}\{F(s)\}=\sin t.
 \]
-Después sustituimos \(t\) por \(t-a\): \(f(t-a)=\sin(t-2)\).
+Después sustituimos \(t\) por \(t-a\):
+\[
+f(t-2)=\left.\sin t\right|_{t\to t-2}=\sin(t-2).
+\]
 \par\medskip
 \textbf{Conclusión.} Por el segundo teorema,
 \[
@@ -123,7 +132,7 @@ La entrada se activa en \(1\) y se desactiva en \(4\):
 \[
 f(t)=3[H(t-1)-H(t-4)].
 \]
-La función base para ambos escalones es \(h(t)=1\), con \(\Lap\{h\}=1/s\). Como \(h(t-a)=1\), el segundo teorema da
+La función base para ambos escalones es \(h(t)=1\), con \(\Lap\{h\}=1/s\). Como \(h(t-a)=\left.1\right|_{t\to t-a}=1\), el segundo teorema da
 \[
 \begin{aligned}
 \Lap\{H(t-1)\}&=e^{-s}\frac1s,\\
@@ -147,7 +156,8 @@ F(s)=\frac1{s^2+9}=\frac13\frac3{s^2+9},
 \]
 Luego reconocemos la traslación:
 \[
-G(s)=F(s-a)=F(s-2),\qquad a=2.
+G(s)=F(s-a)=\left.\frac1{s^2+9}\right|_{s\to s-2}
+=\frac1{(s-2)^2+9},\quad a=2.
 \]
 Por el primer teorema,
 \[
@@ -247,7 +257,11 @@ Invertimos primero el factor racional:
 \[
 f(t)=\Lap^{-1}\{F(s)\}=\tfrac12\sin2t.
 \]
-Sustituimos \(t\) por \(t-1\): \(f(t-1)=\tfrac12\sin(2(t-1))\).
+Sustituimos \(t\) por \(t-1\):
+\[
+f(t-1)=\left.\tfrac12\sin2t\right|_{t\to t-1}
+=\tfrac12\sin(2(t-1)).
+\]
 \par\medskip
 \textbf{Conclusión.} Por el segundo teorema,
 \[
@@ -269,7 +283,10 @@ Y=e^{-as}F(s),\quad a=2,\quad F(s)=\frac1{s+3}.
 \]
 Primero obtenemos \(f(t)=\Lap^{-1}\{F(s)\}=e^{-3t}\).
 \par\medskip
-Después sustituimos \(t\) por \(t-2\): \(f(t-2)=e^{-3(t-2)}\).
+Después sustituimos \(t\) por \(t-2\):
+\[
+f(t-2)=\left.e^{-3t}\right|_{t\to t-2}=e^{-3(t-2)}.
+\]
 \[
 \boxed{y(t)=\Lap^{-1}\{e^{-as}F(s)\}=H(t-a)f(t-a)
 =H(t-2)e^{-3(t-2)}}.

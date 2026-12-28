@@ -39,8 +39,10 @@ F(s)=\frac12\left(\frac1s-\frac1{s+2}\right),
 Trasladamos la misma función base con \(a=1\) y con \(a=3\):
 \[
 \begin{aligned}
-f(t-1)&=\tfrac12(1-e^{-2(t-1)}),\\
-f(t-3)&=\tfrac12(1-e^{-2(t-3)}).
+f(t-1)&=\left.\tfrac12(1-e^{-2t})\right|_{t\to t-1}
+=\tfrac12(1-e^{-2(t-1)}),\\
+f(t-3)&=\left.\tfrac12(1-e^{-2t})\right|_{t\to t-3}
+=\tfrac12(1-e^{-2(t-3)}).
 \end{aligned}
 \]
 Por linealidad y el segundo teorema,
@@ -84,7 +86,10 @@ Primero invertimos \(F(s)\) mediante convolución:
 \[
 f(t)=\Lap^{-1}\{F(s)\}=\int_0^t\sin(t-u)\,\dd u=1-\cos t.
 \]
-Luego trasladamos \(f(t)\): \(f(t-a)=f(t-2)=1-\cos(t-2)\).
+Luego trasladamos \(f(t)\):
+\[
+f(t-a)=\left.(1-\cos t)\right|_{t\to t-2}=1-\cos(t-2).
+\]
 \par\medskip
 Por el segundo teorema,
 \[

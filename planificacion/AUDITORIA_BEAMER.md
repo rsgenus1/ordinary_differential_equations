@@ -341,7 +341,7 @@
 ### Observaciones
 
 - Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
-- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Pendiente de confirmación docente.
+- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Se usa la barra de sustitución con flecha en ambos teoremas y sus aplicaciones. Pendiente de confirmación docente.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
@@ -373,7 +373,7 @@
 ### Observaciones
 
 - Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
-- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Pendiente de confirmación docente.
+- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Se usa la barra de sustitución con flecha en ambos teoremas y sus aplicaciones. Pendiente de confirmación docente.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.

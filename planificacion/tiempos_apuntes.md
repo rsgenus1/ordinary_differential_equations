@@ -230,16 +230,18 @@ Los ejercicios propuestos son para casa. Los contenidos complementarios pueden o
 | 0 | Control 2 (instrumento independiente, no aparece en Beamer) |
 | 30 | Portada |
 | 30 | Repaso y objetivos |
-| 35 | Motivación: pasar de homogénea a no homogénea |
-| 38 | Cómo construir la solución general |
-| 41 | Ejemplo: término polinómico |
-| 45 | Ejercicio: solución general no homogénea |
-| 52 | Solución del ejercicio: solución general no homogénea |
-| 55 | Motivación: coeficientes indeterminados |
-| 58 | Elegir el ensayo sin resonancia |
-| 61 | Cómo determinar los coeficientes |
-| 64 | Ejemplo: respuesta trigonométrica |
-| 69 | Ejercicio: coeficientes indeterminados |
+| 34 | Operador diferencial lineal |
+| 37 | Ejemplo: escribir y aplicar operadores |
+| 40 | Motivación: pasar de homogénea a no homogénea |
+| 43 | Cómo construir la solución general |
+| 46 | Ejemplo: término polinómico |
+| 49 | Ejercicio: solución general no homogénea |
+| 55 | Solución del ejercicio: solución general no homogénea |
+| 57 | Motivación: coeficientes indeterminados |
+| 60 | Elegir el ensayo sin resonancia |
+| 63 | Cómo determinar los coeficientes |
+| 66 | Ejemplo: respuesta trigonométrica |
+| 70 | Ejercicio: coeficientes indeterminados |
 | 77 | Solución del ejercicio: coeficientes indeterminados |
 | 80 | Motivación: resonancia y anuladores |
 | 83 | Cómo corregir el ensayo cuando hay resonancia |
@@ -251,9 +253,7 @@ Los ejercicios propuestos son para casa. Los contenidos complementarios pueden o
 | 110 | Limitaciones del método |
 | 110 | Referencia |
 
-Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.
-
-Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
+Distribución: 0–30 control; 30–34 repaso; 34–40 definición y ejemplos de operadores diferenciales; 40–57 estructura de la solución no homogénea; 57–80 coeficientes indeterminados; 80–100 resonancia y anuladores; 100–110 cierre; 110–120 reserva. Los tiempos son orientativos. La notación de operadores se explica antes de utilizarla en el método.
 
 ## Clase 10
 

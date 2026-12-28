@@ -6,12 +6,50 @@
 
 \Actividad{30}{tema}
 \begin{frame}{Repaso y objetivos}
-Resuelva \(y''-y=0\) mediante el polinomio característico. ¿Qué ocurre al aplicar \(D-1\) a \(e^x\)?
+Resuelva \(y''-y=0\) mediante el polinomio característico. ¿Qué ocurre al restar una función de su derivada cuando \(y=e^x\)?
 \par\medskip
 Hoy resolveremos ecuaciones no homogéneas con coeficientes constantes, seleccionando una forma adecuada para la solución particular.
 \end{frame}
 
-\Actividad{35}{tema}
+\Actividad{34}{tema}
+\begin{frame}{Operador diferencial lineal}
+Un \textbf{operador diferencial} transforma una función en otra mediante una expresión que depende de la función y sus derivadas.
+\par\medskip
+Denotamos por \(D\) al operador derivación y por \(D^k\) a su aplicación sucesiva \(k\) veces:
+\[
+Dy=y',\qquad D^2y=D(Dy)=y'',\qquad D^0y=y.
+\]
+En particular, un operador diferencial lineal de orden \(n\) se escribe
+\[
+L=a_n(x)D^n+\cdots+a_1(x)D+a_0(x),
+\]
+\[
+L[y]=a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y.
+\]
+Aquí \(a_n(x)\) no es idénticamente cero. La notación actúa sobre funciones suficientemente derivables.
+\end{frame}
+
+\Actividad{37}{ejemplo}
+\begin{frame}{Ejemplo: escribir y aplicar operadores}
+\textbf{Objetivo.} Traducir entre las dos notaciones.
+\[
+\begin{aligned}
+y''-3y'+2y=0
+&\iff (D^2-3D+2)y=0,\\
+(D^3+4D)y=\sin x
+&\iff y'''+4y'=\sin x.
+\end{aligned}
+\]
+Con coeficientes constantes, el polinomio \(P(r)=r^2-3r+2\) da el operador \(P(D)=D^2-3D+2\).
+\par\medskip
+También podemos aplicar un operador a una función:
+\[
+(D-1)e^x=De^x-e^x=e^x-e^x=0.
+\]
+\textbf{Conclusión.} Un operador actúa sobre una función; el polinomio característico se evalúa en un número.
+\end{frame}
+
+\Actividad{40}{tema}
 \begin{frame}{Motivación: pasar de homogénea a no homogénea}
 Ya sabemos resolver \(P(D)y=0\). Queremos resolver, por ejemplo,
 \[
@@ -24,7 +62,7 @@ El lado derecho impide aplicar directamente el método anterior. Si encontramos 
 Así basta encontrar una particular y la familia general de la homogénea asociada.
 \end{frame}
 
-\Actividad{38}{tema}
+\Actividad{43}{tema}
 \begin{frame}{Cómo construir la solución general}
 \begin{enumerate}
 \item Resolver la ecuación homogénea asociada \(P(D)y=0\).
@@ -34,34 +72,41 @@ Así basta encontrar una particular y la familia general de la homogénea asocia
 \end{enumerate}\par\medskip La diferencia de dos particulares resuelve la homogénea. Por eso no necesitamos todas las particulares.
 \end{frame}
 
-\Actividad{41}{ejemplo}
+\Actividad{46}{ejemplo}
 \begin{frame}{Ejemplo: término polinómico}
 \textbf{Objetivo.} Resolver \(y''+y=2x+3\).
 \par\medskip
-\textbf{Resolución.} La homogénea da \(y_h=C_1\cos x+C_2\sin x\).
-Como el término derecho es lineal en \(x\), ensayamos \(y_p=Ax+B\). Entonces
+\textbf{Resolución.} La homogénea \(P(D)y=(D^2+1)y=0\) da \(y_h=C_1\cos x+C_2\sin x\).
+Ensayamos \(y_p=Ax+B\) porque el término derecho es lineal en \(x\). Entonces
 \[
-y_p''+y_p=Ax+B=2x+3,
+P(D)y_p=y_p''+y_p=0+(Ax+B)=2x+3,
 \]
 de donde \(A=2,\ B=3\).
 \par\medskip
-\textbf{Conclusión.} \(\boxed{y=C_1\cos x+C_2\sin x+2x+3}\), en \(\R\).
+\textbf{Conclusión.} \(y=y_h+y_p\):
+\[
+\boxed{y=C_1\cos x+C_2\sin x+2x+3},\quad x\in\R.
+\]
 \end{frame}
 
-\Actividad{45}{ejercicio}
+\Actividad{49}{ejercicio}
 \begin{frame}{Ejercicio: solución general no homogénea}
 \E{Halle una particular de \(y''-y=4x\) y escriba la familia general.}
 \end{frame}
 
-\Actividad{52}{solucion}
+\Actividad{55}{solucion}
 \begin{frame}{Solución del ejercicio: solución general no homogénea}
-La homogénea tiene raíces \(1,-1\). Para \(y_p=Ax+B\) se obtiene \(-Ax-B=4x\), así que \(A=-4,\ B=0\).
+La homogénea tiene \(P(r)=r^2-1=(r-1)(r+1)\); luego \(y_h=C_1e^x+C_2e^{-x}\). Ensayamos \(y_p=Ax+B\):
 \[
-\boxed{y=C_1e^x+C_2e^{-x}-4x.}
+P(D)y_p=y_p''-y_p=-(Ax+B)=4x.
+\]
+Así \(A=-4,\ B=0\) y \(y_p=-4x\). Por tanto,
+\[
+\boxed{y=y_h+y_p=C_1e^x+C_2e^{-x}-4x.}
 \]
 \end{frame}
 
-\Actividad{55}{tema}
+\Actividad{57}{tema}
 \begin{frame}{Motivación: coeficientes indeterminados}
 Si el término derecho es un polinomio, una exponencial o una combinación trigonométrica, sus derivadas permanecen en un conjunto de funciones del mismo tipo.
 \par\medskip
@@ -70,7 +115,7 @@ Queremos elegir una expresión con coeficientes desconocidos que pueda producir 
 Por ejemplo, aunque \(g=\cos x\), incluimos \(A\cos x+B\sin x\) porque la derivada del coseno introduce un seno.
 \end{frame}
 
-\Actividad{58}{tema}
+\Actividad{60}{tema}
 \begin{frame}{Elegir el ensayo sin resonancia}
 \[
 \begin{array}{c|c}
@@ -85,7 +130,7 @@ e^{ax}\cos bx,\ e^{ax}\sin bx&e^{ax}(A\cos bx+B\sin bx)
 Si el término trigonométrico lleva un polinomio de grado \(m\), use dos polinomios de grado a lo más \(m\) en lugar de \(A,B\). Para sumas, combine los ensayos.
 \end{frame}
 
-\Actividad{61}{tema}
+\Actividad{63}{tema}
 \begin{frame}{Cómo determinar los coeficientes}
 \begin{enumerate}
 \item Identificar el tipo de \(g(x)\) y el polinomio característico.
@@ -96,32 +141,40 @@ Si el término trigonométrico lleva un polinomio de grado \(m\), use dos polino
 \end{enumerate}
 \end{frame}
 
-\Actividad{64}{ejemplo}
+\Actividad{66}{ejemplo}
 \begin{frame}{Ejemplo: respuesta trigonométrica}
 \textbf{Objetivo.} Encontrar una particular de \(y''+y'=2\cos x\).
 \par\medskip
-\textbf{Resolución.} Ensayamos \(y_p=A\cos x+B\sin x\). No hay raíces \(\pm i\) en \(P(r)=r^2+r\).
+\textbf{Resolución.} En la tabla, \(a=0,\ b=1\):
 \[
-y_p''+y_p'=(-A+B)\cos x+(-B-A)\sin x.
+y_p=e^{ax}(A\cos bx+B\sin bx)=A\cos x+B\sin x.
+\]
+No hay raíces \(\pm i\) en \(P(r)=r^2+r\).
+\[
+P(D)y_p=y_p''+y_p'=(-A+B)\cos x+(-B-A)\sin x.
 \]
 Igualamos coeficientes: \(-A+B=2,\ -B-A=0\). Resulta \(A=-1,\ B=1\).
 \par\medskip
 \textbf{Conclusión.} \(\boxed{y_p=-\cos x+\sin x}\), en \(\R\).
 \end{frame}
 
-\Actividad{69}{ejercicio}
+\Actividad{70}{ejercicio}
 \begin{frame}{Ejercicio: coeficientes indeterminados}
 \E{Halle una particular de \(y''-3y'+2y=e^{3x}\) y escriba la familia general.}
 \end{frame}
 
 \Actividad{77}{solucion}
 \begin{frame}{Solución del ejercicio: coeficientes indeterminados}
-Las raíces homogéneas son \(1,2\). El ensayo \(Ae^{3x}\) no coincide con ellas. Al sustituir:
+Las raíces de \(P(r)=r^2-3r+2\) son \(1,2\). El ensayo de la tabla es \(y_p=e^{ax}Q_0(x)=Ae^{3x}\), con \(a=3\).
 \[
-(9-9+2)Ae^{3x}=e^{3x},\quad A=\tfrac12.
+\begin{aligned}
+P(D)y_p&=y_p''-3y_p'+2y_p\\
+&=(9-9+2)Ae^{3x}=e^{3x}.
+\end{aligned}
 \]
+Resulta \(A=\tfrac12\). Por tanto,
 \[
-\boxed{y=C_1e^x+C_2e^{2x}+\tfrac12e^{3x}.}
+\boxed{y=y_h+y_p=C_1e^x+C_2e^{2x}+\tfrac12e^{3x}.}
 \]
 \end{frame}
 
@@ -152,9 +205,13 @@ Aplicar \(A(D)\) a \(P(D)y=g\) da \(A(D)P(D)y=0\), una ecuación homogénea ampl
 \begin{frame}{Ejemplo: resonancia}
 \textbf{Objetivo.} Resolver \(y''-2y'+y=e^x\).
 \par\medskip
-\textbf{Resolución.} Como \(P(r)=(r-1)^2\), la multiplicidad de \(1\) es dos. Ensayamos \(y_p=Ax^2e^x\).
+\textbf{Resolución.} Como \(P(r)=(r-1)^2\), la raíz \(a=1\) tiene multiplicidad \(s=2\). El ensayo corregido es
 \[
-(D-1)^2(Ax^2e^x)=2Ae^x.
+y_p=x^s e^{ax}Q_0(x)=x^2Ae^x.
+\]
+Aplicamos el operador de la EDO:
+\[
+P(D)y_p=(D-1)^2(Ax^2e^x)=2Ae^x.
 \]
 Igualamos a \(e^x\): \(A=1/2\).
 \par\medskip
@@ -168,9 +225,13 @@ Igualamos a \(e^x\): \(A=1/2\).
 
 \Actividad{98}{solucion}
 \begin{frame}{Solución del ejercicio: resonancia trigonométrica}
-Las raíces \(\pm2i\) son simples. Ensayamos \(y_p=x(A\cos2x+B\sin2x)\).
+Las raíces \(a\pm ib=0\pm2i\) de \(P(r)=r^2+4\) tienen multiplicidad \(s=1\). Por la regla de resonancia,
 \[
-y_p''+4y_p=-4A\sin2x+4B\cos2x.
+y_p=x^s e^{ax}(A\cos bx+B\sin bx)
+=x(A\cos2x+B\sin2x).
+\]
+\[
+P(D)y_p=y_p''+4y_p=-4A\sin2x+4B\cos2x.
 \]
 Igualando coeficientes, \(A=0,\ B=1/4\). Por tanto,
 \[

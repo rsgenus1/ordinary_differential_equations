@@ -3,7 +3,7 @@
 - 120 minutos por sesión; 110 planificados y 10 de margen.
 - Ordinaria: 10 repaso + 90 ciclos + 10 cierre + 10 margen.
 - Con control: 30 control + 5 repaso + 65 ciclos + 10 cierre + 10 margen. Duración de controles 2 y 3 asumida provisionalmente.
-- Los ejemplos y ejercicios de las presentaciones son originales; las guías referenciales se auditarán y ampliarán al final.
+- Los ejemplos y ejercicios de las presentaciones son originales; las guías referenciales se han ampliado y ajustado al temario, con auditoría en `AUDITORIA_GUIAS.md`; su aprobación está pendiente.
 
 | Sesión | Contenido | Tipo |
 |---|---|---|

@@ -420,4 +420,4 @@ Formato de C01 (dos páginas) aceptado como modelo por el docente. Colección co
 
 ## Estado de las guías
 
-Las tres guías originales aportadas son la base de trabajo. En `main` no constan aún fuentes ni PDF de las guías ampliadas. Pendiente: auditar los incisos originales, ampliar aproximadamente un 50 %, respetar el temario de cada unidad aprobado y compilar/publicar las nuevas versiones sin alterar los originales. Metas provisionales: 90, 92 y 93 incisos.
+Las tres guías originales aportadas son la base de trabajo. Las versiones ampliadas contienen 90, 92 y 93 incisos con soluciones y pistas, pendientes de aprobación docente. Los originales no se alteran. Véase [auditoría de las guías](AUDITORIA_GUIAS.md).

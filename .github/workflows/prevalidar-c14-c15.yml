@@ -1,4 +1,4 @@
-name: Precompilar clases 14 y 15: traslaciones y series
+name: "Precompilar clases 14 y 15: traslaciones y series"
 on:
   push:
     branches: [revision-c15-series-radio]

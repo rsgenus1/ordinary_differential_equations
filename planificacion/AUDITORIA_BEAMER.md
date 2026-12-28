@@ -15,7 +15,7 @@
 | 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Aprobada |
 | 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Revisada; ajustes pedagógicos solicitados, pendiente de confirmación |
 | 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Revisada con definición y ejemplos de operadores; pendiente de aprobación |
-| 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Adecuada al estándar; pendiente de aprobación docente |
+| 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Revisada; fórmulas explícitas, pendiente de confirmación |
 | 13 | [Transformada de Laplace, inversa y PVI](../material_compilado/presentaciones/c13.pdf) | Redistribuida; pendiente de aprobación docente |
 | 14 | [Traslaciones, convolución e impulsos](../material_compilado/presentaciones/c14.pdf) | Redistribuida; pendiente de aprobación docente |
 | 15 | [Aplicaciones de Laplace y series de potencias](../material_compilado/presentaciones/c15.pdf) | Redistribuida; pendiente de aprobación docente |
@@ -277,6 +277,7 @@
 ### Observaciones
 
 - Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
+- Ajuste solicitado: recuperar explícitamente las fórmulas de W, u₁', u₂', y_p y y_h+y_p; en masa-resorte recuperar modelo, polinomio, frecuencia, amplitud, período y discriminante antes de sustituir. Sin cambios de contenidos ni tiempos. Pendiente de confirmación docente.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.

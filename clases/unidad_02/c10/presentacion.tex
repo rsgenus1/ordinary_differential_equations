@@ -60,14 +60,16 @@ El determinante es el Wronskiano \(W\ne0\), de donde
 \begin{frame}{Ejemplo: resolver fuera de la tabla de ensayos}
 \textbf{Objetivo.} Resolver \(y''+y=\sec x\) en \((-\pi/2,\pi/2)\).
 \par\medskip
-\textbf{Resolución.} La ecuación está normalizada, \(g=\sec x\). La base homogénea es \(y_1=\cos x,\ y_2=\sin x\) y
+\textbf{Resolución.} La ecuación está normalizada: \(g(x)=\sec x\). La base homogénea es \(y_1=\cos x,\ y_2=\sin x\).
 \[
-W=\cos^2x+\sin^2x=1.
+W=y_1y_2'-y_1'y_2=\cos^2x+\sin^2x=1.
 \]
-Por las fórmulas:
+Aplicamos las fórmulas de variación de parámetros:
 \[
-u_1'=-\sin x\sec x=-\tan x,\quad
-u_2'=\cos x\sec x=1.
+\begin{aligned}
+u_1'&=-\frac{y_2g}{W}=-\frac{\sin x\sec x}{1}=-\tan x,\\
+u_2'&=\frac{y_1g}{W}=\frac{\cos x\sec x}{1}=1.
+\end{aligned}
 \]
 \end{frame}
 
@@ -75,13 +77,14 @@ u_2'=\cos x\sec x=1.
 \begin{frame}{Ejemplo: integrar y formar la solución}
 \textbf{Resolución (continuación).} Integramos:
 \[
-u_1=\ln(\cos x),\qquad u_2=x.
+u_1=\int u_1'\,\dd x=\ln(\cos x),\qquad
+u_2=\int u_2'\,\dd x=x.
 \]
 En el intervalo elegido, \(\cos x>0\). Por ello
 \[
-y_p=\cos x\ln(\cos x)+x\sin x.
+y_p=u_1y_1+u_2y_2=\cos x\ln(\cos x)+x\sin x.
 \]
-\textbf{Conclusión.} La familia general es
+\textbf{Conclusión.} Usamos \(y=C_1y_1+C_2y_2+y_p\):
 \[
 \boxed{y=C_1\cos x+C_2\sin x+\cos x\ln(\cos x)+x\sin x}
 \]
@@ -95,14 +98,20 @@ en \((-\pi/2,\pi/2)\).
 
 \Actividad{42}{solucion}
 \begin{frame}{Solución del ejercicio: variación de parámetros}
-Como \(W=1\) y \(g=1/x\),
+Identificamos \(g=1/x,\ y_1=1,\ y_2=x\).
 \[
-u_1'=-1,\quad u_2'=1/x,\quad
-u_1=-x,\quad u_2=\ln x.
+\begin{aligned}
+W&=y_1y_2'-y_1'y_2=1,\\
+u_1'&=-\frac{y_2g}{W}=-\frac{x(1/x)}1=-1,\qquad
+u_2'=\frac{y_1g}{W}=\frac{1(1/x)}1=\frac1x.
+\end{aligned}
 \]
-La particular es \(y_p=-x+x\ln x\).
+Integramos: \(u_1=-x,\ u_2=\ln x\).
 \[
-\boxed{y=C_1+C_2x-x+x\ln x,\qquad x>0.}
+y_p=u_1y_1+u_2y_2=-x+x\ln x.
+\]
+\[
+\boxed{y=y_h+y_p=C_1+C_2x-x+x\ln x,\quad x>0.}
 \]
 \end{frame}
 
@@ -162,9 +171,22 @@ Si \(x\) se mide desde el equilibrio, la gravedad constante ya se ha compensado.
 \begin{frame}{Ejemplo: movimiento libre no amortiguado}
 \textbf{Objetivo.} Para \(m=2\), \(k=18\), \(c=0\) y \(F=0\), hallar el movimiento con \(x(0)=0.1\) m y \(x'(0)=0\).
 \par\medskip
-\textbf{Resolución.} La EDO es \(x''+9x=0\). Sus raíces son \(\pm3i\); la familia es \(A\cos3t+B\sin3t\). Los datos dan \(A=0.1,\ 3B=0\).
+\textbf{Resolución.} Aplicamos el modelo libre:
+\[
+mx''+cx'+kx=2x''+18x=0.
+\]
+El polinomio \(P(r)=mr^2+cr+k=2r^2+18\) tiene raíces \(\pm3i\).
+\[
+\omega=\sqrt{k/m}=\sqrt{18/2}=3,\quad
+x(t)=A\cos(\omega t)+B\sin(\omega t).
+\]
+Los datos dan \(A=0.1,\ 3B=0\).
 \par\medskip
-\textbf{Conclusión.} \(\boxed{x(t)=0.1\cos3t}\) m, \(t\ge0\). Amplitud \(0.1\) m y período \(2\pi/3\) s.
+\textbf{Conclusión.} \(\boxed{x(t)=0.1\cos3t}\) m, \(t\ge0\).
+\[
+\text{Amplitud}=\sqrt{A^2+B^2}=0.1\ \text{m},\quad
+T=\frac{2\pi}{\omega}=\frac{2\pi}{3}\ \text{s}.
+\]
 \end{frame}
 
 \Actividad{60}{ejercicio}
@@ -174,11 +196,18 @@ Si \(x\) se mide desde el equilibrio, la gravedad constante ya se ha compensado.
 
 \Actividad{67}{solucion}
 \begin{frame}{Solución del ejercicio: modelo masa-resorte}
-La ecuación es \(x''+4x=0\), con raíces \(\pm2i\). La familia es \(A\cos2t+B\sin2t\).
+El modelo \(mx''+cx'+kx=x''+4x=0\) tiene raíces \(\pm2i\).
+\[
+\omega=\sqrt{k/m}=\sqrt{4/1}=2.
+\]
+La familia \(x(t)=A\cos(\omega t)+B\sin(\omega t)\) queda \(A\cos2t+B\sin2t\).
 \[
 A=0,\quad 2B=2,\qquad \boxed{x(t)=\sin2t}.
 \]
-La amplitud es \(1\) m y el período es \(\pi\) s.
+\[
+\text{Amplitud}=\sqrt{A^2+B^2}=1\ \text{m},\quad
+T=\frac{2\pi}{\omega}=\pi\ \text{s}.
+\]
 \end{frame}
 
 \Actividad{70}{tema}
@@ -216,7 +245,15 @@ Una vez identificado el régimen, usamos el método característico y los datos 
 \begin{frame}{Ejemplo: amortiguamiento crítico}
 \textbf{Objetivo.} Resolver \(x''+4x'+4x=0\), con \(x(0)=1,\ x'(0)=0\), y clasificar el movimiento.
 \par\medskip
-\textbf{Resolución.} El polinomio es \((r+2)^2\); hay amortiguamiento crítico. Escribimos \(x=(A+Bt)e^{-2t}\). Los datos dan \(A=1,\ B-2A=0\).
+\textbf{Resolución.} Identificamos \(m=1,\ c=4,\ k=4\).
+\[
+\Delta=c^2-4mk=4^2-4(1)(4)=0.
+\]
+Hay amortiguamiento crítico: \(P(r)=mr^2+cr+k=(r+2)^2\), raíz doble \(r=-2\).
+\[
+x=(A+Bt)e^{rt}=(A+Bt)e^{-2t}.
+\]
+Los datos dan \(A=1,\ B-2A=0\).
 \par\medskip
 \textbf{Conclusión.} \(\boxed{x=(1+2t)e^{-2t}}\), para \(t\ge0\).
 \end{frame}
@@ -228,9 +265,16 @@ Una vez identificado el régimen, usamos el método característico y los datos 
 
 \Actividad{97}{solucion}
 \begin{frame}{Solución del ejercicio: clasificar y resolver el movimiento}
-Las raíces son \(-1\pm2i\), así que el movimiento es subamortiguado.
+Con \(m=1,\ c=2,\ k=5\),
 \[
-x=e^{-t}(A\cos2t+B\sin2t).
+\Delta=c^2-4mk=2^2-4(1)(5)=-16.
+\]
+Como \(c>0\), el movimiento es subamortiguado. Las raíces de \(P(r)=r^2+2r+5\) son \(\alpha\pm i\beta=-1\pm2i\).
+\[
+\begin{aligned}
+x&=e^{\alpha t}(A\cos\beta t+B\sin\beta t)\\
+&=e^{-t}(A\cos2t+B\sin2t).
+\end{aligned}
 \]
 Los datos dan \(A=1,\ -A+2B=0\), por lo que \(B=1/2\).
 \[

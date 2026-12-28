@@ -13,7 +13,7 @@
 | 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Aprobada |
 | 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Aprobada |
 | 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Aprobada |
-| 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Adecuada al estándar; pendiente de aprobación docente |
+| 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Revisada; ajustes pedagógicos solicitados, pendiente de confirmación |
 | 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 13 | [Transformada de Laplace, inversa y PVI](../material_compilado/presentaciones/c13.pdf) | Redistribuida; pendiente de aprobación docente |
@@ -208,6 +208,8 @@
 ### Observaciones
 
 - Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
+- Revisión docente favorable del contenido. Ajuste solicitado: recordar las fórmulas generales y hacer explícita la identificación de parámetros y la sustitución en los ejemplos y soluciones. Pendiente de confirmación de esta versión.
+- [ ] Verificar que las aplicaciones recuperen la fórmula general antes de sustituir los datos particulares.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.

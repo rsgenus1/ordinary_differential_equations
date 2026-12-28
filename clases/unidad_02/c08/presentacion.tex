@@ -54,10 +54,10 @@ En particular, para \(x_0\in I\), \(W(x)=W(x_0)e^{-\int_{x_0}^x p(t)\,\dd t}\).
 \begin{frame}{Por qué la segunda solución funciona}
 Al sustituir \(y_2=vy_1\), los términos que contienen \(v\) se anulan porque \(y_1\) ya es solución. Queda
 \[
-y_1v''+(2y_1'+py_1)v'=0.
+y_1v''+(2y_1'+p(x)y_1)v'=0.
 \]
 Esta ecuación para \(v'\) tiene precisamente la solución
-\(v'=e^{-\int p\,\dd x}/y_1^2\).
+\(v'=e^{-\int p(x)\,\dd x}/y_1^2\).
 \par\medskip
 Como el Wronskiano elegido no se anula, la nueva solución es independiente. Aquí la reducción de orden aprovecha una solución conocida, no una variable ausente.
 \end{frame}
@@ -66,11 +66,16 @@ Como el Wronskiano elegido no se anula, la nueva solución es independiente. Aqu
 \begin{frame}{Ejemplo: reducción mediante Abel}
 \textbf{Objetivo.} Obtener una segunda solución de \(y''-2y'+y=0\), con \(y_1=e^x\).
 \par\medskip
-\textbf{Resolución.} Identificamos \(p=-2\). Aplicamos la fórmula:
+\textbf{Resolución.} En la forma normalizada, \(p(x)=-2\) y \(y_1(x)=e^x\), no nula en \(\R\). Aplicamos el procedimiento:
 \[
-v'=\frac{e^{2x}}{e^{2x}}=1,\quad v=x,\quad y_2=xe^x.
+\begin{aligned}
+v'&=\frac{e^{-\int p(x)\,\dd x}}{y_1(x)^2}
+=\frac{e^{2x}}{(e^x)^2}=1,\\
+v&=\int v'\,\dd x=x,\qquad
+y_2=vy_1=xe^x.
+\end{aligned}
 \]
-El Wronskiano es \(e^{2x}\ne0\).
+Por construcción, \(W=y_1^2v'=e^{2x}\ne0\).
 \par\medskip
 \textbf{Conclusión.} \(\boxed{y=(C_1+C_2x)e^x}\), en \(\R\).
 \end{frame}
@@ -82,11 +87,15 @@ El Wronskiano es \(e^{2x}\ne0\).
 
 \Actividad{37}{solucion}
 \begin{frame}{Solución del ejercicio: identidad de Abel}
-En este caso \(p=0\) y \(y_1\ne0\) en \(\R\).
+Identificamos \(p(x)=0\) y \(y_1(x)=e^{2x}\ne0\) en \(\R\).
 \[
-v'=e^{-4x},\qquad v=-\frac14e^{-4x}.
-\]
-Así \(y_2=-e^{-2x}/4\). Podemos multiplicar esta solución por \(-4\) sin perder independencia y usar \(e^{-2x}\).
+\begin{aligned}
+v'&=\frac{e^{-\int p(x)\,\dd x}}{y_1(x)^2}
+=\frac{1}{(e^{2x})^2}=e^{-4x},\\
+v&=\int v'\,\dd x=-\frac14e^{-4x},\\
+y_2&=vy_1=-\frac14e^{-4x}e^{2x}=-\frac14e^{-2x}.
+\end{aligned}
+\] Podemos multiplicar esta solución por \(-4\) sin perder independencia y usar \(e^{-2x}\).
 \[
 \boxed{y=C_1e^{2x}+C_2e^{-2x}.}
 \]
@@ -129,7 +138,15 @@ Así \(P(D)e^{rx}=P(r)e^{rx}\). Cada raíz \(r\) del polinomio produce una soluc
 \begin{frame}{Ejemplo: raíces reales distintas}
 \textbf{Objetivo.} Resolver \(y''-5y'+6y=0\).
 \par\medskip
-\textbf{Resolución.} El polinomio es \(P(r)=r^2-5r+6=(r-2)(r-3)\). Las raíces son simples y distintas: \(2,3\). Las soluciones \(e^{2x},e^{3x}\) son independientes.
+\textbf{Resolución.} Identificamos \(a_2=1,\ a_1=-5,\ a_0=6\):
+\[
+P(r)=a_2r^2+a_1r+a_0=r^2-5r+6=(r-2)(r-3).
+\]
+Las raíces \(r_1=2,\ r_2=3\) son simples. Aplicamos la regla:
+\[
+y_1=e^{r_1x}=e^{2x},\qquad y_2=e^{r_2x}=e^{3x}.
+\]
+Son independientes.
 \par\medskip
 \textbf{Conclusión.} \(\boxed{y=C_1e^{2x}+C_2e^{3x}}\) en \(\R\).
 \end{frame}
@@ -138,7 +155,15 @@ Así \(P(D)e^{rx}=P(r)e^{rx}\). Cada raíz \(r\) del polinomio produce una soluc
 \begin{frame}{Ejemplo: raíces reales repetidas}
 \textbf{Objetivo.} Resolver \(y''+4y'+4y=0\).
 \par\medskip
-\textbf{Resolución.} El polinomio es \(P(r)=(r+2)^2\). La raíz \(-2\) tiene multiplicidad dos; usamos \(e^{-2x},xe^{-2x}\). Esto funciona porque \((D-r)(e^{rx}v)=e^{rx}v'\), y dos aplicaciones anulan un \(v\) lineal.
+\textbf{Resolución.} Con \(a_2=1,\ a_1=4,\ a_0=4\),
+\[
+P(r)=a_2r^2+a_1r+a_0=r^2+4r+4=(r+2)^2.
+\]
+La raíz \(r=-2\) tiene multiplicidad \(m=2\). La regla \(x^je^{rx}\), \(j=0,1\), da
+\[
+y_1=e^{rx}=e^{-2x},\qquad y_2=xe^{rx}=xe^{-2x}.
+\]
+La identidad \((D-r)(e^{rx}v)=e^{rx}v'\) justifica que dos aplicaciones anulen un \(v\) lineal.
 \par\medskip
 \textbf{Conclusión.} \(\boxed{y=(C_1+C_2x)e^{-2x}}\) en \(\R\).
 \end{frame}
@@ -150,13 +175,21 @@ Así \(P(D)e^{rx}=P(r)e^{rx}\). Cada raíz \(r\) del polinomio produce una soluc
 
 \Actividad{67}{solucion}
 \begin{frame}{Solución del ejercicio: raíces reales}
-Primera: \(P(r)=(r-3)(r+2)\), con dos raíces simples.
+Primera:
 \[
-y=C_1e^{3x}+C_2e^{-2x}.
+P(r)=a_2r^2+a_1r+a_0=r^2-r-6=(r-3)(r+2).
 \]
-Segunda: \(P(r)=(r-1)^3\), raíz \(1\) triple.
+Raíces simples \(r_1=3,\ r_2=-2\):
 \[
-y=e^x(C_1+C_2x+C_3x^2).
+y=C_1e^{r_1x}+C_2e^{r_2x}=C_1e^{3x}+C_2e^{-2x}.
+\]
+Segunda:
+\[
+P(r)=a_3r^3+a_2r^2+a_1r+a_0=r^3-3r^2+3r-1=(r-1)^3.
+\]
+Raíz \(r=1\), de multiplicidad \(3\):
+\[
+y=e^{rx}(C_1+C_2x+C_3x^2)=e^x(C_1+C_2x+C_3x^2).
 \]
 Ambas familias están definidas en \(\R\).
 \end{frame}
@@ -193,8 +226,17 @@ x^je^{\alpha x}\cos\beta x,\quad x^je^{\alpha x}\sin\beta x,\quad 0\le j<m.
 \begin{frame}{Ejemplo: raíces complejas}
 \textbf{Objetivo.} Resolver \(y''+4y'+13y=0\).
 \par\medskip
-\textbf{Resolución.} El polinomio es \(P(r)=(r+2)^2+9\), con raíces \(-2\pm3i\). Luego \(\alpha=-2,\ \beta=3\).
-\par\medskip
+\textbf{Resolución.}
+\[
+P(r)=a_2r^2+a_1r+a_0=r^2+4r+13=(r+2)^2+9.
+\]
+Raíces \(r=\alpha\pm i\beta=-2\pm3i\), con \(\alpha=-2,\ \beta=3\). Aplicamos la regla:
+\[
+\begin{aligned}
+y_1&=e^{\alpha x}\cos(\beta x)=e^{-2x}\cos(3x),\\
+y_2&=e^{\alpha x}\sin(\beta x)=e^{-2x}\sin(3x).
+\end{aligned}
+\]
 \textbf{Conclusión.} \(\boxed{y=e^{-2x}(A\cos3x+B\sin3x)}\) en \(\R\).
 \end{frame}
 
@@ -202,7 +244,14 @@ x^je^{\alpha x}\cos\beta x,\quad x^je^{\alpha x}\sin\beta x,\quad 0\le j<m.
 \begin{frame}{Ejemplo: un PVI con raíces complejas}
 \textbf{Objetivo.} Resolver el PVI anterior con \(y(0)=1,\ y'(0)=1\).
 \par\medskip
-\textbf{Resolución.} El primer dato da \(A=1\); el segundo, \(-2A+3B=1\), de modo que \(B=1\).
+\textbf{Resolución.} De la familia general,
+\[
+\begin{aligned}
+y(0)&=A=1,\\
+y'(0)&=\alpha A+\beta B=-2A+3B=1.
+\end{aligned}
+\]
+Así, \(A=1\) y \(B=1\).
 \par\medskip
 \textbf{Conclusión.} \(\boxed{y=e^{-2x}(\cos3x+\sin3x)}\) en \(\R\).
 \end{frame}
@@ -214,7 +263,14 @@ x^je^{\alpha x}\cos\beta x,\quad x^je^{\alpha x}\sin\beta x,\quad 0\le j<m.
 
 \Actividad{97}{solucion}
 \begin{frame}{Solución del ejercicio: raíces reales y complejas}
-La raíz \(1\) tiene multiplicidad dos; el par \(2i,-2i\) tiene multiplicidad uno.
+La raíz real \(r=1\) tiene multiplicidad \(2\): \(x^je^{rx}\), \(j=0,1\), da \(e^x,xe^x\).
+\par\medskip
+El par \(\alpha\pm i\beta=0\pm2i\) tiene multiplicidad \(1\):
+\[
+e^{\alpha x}\cos(\beta x)=\cos2x,\qquad
+e^{\alpha x}\sin(\beta x)=\sin2x.
+\]
+Sumamos las cuatro funciones con constantes arbitrarias:
 \[
 \boxed{y=(C_1+C_2x)e^x+C_3\cos2x+C_4\sin2x.}
 \]

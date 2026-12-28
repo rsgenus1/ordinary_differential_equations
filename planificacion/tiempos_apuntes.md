@@ -230,16 +230,18 @@ Los ejercicios propuestos son para casa. Los contenidos complementarios pueden o
 | 0 | Control 2 (instrumento independiente, no aparece en Beamer) |
 | 30 | Portada |
 | 30 | Repaso y objetivos |
-| 35 | Motivación: pasar de homogénea a no homogénea |
-| 38 | Cómo construir la solución general |
-| 41 | Ejemplo: término polinómico |
-| 45 | Ejercicio: solución general no homogénea |
-| 52 | Solución del ejercicio: solución general no homogénea |
-| 55 | Motivación: coeficientes indeterminados |
-| 58 | Elegir el ensayo sin resonancia |
-| 61 | Cómo determinar los coeficientes |
-| 64 | Ejemplo: respuesta trigonométrica |
-| 69 | Ejercicio: coeficientes indeterminados |
+| 34 | Operador diferencial lineal |
+| 37 | Ejemplo: escribir y aplicar operadores |
+| 40 | Motivación: pasar de homogénea a no homogénea |
+| 43 | Cómo construir la solución general |
+| 45 | Motivación: coeficientes indeterminados |
+| 48 | Forma de la particular según el término no homogéneo |
+| 51 | Cómo determinar los coeficientes |
+| 54 | Ejemplo: término polinómico |
+| 57 | Ejercicio: solución general no homogénea |
+| 63 | Solución del ejercicio: solución general no homogénea |
+| 66 | Ejemplo: respuesta trigonométrica |
+| 70 | Ejercicio: coeficientes indeterminados |
 | 77 | Solución del ejercicio: coeficientes indeterminados |
 | 80 | Motivación: resonancia y anuladores |
 | 83 | Cómo corregir el ensayo cuando hay resonancia |
@@ -251,9 +253,7 @@ Los ejercicios propuestos son para casa. Los contenidos complementarios pueden o
 | 110 | Limitaciones del método |
 | 110 | Referencia |
 
-Minutos previstos: 30 control + 5 + 20 + 25 + 20 + 10 + 10. El último bloque es reserva de seguridad.
-
-Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
+Distribución: 0–30 control; 30–34 repaso; 34–40 operadores diferenciales; 40–45 estructura de la solución; 45–54 motivación, tabla de ensayos y procedimiento; 54–80 ejemplos y ejercicios; 80–100 resonancia y anuladores; 100–110 cierre; 110–120 reserva. La tabla precede a la primera aplicación del método.
 
 ## Clase 10
 

@@ -14,7 +14,7 @@
 | 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Aprobada |
 | 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Aprobada |
 | 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Revisada; ajustes pedagógicos solicitados, pendiente de confirmación |
-| 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Adecuada al estándar; pendiente de aprobación docente |
+| 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Revisada con definición y ejemplos de operadores; pendiente de aprobación |
 | 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 13 | [Transformada de Laplace, inversa y PVI](../material_compilado/presentaciones/c13.pdf) | Redistribuida; pendiente de aprobación docente |
 | 14 | [Traslaciones, convolución e impulsos](../material_compilado/presentaciones/c14.pdf) | Redistribuida; pendiente de aprobación docente |
@@ -234,6 +234,7 @@
 
 ### Revisión matemática específica
 
+- [ ] Comprobar definición de operador diferencial y ejemplos de traducción entre EDO y notación de operadores, distinción entre P(r) y P(D), y aplicación a funciones.
 - [ ] Verificar estructura afín y diferencia de soluciones particulares; revisar que el espacio homogéneo sea el núcleo.
 - [ ] Comprobar ensayos completos, coeficientes, resonancia y ejemplos trigonométricos.
 - [ ] El anulador da condición necesaria, no suficiente; verificar corrección x^s para raíces reales y complejas y limitaciones del método.
@@ -242,6 +243,8 @@
 ### Observaciones
 
 - Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
+- Ajuste solicitado por el docente: incorporar definición de operador diferencial, ejemplos de escritura y aplicación antes del método de coeficientes indeterminados. Recuperar fórmulas generales antes de sustituir en ejemplos y soluciones. Pendiente de aprobación de la versión revisada.
+- Ajuste adicional: tabla de referencia explícita g(x) frente a la forma esperada de y_p(x), con casos concretos, productos y regla de resonancia; se ubica antes del primer ejemplo de coeficientes indeterminados.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.

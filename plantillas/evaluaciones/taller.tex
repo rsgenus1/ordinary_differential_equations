@@ -1,0 +1,220 @@
+% Elaborado por Dr. José Alejandro Aburto
+% Dudas o comentarios a rsgenus1.math@gmail.com
+\newcommand{\evaluation}{Taller} % Añadir número o denominación en la copia privada
+\newcommand{\course}{Ecuaciones Diferenciales}
+
+
+\documentclass[11pt,letter]{amsart}
+\usepackage[utf8]{inputenc} % tildes
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{float}
+\usepackage{multicol}
+\usepackage{fancyhdr} % Encabezados y pie de página
+\usepackage[spanish]{babel}
+\usepackage{multirow}
+\usepackage[left=2cm,right=2cm,top=4.5cm,bottom=2.5cm, headsep=3cm]{geometry}
+\usepackage[usenames]{color}
+\usepackage{wrapfig} %% figuras con texto
+\usepackage{multirow} % para las tablas
+\usepackage{graphicx}
+\graphicspath{{plantillas/beamer/}{../beamer/}{./}} % Logo existente; compilar desde la raíz o esta carpeta
+\usepackage{subfigure} % subfiguras
+\usepackage{caption}
+\usepackage{hyperref}
+\usepackage{esint}
+\usepackage{array}
+\usepackage{tikz, tkz-euclide}
+\usepackage{pgfplots}
+\pgfplotsset{compat=newest}
+\usetikzlibrary[calc,arrows,decorations.pathmorphing,backgrounds,positioning,fit,petri,shapes,mindmap,shadows]
+\usepackage{latexsym}
+\usepackage[all]{xy}
+\usepackage{enumitem}
+
+\usepackage{pgfplots}
+\usepgfplotslibrary{statistics}
+\usepackage{pgf-pie}
+
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+\usepackage{colortbl}
+
+
+\usepackage{lmodern}  %% fuentes latin modern
+\usepackage{tabularx}
+
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\tcbset{tab2/.style={enhanced,fonttitle=\bfseries,fontupper=\normalsize\sffamily,
+colback=white!10!white,colframe=blackUA!40,colbacktitle=blackUA!55!black!30,
+coltitle=black,center title}}
+
+
+\usepackage{xcolor}
+
+\definecolor{blackUA}{RGB}{27, 68, 59}
+\definecolor{pastelYellow}{RGB}{255, 229, 153}
+
+\definecolor{grayUA}{RGB}{218, 218, 218}
+\definecolor{redUA}{RGB}{218, 41, 28}
+\definecolor{blackUA}{RGB}{61, 57, 53}
+\definecolor{lighredUA}{RGB}{214, 173, 174}
+\definecolor{blueUA}{RGB}{39, 52, 115}
+%\definecolor{greenUA}{RGB}{}
+
+\newcommand{\rvline}{\hspace*{-\arraycolsep}\vline\hspace*{-\arraycolsep}} %%for vert div of matrices
+\newcommand{\set}[1]{\left\lbrace #1 \right\rbrace}
+
+
+\newcommand{\bm}[1]{\mbox{\boldmath$#1$}}
+\newcommand{\puntaje}[1]{{\color{redUA} (#1 puntos)}}
+
+\fancyhead[LO,RE]{\includegraphics[scale=.15]{logo-UA.png}}
+\fancyhead[RO,LE]{\color{blackUA}{Departamento de Matemáticas}}
+\fancyfoot{}
+\fancyfoot[LO,RE]{\textcolor{blackUA}{\thepage}}
+\fancyfoot[RO,LE]{\textcolor{grayUA}{\footnotesize Vicerrectoría Académica - Dirección de Docencia de Pregrado - Subdirección de Evaluación y Eficacia del Aprendizaje}}
+\pagestyle{fancy}
+
+\newcounter{question}
+\newcommand{\question}[2]{
+    \stepcounter{question}
+    \begin{tcolorbox}[
+        colback=blackUA!1, % Fondo claro
+        colframe=grayUA, %
+        title=Información del estudiante,
+        fonttitle=\bfseries,
+        coltitle=black, % Color del título
+        boxrule=0.5mm, % Grosor del borde
+        width=1\textwidth, % Ancho de la caja
+        left=5mm, % Espacio a la izquierda
+        right=5mm,
+        title=Pregunta \thequestion \hfill \color{blackUA}#1]% Espacio a la derecha]
+    #2
+    \end{tcolorbox}
+}
+
+
+\begin{document}
+\begin{minipage}{0.75\textwidth}
+\begin{flushleft}
+{\huge\textbf \evaluation} \\
+{\color{blackUA}\large \course}\\
+{\color{blackUA} Departamento de Matemáticas}
+\end{flushleft}
+\end{minipage}
+%\hfill 
+\begin{minipage}{0.2\textwidth}
+\includegraphics[scale=.2]{logo-UA.png}
+\end{minipage}
+\vspace*{0.75cm}
+\begin{tcolorbox}[
+    colback=blackUA!2, % Fondo claro
+    colframe=redUA, %
+    title=Información del estudiante,
+    fonttitle=\bfseries,
+    %coltitle=black, % Color del título
+    boxrule=0.5mm, % Grosor del borde
+    width=1\textwidth, % Ancho de la caja
+    left=5mm, % Espacio a la izquierda
+    right=5mm ]% Espacio a la derecha]
+    \vspace*{3mm}
+    \textbf{Nombre 1:} \hrulefill RUT: \hrulefill \\[5mm] % Espacio para el nombre
+    \textbf{Nivel:} \hrulefill \textbf{Fecha:}\hrulefill  \\
+    \vspace*{3mm}
+
+    \textbf{Nombre 2:} \hrulefill RUT: \hrulefill \\[3mm] % Espacio para el nombre
+    \textbf{Nivel:} \hrulefill \textbf{Fecha:}\hrulefill %\\ [5mm]
+    \\
+    \vspace*{3mm}
+
+    \textbf{Nombre 3:} \hrulefill RUT: \hrulefill \\[3mm] % Espacio para el nombre
+    \textbf{Nivel:} \hrulefill \textbf{Fecha:}\hrulefill %\\ [5mm]
+    \vspace*{0.2cm}
+  \end{tcolorbox}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    % EDITAR DESDE AQUI HACIA ABAJO
+\begin{tcolorbox}[colback=blackUA!2, colframe=redUA, title=Instrucciones Generales]
+  \begin{itemize}
+    \item Se realiza en grupos de mínimo 2 integrantes y máximo 3 integrantes.
+    \item No se aceptan consultas durante el desarrollo de la evaluación.
+    \item La prueba debe ser desarrollada individualmente.
+    \item Está estricamente prohibido el uso de teléfonos inteligentes, 
+        o de cualquier otro dispositivo electrónico durante la evaluación.
+        Estos deberán permanecer apagados y guardados durante toda la evaluación.
+        La tenencia o manipulación de alguno de estos dispositivos será considerada
+        como intento de copia.
+    \item Cualquier intento de \textbf{copia} será sancionado con la \textbf{nota mínima} 1, 
+        de acuerdo con la normativa vigente de la universidad, y será registrado en la hoja
+        de vida del estudiante.
+    \item En el caso de haber dudas respecto del procedimineot o desarrollo de algún ejercicio
+        de la evaluación, el profesor podrá citar al estudiante para que explique detalladamente su resolución.
+    \item Todos los materiales autorizados para el desarrollo de la evaluación son 
+        de uso estricamente personal y no podrán ser compartidos entre estudiantes durante la evaluación.
+  \end{itemize}
+\end{tcolorbox}
+\vfill
+ \begin{tcolorbox}[
+        tab2,
+        colback=blackUA!1,
+        colframe=blackUA,
+        tabularx*={
+            \renewcommand{\arraystretch}{1.5}}{Y|Y|Y|Y},
+            title={Revisión de la Evaluación},
+            boxrule=0.8pt
+        ]
+    \textbf{Nota}   & \textbf{Puntaje Obtenido}    & \textbf{Fecha de Revisión}     & \textbf{Firma del Estudiante}      \\ \hline
+                                &  &  &  \\
+                                &  &  & 
+    \end{tcolorbox}
+
+\newpage
+
+%\begin{tcolorbox}[colback=blackUA!2, colframe=blackUA, title=Aprendizajes esperados]
+%\end{tcolorbox}
+%
+%\begin{tcolorbox}[colback=blackUA!2, colframe=blackUA, title=Criterios de Evaluación]
+%  \begin{itemize}
+%      \item \textbf{CE 1:} 
+%      \item \textbf{CE 2:} 
+%      \item \textbf{CE 3:} 
+%      \item \textbf{CE 4:} 
+%  \end{itemize}
+%\end{tcolorbox}
+
+% Plantilla pública: completar en una copia privada, nunca en esta ruta.
+\question{{C.E. [\rule{0.5cm}{0.3pt}]} - [\rule{0.8cm}{0.3pt}] puntos}{
+    [Enunciado de la pregunta.]
+    \begin{enumerate}[label=\alph*)]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+    \end{enumerate}
+}
+\newpage
+\question{{C.E. [\rule{0.5cm}{0.3pt}]} - [\rule{0.8cm}{0.3pt}] puntos}{
+    [Enunciado de la pregunta.]
+    \begin{enumerate}[label=\alph*)]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+    \end{enumerate}
+}
+\newpage
+\question{{C.E. [\rule{0.5cm}{0.3pt}]} - [\rule{0.8cm}{0.3pt}] puntos}{
+    [Enunciado de la pregunta.]
+    \begin{enumerate}[label=\alph*)]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+        \item \puntaje{\rule{0.8cm}{0.3pt}} [Enunciado del inciso.]
+    \end{enumerate}
+}
+\newpage
+\phantom{a}
+\end{document}

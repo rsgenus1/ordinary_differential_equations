@@ -8,3 +8,6 @@
 *.fdb_latexmk
 .build/
 referencias/bibliografia/*.pdf
+
+# Defensa adicional: preparar instrumentos reales preferentemente fuera del repositorio.
+/evaluaciones_privadas/

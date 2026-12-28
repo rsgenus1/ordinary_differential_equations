@@ -421,3 +421,7 @@ Formato de C01 (dos páginas) aceptado como modelo por el docente. Colección co
 ## Estado de las guías
 
 Las tres guías originales aportadas son la base de trabajo. Las versiones ampliadas contienen 90, 92 y 93 incisos con soluciones y pistas, validadas explícitamente por el docente el 2026-12-28 (versión `d7e3f2d`). Los originales no se alteran. Véase [auditoría de las guías](AUDITORIA_GUIAS.md).
+
+## Instrumentos de evaluación
+
+Decisión docente del 2026-12-28: solo plantillas públicas vacías de evaluación regular, control de avance y taller, reutilizando los tres modelos LaTeX suministrados. Se ha cotejado literalmente el bloque «Instrucciones Generales» de cada uno con el original. Se mantienen el diseño, identificación y revisión; se eliminan aprendizajes y criterios específicos, enunciados, datos, fórmulas y puntajes específicos. No se publican pruebas que serán aplicadas, soluciones ni pautas. La elaboración de instrumentos reales es un proceso privado, fuera del repositorio. La contradicción entre trabajo grupal e individual del taller original permanece intacta por solicitud docente.

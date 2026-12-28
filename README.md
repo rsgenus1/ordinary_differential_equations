@@ -75,6 +75,20 @@ Ampliación de las tres guías originales, con práctica agrupada por las clases
 
 Consultar [auditoría de las guías](planificacion/AUDITORIA_GUIAS.md) para las correcciones, reemplazos y distribución. Compilar con `bash scripts/compilar_guias.sh` desde la raíz.
 
+## Instrumentos de evaluación (plantillas públicas)
+
+Solo se publican **plantillas sin contenido de evaluación**, adaptadas de los tres modelos LaTeX originales aportados por el docente. Se conservan literalmente las instrucciones generales de cada modelo, la identidad gráfica, los datos de identificación, las tablas de revisión y la estructura de preguntas. Los aprendizajes esperados, criterios, puntajes y enunciados se completan exclusivamente en una copia privada.
+
+| Instrumento | Plantilla LaTeX | Vista previa sin contenido |
+|---|---|---|
+| Evaluación regular | [TeX](plantillas/evaluaciones/evaluacion_regular.tex) | [PDF](material_compilado/plantillas_evaluaciones/evaluacion_regular.pdf) |
+| Control de avance | [TeX](plantillas/evaluaciones/control.tex) | [PDF](material_compilado/plantillas_evaluaciones/control.pdf) |
+| Taller grupal | [TeX](plantillas/evaluaciones/taller.tex) | [PDF](material_compilado/plantillas_evaluaciones/taller.pdf) |
+
+Compilar con `bash scripts/compilar_plantillas_evaluaciones.sh` desde la raíz (pdfLaTeX). Para elaborar instrumentos reales, copiar las plantillas y el logo a un directorio **fuera del repositorio público**, completar allí los campos y mantener en privado los enunciados, soluciones, pautas y archivos compilados. No hacer commit de instrumentos reales, ni siquiera en ramas de este repositorio.
+
+Nota de reutilización: las instrucciones generales del taller original contienen a la vez una indicación de trabajo grupal y otra de desarrollo individual; se conservan sin cambios por instrucción expresa del docente. Verificar su aplicación antes de usar una copia privada.
+
 ## Auditoría y desarrollo
 
 - [Checklist por presentación](planificacion/AUDITORIA_BEAMER.md)
@@ -85,7 +99,7 @@ Consultar [auditoría de las guías](planificacion/AUDITORIA_GUIAS.md) para las 
 
 Requisitos locales: TeX Live con XeLaTeX, Beamer, AMS, Latin Modern, STIX Two Math, unicode-math, Polyglossia español y TikZ. Ejecutar `bash scripts/compilar.sh`.
 
-El libro de Zill no se incluye en esta repo pública. Los talleres, controles y pruebas se desarrollarán en etapas separadas.
+El libro de Zill no se incluye en esta repo pública. Los instrumentos de evaluación reales no se publican; solo se incluyen sus plantillas genéricas vacías.
 
 ## Identidad visual
 

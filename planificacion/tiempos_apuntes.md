@@ -343,6 +343,7 @@ Distribución: 0–44 definición, cálculo y tabla; 44–66 derivadas; 66–84 
 | 51 | Ejemplo: traslación en t |
 | 54 | Ejercicio: escalones y traslaciones |
 | 61 | Solución del ejercicio: escalones y traslaciones |
+| 62 | Solución del ejercicio: traslación en s |
 | 64 | Motivación y definición de convolución |
 | 68 | Cómo invertir un producto mediante convolución |
 | 71 | Ejemplo: producto de transformadas |
@@ -351,6 +352,7 @@ Distribución: 0–44 definición, cálculo y tabla; 44–66 derivadas; 66–84 
 | 84 | Motivación: una entrada impulsiva |
 | 88 | Cómo resolver PVI con entradas escalón o impulso |
 | 91 | Ejemplo: impulso en segundo orden |
+| 93 | Ejemplo: recuperar la respuesta al impulso |
 | 95 | Ejercicio: impulsos |
 | 102 | Solución del ejercicio: impulsos |
 | 105 | Cierre |
@@ -367,29 +369,35 @@ Distribución: 0–30 control; 30–64 traslaciones y escalones; 64–84 convolu
 | 0 | Repaso y objetivos |
 | 4 | Ejemplo: PVI con una entrada que se activa y desactiva |
 | 9 | Ejemplo: recuperar e interpretar la respuesta |
+| 11 | Ejemplo: combinar las dos traslaciones |
+| 13 | Ejemplo: interpretar la respuesta |
 | 15 | Ejercicio: aplicación integradora de Laplace |
 | 24 | Solución del ejercicio: aplicación integradora de Laplace |
+| 27 | Solución del ejercicio: aplicar la traslación |
 | 30 | Motivación: resolver mediante series |
+| 33 | Portada de tema: Series de potencias |
 | 33 | Centro, radio e intervalo de convergencia |
-| 36 | Cómo determinar el intervalo de convergencia |
-| 39 | Ejemplo: cálculo del radio y los extremos |
-| 42 | Gráfico: distinguir radio e intervalo |
-| 45 | Derivación de series de potencias |
-| 48 | Cómo alinear las potencias |
-| 51 | Ejemplo: reindexar una derivada |
-| 54 | Ejercicio: derivación e índices |
-| 59 | Solución del ejercicio: derivación e índices |
-| 62 | Puntos ordinarios y soluciones analíticas |
-| 66 | Cómo resolver una EDO por series |
-| 71 | Ejemplo: obtener la recurrencia |
-| 77 | Ejemplo: calcular coeficientes |
+| 36 | Cómo determinar el radio y el intervalo abierto |
+| 39 | Ejemplo: cálculo del radio de convergencia |
+| 42 | Gráfico: centro, radio e intervalo abierto |
+| 43 | Ejercicio: radio e intervalo abierto |
+| 49 | Solución del ejercicio: radio e intervalo abierto |
+| 51 | Derivación de series de potencias |
+| 53 | Cómo alinear las potencias |
+| 55 | Ejemplo: reindexar una derivada |
+| 58 | Ejercicio: derivación e índices |
+| 63 | Solución del ejercicio: derivación e índices |
+| 65 | Puntos ordinarios y soluciones analíticas |
+| 68 | Cómo resolver una EDO por series |
+| 73 | Ejemplo: obtener la recurrencia |
+| 78 | Ejemplo: calcular coeficientes |
 | 85 | Ejercicio: resolución mediante series |
 | 97 | Solución del ejercicio: resolución mediante series |
 | 100 | Cierre |
 | 110 | Ejercicio propuesto: series de potencias |
 | 110 | Referencia |
 
-Distribución: 0–30 aplicación integradora de Laplace; 30–45 convergencia; 45–62 derivación e índices; 62–85 recurrencia y ejemplo; 85–100 ejercicio y solución; 100–110 cierre; 110–120 reserva. Práctica de extremos adicional en casa.
+Distribución: 0–30 aplicación integradora de Laplace; 30–51 centro, radio e intervalo abierto (ejemplo y ejercicio con solución); 51–65 derivación e índices; 65–85 recurrencia y ejemplo; 85–100 ejercicio y solución; 100–110 cierre; 110–120 reserva. No se analizan ni se evalúan los extremos del intervalo de convergencia, tampoco como práctica autónoma.
 
 ## Semana 16
 

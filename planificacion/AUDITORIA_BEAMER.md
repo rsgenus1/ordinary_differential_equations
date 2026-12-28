@@ -341,6 +341,8 @@
 ### Observaciones
 
 - Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
+- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Se usa la barra de sustitución con flecha en ambos teoremas y sus aplicaciones. Pendiente de confirmación docente.
+- Ajuste visual: dividir el ejemplo de impulso en dos diapositivas tras incorporar la barra de sustitución, sin eliminar pasos.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
@@ -366,12 +368,14 @@
 ### Revisión matemática específica
 
 - [ ] Aplicaciones de Laplace: entrada de duración finita y PVI con escalón; verificar continuidad.
-- [ ] Centro, radio, extremos, derivación y reindexación.
+- [ ] Centro, radio, intervalo abierto, criterio del cociente, derivación y reindexación. No exigir análisis de extremos.
 - [ ] Puntos ordinarios, recurrencias, datos iniciales y convergencia de las soluciones; comprobar coeficientes.
 
 ### Observaciones
 
 - Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
+- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Se usa la barra de sustitución con flecha en ambos teoremas y sus aplicaciones. Pendiente de confirmación docente.
+- Ajuste solicitado: portada de tema «Series de potencias», excluir estudio de extremos, ejemplo desarrollado del criterio del cociente y ejercicio de aula con solución separada. La convergencia en los extremos queda indeterminada, no se afirma divergencia. Mantener 30 minutos iniciales de Laplace y 10 de reserva.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.

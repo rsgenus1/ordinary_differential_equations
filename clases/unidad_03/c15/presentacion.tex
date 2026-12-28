@@ -21,21 +21,58 @@ Primero aplicaremos Laplace a entradas discontinuas. Después estudiaremos cómo
 \]
 Despejamos y separamos ambos retardos:
 \[
-Y=(e^{-s}-e^{-3s})\frac1{s(s+2)}.
+Y=e^{-s}F(s)-e^{-3s}F(s),\qquad F(s)=\frac1{s(s+2)}.
 \]
-La inversa del factor racional es \(f(t)=(1-e^{-2t})/2\).
+Antes de trasladar, invertimos la función base:
+\[
+F(s)=\frac12\left(\frac1s-\frac1{s+2}\right),
+\qquad f(t)=\Lap^{-1}\{F(s)\}=\frac12(1-e^{-2t}).
+\]
 \end{frame}
 
 \Actividad{9}{ejemplo}
 \begin{frame}{Ejemplo: recuperar e interpretar la respuesta}
-\textbf{Resolución (continuación).} Aplicamos el segundo teorema de traslación a cada término.
+\textbf{Resolución (continuación).} Recordemos que
+\[
+\Lap^{-1}\{e^{-as}F(s)\}=H(t-a)f(t-a).
+\]
+Trasladamos la misma función base con \(a=1\) y con \(a=3\):
+\[
+\begin{aligned}
+f(t-1)&=\left.\tfrac12(1-e^{-2t})\right|_{t\to t-1}
+=\tfrac12(1-e^{-2(t-1)}),\\
+f(t-3)&=\left.\tfrac12(1-e^{-2t})\right|_{t\to t-3}
+=\tfrac12(1-e^{-2(t-3)}).
+\end{aligned}
+\]
+\end{frame}
+
+\Actividad{11}{ejemplo}
+\begin{frame}{Ejemplo: combinar las dos traslaciones}
+\textbf{Resolución (continuación).} Por linealidad y el segundo teorema,
+\[
+y=H(t-1)f(t-1)-H(t-3)f(t-3).
+\]
 \[
 \boxed{\begin{aligned}
 y(t)={}&\tfrac12 H(t-1)(1-e^{-2(t-1)})\\
 &-\tfrac12 H(t-3)(1-e^{-2(t-3)}).
 \end{aligned}}
 \]
-\textbf{Conclusión.} La respuesta es cero antes de \(1\), crece mientras la entrada está activa y decrece exponencialmente después de \(3\). Es continua en los instantes de conmutación y satisface la EDO fuera de ellos.
+\end{frame}
+
+\Actividad{13}{ejemplo}
+\begin{frame}{Ejemplo: interpretar la respuesta}
+\textbf{Conclusión.} La función obtenida es
+\[
+y(t)=
+\begin{cases}
+0,&0\le t<1,\\
+\tfrac12(1-e^{-2(t-1)}),&1\le t<3,\\
+\tfrac12(e^{-2(t-3)}-e^{-2(t-1)}),&t\ge3.
+\end{cases}
+\]
+La respuesta crece mientras la entrada está activa y decrece exponencialmente después de \(3\). Es continua en los instantes de conmutación y satisface la EDO fuera de ellos.
 \end{frame}
 
 \Actividad{15}{ejercicio}
@@ -45,19 +82,30 @@ y(t)={}&\tfrac12 H(t-1)(1-e^{-2(t-1)})\\
 
 \Actividad{24}{solucion}
 \begin{frame}{Solución del ejercicio: aplicación integradora de Laplace}
-Transformamos: \((s^2+1)Y=e^{-2s}/s\), por lo que
+Transformamos: \((s^2+1)Y=e^{-2s}/s\). Despejamos:
 \[
-Y=e^{-2s}\frac1{s(s^2+1)}.
+Y=e^{-as}F(s),\qquad a=2,\quad F(s)=\frac1{s(s^2+1)}.
 \]
-Por convolución, la inversa del factor racional es
+Primero invertimos \(F(s)\) mediante convolución:
 \[
-\int_0^t\sin(t-u)\,\dd u=1-\cos t.
+f(t)=\Lap^{-1}\{F(s)\}=\int_0^t\sin(t-u)\,\dd u=1-\cos t.
 \]
-Por traslación,
+\end{frame}
+
+\Actividad{27}{solucion}
+\begin{frame}{Solución del ejercicio: aplicar la traslación}
+Hemos obtenido \(f(t)=\Lap^{-1}\{F(s)\}=1-\cos t\), con retardo \(a=2\).
+\par\medskip
+Luego trasladamos \(f(t)\):
 \[
-\boxed{y(t)=H(t-2)(1-\cos(t-2)).}
+f(t-a)=\left.(1-\cos t)\right|_{t\to t-2}=1-\cos(t-2).
 \]
-La respuesta es cero antes de \(2\); \(y\) e \(y'\) son continuas en \(2\).
+\par\medskip
+Por el segundo teorema,
+\[
+\boxed{y(t)=H(t-a)f(t-a)=H(t-2)(1-\cos(t-2))}.
+\]
+Antes de \(2\), la respuesta es cero; \(y\) e \(y'\) son continuas en \(2\).
 \end{frame}
 
 \Actividad{30}{tema}
@@ -76,57 +124,115 @@ Antes de sustituir debemos entender cuándo converge una serie y cómo se deriva
 \end{frame}
 
 \Actividad{33}{tema}
+\begin{frame}
+\vfill
+\centering
+{\LARGE\bfseries Series de potencias\par}
+\medskip
+{\color{Acento}\rule{1.4cm}{1.6pt}}
+\vfill
+\end{frame}
+
+\Actividad{33}{tema}
 \begin{frame}{Centro, radio e intervalo de convergencia}
-Una serie de potencias centrada en \(a\) es
+Una serie de potencias centrada en \(a\) tiene la forma
 \[
-\sum_{n=0}^\infty c_n(x-a)^n.
+\sum_{n=0}^{\infty}c_n(x-a)^n.
 \]
-Existe un radio \(R\in[0,\infty]\): la serie converge absolutamente para \(|x-a|<R\) y diverge para \(|x-a|>R\).
-\par\medskip
-Cuando \(0<R<\infty\), los extremos \(a\pm R\) se estudian por separado.
+Existe un \textbf{radio de convergencia} \(R\in[0,\infty]\):
 \[
-\frac1R=\limsup_{n\to\infty}|c_n|^{1/n}.
+\begin{array}{ll}
+|x-a|<R: & \text{convergencia absoluta},\\
+|x-a|>R: & \text{divergencia}.
+\end{array}
 \]
-El intervalo de convergencia incluye los extremos únicamente cuando la serie converge allí.
+Si \(0<R<\infty\), el intervalo abierto de convergencia es
+\[
+\boxed{(a-R,a+R).}
+\]
+\textbf{Alcance del curso.} No estudiaremos la convergencia en los extremos \(a-R\) y \(a+R\); solamente el radio y el intervalo abierto.
 \end{frame}
 
 \Actividad{36}{tema}
-\begin{frame}{Cómo determinar el intervalo de convergencia}
+\begin{frame}{Cómo determinar el radio y el intervalo abierto}
 \begin{enumerate}
-\item Identificar el centro \(a\) y el término general.
-\item Aplicar el criterio del cociente cuando exista el límite correspondiente; si no, usar el criterio de la raíz u otro adecuado.
-\item Obtener la condición \(|x-a|<R\).
-\item Si \(0<R<\infty\), sustituir cada extremo y decidir su convergencia con un criterio de series numéricas.
-\item Indicar centro, radio e intervalo; si \(R=0\), solo converge en \(a\), y si \(R=\infty\), converge en \(\R\).
+\item Identificar el centro \(a\) y el término general \(u_n(x)=c_n(x-a)^n\).
+\item Para \(x\ne a\), calcular, cuando esté definido y exista,
+\[
+L(x)=\lim_{n\to\infty}\left|\frac{u_{n+1}(x)}{u_n(x)}\right|
+=|x-a|\lim_{n\to\infty}\left|\frac{c_{n+1}}{c_n}\right|.
+\]
+\item Por el criterio del cociente, si \(L(x)<1\) hay convergencia absoluta; si \(L(x)>1\), divergencia. Resolver \(L(x)<1\) y escribir \(|x-a|<R\).
+\item Indicar \(a,R,(a-R,a+R)\). Si \(R=\infty\), converge en \(\R\); si \(R=0\), solo converge en el centro.
 \end{enumerate}
+En \(x=a\) la serie converge. Si el cociente no resulta aplicable, se requiere otro criterio.
 \end{frame}
 
 \Actividad{39}{ejemplo}
-\begin{frame}{Ejemplo: cálculo del radio y los extremos}
-\textbf{Objetivo.} Determinar el intervalo de \(\displaystyle\sum_{n=1}^{\infty}(x-2)^n/(n3^n)\).
+\begin{frame}{Ejemplo: cálculo del radio de convergencia}
+\textbf{Objetivo.} Hallar centro, radio e intervalo abierto de
+\(\displaystyle\sum_{n=1}^\infty\frac{(x-2)^n}{n3^n}\).
 \par\medskip
-\textbf{Resolución.} El centro es \(2\). Para \(x\ne2\), el límite del cociente absoluto es \(|x-2|/3\), así que \(R=3\). En \(x=5\) aparece la serie armónica; en \(x=-1\), la armónica alternante.
+\textbf{Resolución.} Identificamos \(a=2\), \(u_n=(x-2)^n/(n3^n)\). Para \(x\ne2\),
+\[
+\begin{aligned}
+L(x)&=\lim_{n\to\infty}\left|\frac{u_{n+1}(x)}{u_n(x)}\right|\\
+&=\lim_{n\to\infty}\left|\frac{(x-2)^{n+1}}{(n+1)3^{n+1}}
+\frac{n3^n}{(x-2)^n}\right|
+=\frac{|x-2|}{3}.
+\end{aligned}
+\]
+Entonces \(L(x)<1\iff |x-2|<3\iff -1<x<5\).
 \par\medskip
-\textbf{Conclusión.} \(\boxed{[-1,5)}\): incluye solo el extremo izquierdo.
+\textbf{Conclusión.} \(a=2,\ R=3\), intervalo abierto \(\boxed{(-1,5)}\). En el centro converge; no decidimos los extremos.
 \end{frame}
 
 \Actividad{42}{tema}
-\begin{frame}{Gráfico: distinguir radio e intervalo}
+\begin{frame}{Gráfico: centro, radio e intervalo abierto}
 \centering
 \begin{tikzpicture}[x=1.1cm,y=1cm]
 \draw[->] (-2,0)--(6,0) node[right]{\(x\)};
 \draw[teal,very thick] (-1,0)--(5,0);
-\fill[teal] (-1,0) circle (2.4pt);
+\draw[teal,fill=white,thick] (-1,0) circle (2.4pt);
 \draw[teal,fill=white,thick] (5,0) circle (2.4pt);
 \foreach \x/\lab in {-1/-1,2/2,5/5}{\draw (\x,.13)--(\x,-.13) node[below]{\(\lab\)};}
 \draw[<->] (2,.55)--(5,.55) node[midway,above]{\(R=3\)};
 \node at (2,-.65) {centro \(a=2\)};
 \end{tikzpicture}
 \par\medskip
-Los extremos no se deciden solo con el radio.
+El intervalo abierto es \((-1,5)\). Los círculos abiertos delimitan la región estudiada; no indican que la serie diverja en esos puntos.
 \end{frame}
 
-\Actividad{45}{tema}
+\Actividad{43}{ejercicio}
+\begin{frame}{Ejercicio: radio e intervalo abierto}
+\E{Determine el centro, el radio de convergencia y el intervalo abierto de
+\[
+\sum_{n=1}^{\infty}\frac{n(x+1)^n}{4^n}.
+\]
+Utilice el criterio del cociente, sin estudiar los extremos.}
+\end{frame}
+
+\Actividad{49}{solucion}
+\begin{frame}{Solución del ejercicio: radio e intervalo abierto}
+El centro es \(a=-1\) y \(u_n(x)=n(x+1)^n/4^n\).
+Para \(x\ne-1\),
+\[
+\begin{aligned}
+L(x)&=\lim_{n\to\infty}\left|\frac{u_{n+1}(x)}{u_n(x)}\right|\\
+&=\lim_{n\to\infty}\left|\frac{(n+1)(x+1)^{n+1}}{4^{n+1}}
+\frac{4^n}{n(x+1)^n}\right|\\
+&=\lim_{n\to\infty}\frac{n+1}{n}\frac{|x+1|}{4}
+=\frac{|x+1|}{4}.
+\end{aligned}
+\]
+Así, \(L(x)<1\iff |x+1|<4\iff -5<x<3\).
+En el centro también converge.
+\[
+\boxed{a=-1,\quad R=4,\quad \text{intervalo abierto }(-5,3).}
+\]
+\end{frame}
+
+\Actividad{51}{tema}
 \begin{frame}{Derivación de series de potencias}
 Para sustituir una serie en una EDO necesitamos expresar sus derivadas también como series. Dentro del intervalo abierto de convergencia,
 \[
@@ -137,10 +243,10 @@ y'=\sum_{n=1}^\infty na_n(x-a)^{n-1},
 \quad
 y''=\sum_{n=2}^\infty n(n-1)a_n(x-a)^{n-2}.
 \]
-Las derivadas tienen el mismo radio de convergencia, aunque pueden cambiar los extremos.
+Las series derivadas tienen el mismo radio de convergencia. Trabajaremos dentro del intervalo abierto.
 \end{frame}
 
-\Actividad{48}{tema}
+\Actividad{53}{tema}
 \begin{frame}{Cómo alinear las potencias}
 \begin{enumerate}
 \item Derivar término a término dentro del radio de convergencia.
@@ -150,7 +256,7 @@ Las derivadas tienen el mismo radio de convergencia, aunque pueden cambiar los e
 \end{enumerate}
 \end{frame}
 
-\Actividad{51}{ejemplo}
+\Actividad{55}{ejemplo}
 \begin{frame}{Ejemplo: reindexar una derivada}
 \textbf{Objetivo.} Escribir \(y''\) en potencias de \(x\) comenzando en \(x^0\), si \(y=\sum_{n=0}^\infty a_nx^n\).
 \par\medskip
@@ -163,12 +269,12 @@ Tomamos \(n=j-2\); entonces \(j=n+2\) y \(n\ge0\).
 \textbf{Conclusión.} \(\boxed{y''=\sum_{n=0}^\infty(n+2)(n+1)a_{n+2}x^n}\).
 \end{frame}
 
-\Actividad{54}{ejercicio}
+\Actividad{58}{ejercicio}
 \begin{frame}{Ejercicio: derivación e índices}
 \E{Si \(y=\sum_{n=0}^\infty a_nx^n\), escriba \(xy'\) como serie en potencias de \(x\) y determine el coeficiente de \(x^n\) en \(y''+xy'\).}
 \end{frame}
 
-\Actividad{59}{solucion}
+\Actividad{63}{solucion}
 \begin{frame}{Solución del ejercicio: derivación e índices}
 \[
 xy'=\sum_{n=1}^\infty na_nx^n.
@@ -181,7 +287,7 @@ y''+xy'=\sum_{n=0}^\infty
 El coeficiente buscado es \(\boxed{(n+2)(n+1)a_{n+2}+na_n}\).
 \end{frame}
 
-\Actividad{62}{tema}
+\Actividad{65}{tema}
 \begin{frame}{Puntos ordinarios y soluciones analíticas}
 Consideremos \(A(x)y''+B(x)y'+C(x)y=0\). En un entorno donde la ecuación se puede normalizar, un punto \(a\) es ordinario si los coeficientes \(B/A,C/A\) son analíticos allí.
 \par\medskip
@@ -190,7 +296,7 @@ Si los coeficientes son polinomios y \(A(a)\ne0\), el punto es ordinario.
 En un punto ordinario, el teorema de soluciones analíticas garantiza una solución analítica local para cada par de datos \(y(a),y'(a)\). Así podemos buscar la solución mediante una serie centrada en \(a\).
 \end{frame}
 
-\Actividad{66}{tema}
+\Actividad{68}{tema}
 \begin{frame}{Cómo resolver una EDO por series}
 \begin{enumerate}
 \item Elegir el centro \(a\) ordinario y proponer \(y=\sum_{n\ge0}a_n(x-a)^n\).
@@ -202,7 +308,7 @@ En un punto ordinario, el teorema de soluciones analíticas garantiza una soluci
 \end{enumerate}
 \end{frame}
 
-\Actividad{71}{ejemplo}
+\Actividad{73}{ejemplo}
 \begin{frame}{Ejemplo: obtener la recurrencia}
 \textbf{Objetivo.} Resolver \(y''+xy=0\) alrededor de \(0\), que es ordinario.
 \par\medskip
@@ -218,7 +324,7 @@ El término constante da \(a_2=0\). Para cada \(n\ge1\),
 Los coeficientes \(a_0,a_1\) quedan libres.
 \end{frame}
 
-\Actividad{77}{ejemplo}
+\Actividad{78}{ejemplo}
 \begin{frame}{Ejemplo: calcular coeficientes}
 \textbf{Resolución (continuación).} De la recurrencia:
 \[
@@ -257,7 +363,7 @@ En general \(a_{2k}=(-1)^k4^k/(2k)!\). Es la serie de \(\boxed{y=\cos2x}\), que 
 \begin{frame}{Cierre}
 \begin{itemize}
 \item Laplace permite resolver PVI con entradas discontinuas e impulsivas.
-\item El radio de convergencia no determina por sí solo los extremos del intervalo.
+\item El radio de convergencia determina el intervalo abierto \((a-R,a+R)\); en este curso no estudiamos los extremos.
 \item La derivación y reindexación permiten obtener recurrencias.
 \item En un punto ordinario, los datos iniciales determinan los coeficientes de la solución analítica.
 \end{itemize}\par\medskip ¿Qué diferencia hay entre obtener una fórmula elemental y obtener una solución mediante una serie convergente?
@@ -265,7 +371,7 @@ En general \(a_{2k}=(-1)^k4^k/(2k)!\). Es la serie de \(\boxed{y=\cos2x}\), que 
 
 \Actividad{110}{tarea}
 \begin{frame}{Ejercicio propuesto: series de potencias}
-\EjercicioPropuesto{Determine centro, radio e intervalo de \(\sum_{n=1}^\infty (x+1)^n/(n^2 2^n)\) y \(\sum_{n=1}^\infty (x-1)^n/n^2\). Resuelva por series \(y''-y=0,\ y(0)=0,\ y'(0)=1\).}
+\EjercicioPropuesto{Determine centro, radio e intervalo abierto de \(\sum_{n=1}^\infty (x+1)^n/(n^2 2^n)\) y \(\sum_{n=1}^\infty (x-1)^n/n^2\), sin analizar los extremos. Resuelva por series \(y''-y=0,\ y(0)=0,\ y'(0)=1\).}
 \end{frame}
 \Actividad{110}{tema}
 \begin{frame}{Referencia}

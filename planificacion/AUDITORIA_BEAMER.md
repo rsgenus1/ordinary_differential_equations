@@ -16,7 +16,7 @@
 | 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Revisada; ajustes pedagógicos solicitados, pendiente de confirmación |
 | 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Revisada con definición y ejemplos de operadores; pendiente de aprobación |
 | 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Revisada; fórmulas explícitas, pendiente de confirmación |
-| 13 | [Transformada de Laplace, inversa y PVI](../material_compilado/presentaciones/c13.pdf) | Redistribuida; pendiente de aprobación docente |
+| 13 | [Transformada de Laplace, inversa y PVI](../material_compilado/presentaciones/c13.pdf) | Revisión favorable; nota sobre orden exponencial, pendiente de confirmación |
 | 14 | [Traslaciones, convolución e impulsos](../material_compilado/presentaciones/c14.pdf) | Redistribuida; pendiente de aprobación docente |
 | 15 | [Aplicaciones de Laplace y series de potencias](../material_compilado/presentaciones/c15.pdf) | Redistribuida; pendiente de aprobación docente |
 
@@ -309,6 +309,7 @@
 ### Observaciones
 
 - Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
+- Revisión docente favorable del resto de la presentación. Ajuste solicitado: explicar intuitivamente que el orden exponencial significa estar acotada en valor absoluto por alguna exponencial para t suficientemente grande. Pendiente de confirmación final.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.

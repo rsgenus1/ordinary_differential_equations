@@ -1,8 +1,10 @@
 # Ecuaciones Diferenciales
 
-Curso para ingeniería: 18 sesiones, 12 presentaciones Beamer, tres talleres y tres evaluaciones regulares. Material **en revisión docente**: presentaciones 01, 02, 03 y 04 aprobadas para uso en clase; clase 07 revisada con ajustes puntuales aplicados, pendiente de confirmación; las restantes adaptadas al estándar acordado y pendientes de revisión docente individual.
+Curso para ingeniería: 17 sesiones regulares, 11 presentaciones Beamer, tres talleres y tres evaluaciones regulares. Material **en revisión docente**: presentaciones 01, 02, 03 y 04 aprobadas para uso en clase; clase 07 revisada con ajustes puntuales aplicados, pendiente de confirmación; las restantes adaptadas al estándar acordado y pendientes de revisión docente individual.
 
 ## Presentaciones
+
+La ER3 se prepara en las clases 13–15; la semana 16 es taller, sin contenido nuevo.
 
 Los PDF se generan con `bash scripts/compilar.sh` desde la raíz. La compilación automatizada, si está habilitada, guarda los PDF como artefactos y publica los resultados en `material_compilado/presentaciones/`. Los enlaces PDF pueden no existir hasta completar la compilación.
 
@@ -16,12 +18,11 @@ Los PDF se generan con `bash scripts/compilar.sh` desde la raíz. La compilació
 | 08 | Abel y polinomio característico | [TeX](clases/unidad_02/c08/presentacion.tex) | [PDF](material_compilado/presentaciones/c08.pdf) |
 | 09 | Coeficientes indeterminados y anuladores | [TeX](clases/unidad_02/c09/presentacion.tex) | [PDF](material_compilado/presentaciones/c09.pdf) |
 | 10 | Variación de parámetros y resorte | [TeX](clases/unidad_02/c10/presentacion.tex) | [PDF](material_compilado/presentaciones/c10.pdf) |
-| 13 | Transformada de Laplace | [TeX](clases/unidad_03/c13/presentacion.tex) | [PDF](material_compilado/presentaciones/c13.pdf) |
-| 14 | Inversa y PVI | [TeX](clases/unidad_03/c14/presentacion.tex) | [PDF](material_compilado/presentaciones/c14.pdf) |
-| 15 | Series y recurrencias | [TeX](clases/unidad_03/c15/presentacion.tex) | [PDF](material_compilado/presentaciones/c15.pdf) |
-| 16 | Puesta al día de Laplace | [TeX](clases/unidad_03/c16/presentacion.tex) | [PDF](material_compilado/presentaciones/c16.pdf) |
+| 13 | Transformada de Laplace, inversa y PVI | [TeX](clases/unidad_03/c13/presentacion.tex) | [PDF](material_compilado/presentaciones/c13.pdf) |
+| 14 | Traslaciones, convolución e impulsos | [TeX](clases/unidad_03/c14/presentacion.tex) | [PDF](material_compilado/presentaciones/c14.pdf) |
+| 15 | Aplicaciones de Laplace y series de potencias | [TeX](clases/unidad_03/c15/presentacion.tex) | [PDF](material_compilado/presentaciones/c15.pdf) |
 
-Talleres: 5, 11, 17. Evaluaciones regulares: 6, 12, 18. Controles: 3, 9, 14.
+Talleres: 5, 11, 16. Evaluaciones regulares: 6, 12, 17. Semana 19: examen de repetición según cronograma. Controles: 3, 9, 14.
 
 ## Apuntes en pocas palabras (uso docente)
 

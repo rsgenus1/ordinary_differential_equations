@@ -1,6 +1,6 @@
 # Checklist de auditoría docente de los Beamer
 
-**Estado:** clases 01, 02, 03 y 04 aprobadas por el profesor para una clase real; las ocho restantes fueron adecuadas al estándar pedagógico y visual acordado. Clase 07 con revisión docente favorable y ajustes puntuales aplicados. Compilación exitosa no equivale a validación matemática.
+**Estado:** clases 01, 02, 03 y 04 aprobadas por el profesor para una clase real; las siete restantes fueron adecuadas al estándar pedagógico y visual acordado. Clase 07 con revisión docente favorable y ajustes puntuales aplicados. Compilación exitosa no equivale a validación matemática.
 
 **Cómo auditar:** abrir el PDF indicado y marcar cada criterio solo si se cumple. Registrar página/frame y corrección en observaciones. Clasificar hallazgos como crítico (error matemático, enunciado irresoluble o contenido obligatorio ausente), mayor (hipótesis incompleta, ejemplo o tiempo inadecuado) o menor (estilo/legibilidad). No aprobar mientras haya críticos o mayores abiertos. Registrar commit/versión auditada. En cada lista, marcar no aplicable en observaciones si corresponde.
 
@@ -16,10 +16,9 @@
 | 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Adecuada al estándar; pendiente de aprobación docente |
-| 13 | [Transformada de Laplace](../material_compilado/presentaciones/c13.pdf) | Adecuada al estándar; pendiente de aprobación docente |
-| 14 | [Inversa y PVI](../material_compilado/presentaciones/c14.pdf) | Adecuada al estándar; pendiente de aprobación docente |
-| 15 | [Series y recurrencias](../material_compilado/presentaciones/c15.pdf) | Adecuada al estándar; pendiente de aprobación docente |
-| 16 | [Puesta al día de Laplace](../material_compilado/presentaciones/c16.pdf) | Adecuada al estándar; pendiente de aprobación docente |
+| 13 | [Transformada de Laplace, inversa y PVI](../material_compilado/presentaciones/c13.pdf) | Redistribuida; pendiente de aprobación docente |
+| 14 | [Traslaciones, convolución e impulsos](../material_compilado/presentaciones/c14.pdf) | Redistribuida; pendiente de aprobación docente |
+| 15 | [Aplicaciones de Laplace y series de potencias](../material_compilado/presentaciones/c15.pdf) | Redistribuida; pendiente de aprobación docente |
 
 ## Clase 01 — Introducción y variables separables
 
@@ -276,7 +275,7 @@
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
 - [ ] Aprobación docente.
 
-## Clase 13 — Transformada de Laplace
+## Clase 13 — Transformada de Laplace, inversa y PVI
 
 [PDF](../material_compilado/presentaciones/c13.pdf) · [Fuente](../clases/unidad_03/c13/presentacion.tex)
 
@@ -295,20 +294,19 @@
 
 ### Revisión matemática específica
 
-- [ ] Definición unilateral, convergencia, continuidad a trozos y orden exponencial como condiciones suficientes; dominio de s.
-- [ ] Verificar las transformadas elementales, factoriales y condiciones sobre s.
-- [ ] Distinguir dF/ds=-L{tf} y L{f'}=sF-f(0); revisar hipótesis para derivación bajo integral e integración por partes.
-- [ ] Recalcular los ejemplos y comprobar la imposibilidad de transformar exp(t²) en el caso opcional.
+- [ ] Definición unilateral, región de convergencia y condiciones suficientes.
+- [ ] Linealidad, tabla, derivación en s y transformación de derivadas.
+- [ ] Inversa, fracciones parciales (factores simples, repetidos y cuadráticos) y PVI; verificar ejemplos y soluciones.
 
 ### Observaciones
 
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
+- Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
 - [ ] Aprobación docente.
 
-## Clase 14 — Inversa y PVI
+## Clase 14 — Traslaciones, convolución e impulsos
 
 [PDF](../material_compilado/presentaciones/c14.pdf) · [Fuente](../clases/unidad_03/c14/presentacion.tex)
 
@@ -327,20 +325,19 @@
 
 ### Revisión matemática específica
 
-- [ ] Precisar unicidad de la inversa en funciones continuas o casi en todas partes; comprobar linealidad.
-- [ ] Verificar descomposiciones en fracciones parciales, factores repetidos y tablas.
-- [ ] Comprobar ecuación algebraica del PVI, condiciones iniciales, inversa y sustitución.
-- [ ] Control 3 en clase 14 y 30 min (duración provisional); primera traslación opcional, trasladable a clase 16.
+- [ ] Traslaciones en s y t, definición de Heaviside y condiciones de convergencia.
+- [ ] Convolución: producto de transformadas y cálculo de la integral.
+- [ ] Delta de Dirac como distribución; respuesta a impulso y saltos. Verificar todos los ejemplos.
 
 ### Observaciones
 
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
+- Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
 - [ ] Aprobación docente.
 
-## Clase 15 — Series y recurrencias
+## Clase 15 — Aplicaciones de Laplace y series de potencias
 
 [PDF](../material_compilado/presentaciones/c15.pdf) · [Fuente](../clases/unidad_03/c15/presentacion.tex)
 
@@ -359,50 +356,18 @@
 
 ### Revisión matemática específica
 
-- [ ] Radio por Cauchy-Hadamard, uso del cociente, casos extremos y análisis separado de extremos del intervalo.
-- [ ] Comprobar gráfica del intervalo [-1,5), derivación término a término, índices y radio de las derivadas.
-- [ ] Punto ordinario: analiticidad de coeficientes normalizados; precisar existencia local de soluciones analíticas y alcance del teorema.
-- [ ] Recalcular recurrencias, coeficientes y convergencia de las series; verificar los datos iniciales.
+- [ ] Aplicaciones de Laplace: entrada de duración finita y PVI con escalón; verificar continuidad.
+- [ ] Centro, radio, extremos, derivación y reindexación.
+- [ ] Puntos ordinarios, recurrencias, datos iniciales y convergencia de las soluciones; comprobar coeficientes.
 
 ### Observaciones
 
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
+- Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
 - [ ] Aprobación docente.
 
-## Clase 16 — Puesta al día de Laplace
-
-[PDF](../material_compilado/presentaciones/c16.pdf) · [Fuente](../clases/unidad_03/c16/presentacion.tex)
-
-### Revisión transversal
-
-- [ ] Definiciones, teoremas e hipótesis correctos y suficientes; notación y cuantificadores coherentes.
-- [ ] Todos los cálculos y respuestas verificables por derivación, sustitución, condiciones iniciales o recurrencia, según corresponda.
-- [ ] Dominios, intervalos, casos excepcionales, soluciones perdidas o espurias y condiciones iniciales correctamente tratados.
-- [ ] Ejercicios ordinarios con solución elemental cuando procede; excepciones no elementales explícitas, justificadas y adecuadas.
-- [ ] Correspondencia con planificación docente y referencia exacta a las secciones/páginas de Zill; sin material ajeno evaluable no acordado.
-- [ ] Cada ejemplo tiene objetivo, problema, desarrollo y conclusión; dominio cuando corresponda; la sustitución directa no se exige rutinariamente. La notación nueva se introduce antes de usarla.
-- [ ] Cada método nuevo plantea primero un problema y su motivación, enlaza con conocimientos previos y tiene un procedimiento explícito, numerado y previo al ejemplo, con criterios de identificación, pasos, restricciones y conclusión, sin verificación rutinaria por sustitución. Los ejemplos siguen ese procedimiento; la justificación complementa la receta.
-- [ ] Secuencia repaso → teoría → ejemplo → ejercicio → solución → cierre; títulos descriptivos sin terminología de ciclos. Ejemplo = resuelto, Ejercicio = en clase, Ejercicio propuesto = para casa; dificultad y cantidad razonables.
-- [ ] Tiempo de 110 min como máximo, incluyendo control cuando corresponda; 10 min de reserva y contenido opcional distinguible. No mencionar controles ni su planificación en el Beamer.
-- [ ] PDF legible, sin fórmulas truncadas, saltos indebidos, símbolos incorrectos ni figuras o tablas superpuestas; teoría y actividades diferenciadas, ecuaciones en STIX Two Math y ciruela #78205F (excepto las soluciones, en black!80) y barra temporal discreta sin cifras ni etiquetas, basada en los 110 minutos previstos (sin la reserva), no en páginas; completa en la última diapositiva. Tiempos exactos y planificación solo en apuntes docentes.
-
-### Revisión matemática específica
-
-- [ ] Revisar ambas traslaciones y signos; distinguir H(t-a)f(t-a) de H(t-a)f(t).
-- [ ] Convolución: hipótesis para Fubini, límites, producto de transformadas y ejemplos.
-- [ ] Delta como distribución o medida puntual, no función ordinaria; comprobar saltos, continuidad y validez clásica por tramos.
-- [ ] Comprobar que se prioriza Laplace y que el repaso de series es opcional; evaluar si la carga cabe en 90 min de ciclos.
-
-### Observaciones
-
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
-- Commit / fecha:
-- Páginas o frames / hallazgos / correcciones:
-- [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
 
 ## Apuntes en pocas palabras
 

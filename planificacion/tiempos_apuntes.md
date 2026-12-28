@@ -157,33 +157,37 @@ Distribución: 10 min de repaso, 40 min de reducción de orden cuando falta y, 5
 |---:|---|
 | 0 | Portada |
 | 0 | Repaso y objetivos |
-| 10 | EDO lineal de orden superior |
-| 15 | Existencia y unicidad para el PVI lineal |
-| 19 | Cómo encontrar un intervalo garantizado |
-| 23 | Ejemplo: intervalo garantizado |
-| 28 | Ejercicio: existencia y unicidad |
-| 37 | Solución del ejercicio: existencia y unicidad |
-| 40 | Superposición de soluciones |
-| 45 | Independencia y base de soluciones |
-| 49 | Cómo construir la familia general a partir de una base |
-| 53 | Ejemplo: familia general de una ecuación homogénea |
-| 56 | Ejemplo: determinar las constantes |
-| 59 | Ejercicio: independencia y superposición |
-| 67 | Solución del ejercicio: independencia y superposición |
-| 70 | Wronskiano: motivación y definición |
-| 75 | Wronskiano de soluciones de una misma EDO |
-| 79 | Cómo usar el Wronskiano |
-| 83 | Ejemplo: calcular el Wronskiano |
-| 87 | Ejercicio: Wronskiano |
-| 97 | Solución del ejercicio: Wronskiano |
-| 100 | Cierre |
-| 110 | Ejercicio propuesto: soluciones independientes |
+| 5 | EDO lineal de orden superior |
+| 10 | Existencia y unicidad para el PVI lineal |
+| 14 | Ejemplo: intervalo garantizado |
+| 18 | Superposición de soluciones |
+| 22 | Motivación: soluciones redundantes |
+| 25 | Independencia y dependencia lineal |
+| 29 | Cómo aplicar la definición |
+| 33 | Ejemplo: reconocer dependencia |
+| 37 | Ejemplo: demostrar independencia |
+| 41 | Ejercicio: independencia mediante la definición |
+| 49 | Solución del ejercicio: independencia mediante la definición |
+| 52 | Wronskiano: definición general |
+| 57 | Wronskianos de dos y tres funciones |
+| 60 | Criterio general de independencia |
+| 64 | Cómo calcular y utilizar el Wronskiano |
+| 67 | Ejemplo: Wronskiano de dos funciones |
+| 71 | Ejemplo: Wronskiano de tres funciones |
+| 75 | Ejercicio: construcción del Wronskiano |
+| 83 | Solución del ejercicio: construcción del Wronskiano |
+| 86 | Conjunto fundamental de soluciones |
+| 89 | Wronskiano de soluciones de una misma EDO |
+| 92 | Cómo construir la familia general a partir de una base |
+| 94 | Ejemplo: familia general y PVI |
+| 98 | Ejercicio: base de soluciones |
+| 105 | Solución del ejercicio: base de soluciones |
+| 107 | Cierre |
+| 110 | Ejercicio propuesto: independencia y Wronskiano |
 | 110 | Ejemplo: limitaciones del Wronskiano |
 | 110 | Referencia |
 
-Minutos previstos: 10 + 30 + 30 + 30 + 10 + 10. El último bloque es reserva de seguridad.
-
-Los ejercicios propuestos son para casa. Los contenidos complementarios pueden omitirse; los minutos son orientativos y requieren ajuste tras la revisión docente.
+Distribución: 0–5 repaso; 5–18 forma lineal y existencia/unicidad (un ejemplo breve); 18–52 superposición e independencia por definición; 52–86 definición, criterio y cálculo del Wronskiano de dos y tres funciones; 86–107 conjunto fundamental y PVI; 107–110 cierre; 110–120 reserva. La construcción de la matriz de orden m y el recuerdo activo de su definición tienen prioridad sobre ejercicios de intervalos garantizados.
 
 ## Clase 08
 

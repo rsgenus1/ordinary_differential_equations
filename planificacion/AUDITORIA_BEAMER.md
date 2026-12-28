@@ -1,6 +1,6 @@
 # Checklist de auditoría docente de los Beamer
 
-**Estado:** clases 01, 02, 03 y 04 aprobadas por el profesor para una clase real; las siete restantes fueron adecuadas al estándar pedagógico y visual acordado. Clase 07 con revisión docente favorable y ajustes puntuales aplicados. Compilación exitosa no equivale a validación matemática.
+**Estado:** clases 01, 02, 03, 04 y 07 aprobadas por el profesor para una clase real; las seis restantes fueron adecuadas al estándar pedagógico y visual acordado. Compilación exitosa no equivale a validación matemática.
 
 **Cómo auditar:** abrir el PDF indicado y marcar cada criterio solo si se cumple. Registrar página/frame y corrección en observaciones. Clasificar hallazgos como crítico (error matemático, enunciado irresoluble o contenido obligatorio ausente), mayor (hipótesis incompleta, ejemplo o tiempo inadecuado) o menor (estilo/legibilidad). No aprobar mientras haya críticos o mayores abiertos. Registrar commit/versión auditada. En cada lista, marcar no aplicable en observaciones si corresponde.
 
@@ -12,7 +12,7 @@
 | 02 | [Homogéneas, exactas y lineales](../material_compilado/presentaciones/c02.pdf) | Aprobada |
 | 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Aprobada |
 | 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Aprobada |
-| 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Revisión favorable; ajustes solicitados aplicados, pendiente de confirmación |
+| 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Aprobada |
 | 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Adecuada al estándar; pendiente de aprobación docente |
 | 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Adecuada al estándar; pendiente de aprobación docente |
@@ -168,16 +168,18 @@
 - [ ] Revisar hipótesis del teorema lineal de existencia y unicidad en un intervalo; distinguir intervalo garantizado de intervalo máximo real de una solución.
 - [ ] Verificar linealidad, superposición, isomorfismo de datos iniciales y dimensión n del núcleo.
 - [ ] Wronskiano: verificar implicación general, recíproco restringido a soluciones de la misma EDO regular, y contraejemplo x², x|x|.
+- [ ] Verificar independencia y dependencia por definición, construcción explícita de W de orden m (incluidos 2 y 3), y uso del criterio general frente al recíproco restringido.
 - [ ] Comprobar bases, determinantes y PVI.
 
 ### Observaciones
 
 - Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
 - Revisión docente favorable del contenido restante; se explicita la definición de EDO lineal de orden superior y se escriben los coeficientes como funciones de x. Pendiente de confirmación final.
-- Commit / fecha:
+- Segunda revisión docente: reducir existencia y unicidad a 13 minutos de teoría y un ejemplo breve; priorizar independencia por definición, memoria activa de W y cálculo de determinantes de orden 2 y 3. Pendiente de aprobación de la versión revisada.
+- Commit / fecha: `ee9266e`, 2026-12-28. Versión revisada aprobada por el docente.
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 08 — Abel y polinomio característico
 

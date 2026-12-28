@@ -26,7 +26,7 @@ Talleres: 5, 11, 16. Evaluaciones regulares: 6, 12, 17. Semana 19: examen de rep
 
 ## Apuntes en pocas palabras (estudiantes)
 
-**[Apunte en pocas palabras — curso completo (22 páginas)](material_compilado/apuntes/Apunte_en_pocas_palabras.pdf).** Dos páginas por clase, en el orden de los Beamer aprobados. Resumen, método, ejemplo, práctica y soluciones en gris. Formato de C01 aprobado como modelo; colección completa pendiente de revisión docente individual.
+**[Apunte en pocas palabras — curso completo (22 páginas)](material_compilado/apuntes/Apunte_en_pocas_palabras.pdf).** Dos páginas por clase, en el orden de los Beamer aprobados. Resumen, método, ejemplo, práctica y soluciones en gris. **Colección estudiantil aprobada por el docente (28 de diciembre de 2026).** Se conserva íntegra la versión revisada de 22 páginas (`00f14ea`).
 
 | Clase | Tema | Páginas en el recopilatorio | Fuente | PDF individual |
 |---|---|---:|---|---|
@@ -44,7 +44,7 @@ Talleres: 5, 11, 16. Evaluaciones regulares: 6, 12, 17. Semana 19: examen de rep
 
 ## Preparación docente (uso del profesor)
 
-**[Preparación docente — curso completo (23 páginas)](material_compilado/preparacion_docente/Preparacion_docente.pdf).** Preguntas de conducción, ejercicios alternativos resueltos, errores frecuentes y planificación de cada sesión. Se conserva el documento de C01 de tres páginas; las demás preparaciones ocupan dos páginas cada una. No incluir los tiempos internos en material de estudiantes.
+**[Preparación docente — curso completo (23 páginas)](material_compilado/preparacion_docente/Preparacion_docente.pdf).** Preguntas de conducción, ejercicios alternativos resueltos, errores frecuentes y planificación de cada sesión. Se conserva el documento de C01 de tres páginas; las demás preparaciones ocupan dos páginas cada una. No incluir los tiempos internos en material de estudiantes. **Preparación docente pendiente de revisión.**
 
 | Clase | Tema | Páginas en el recopilatorio | Fuente | PDF individual |
 |---|---|---:|---|---|

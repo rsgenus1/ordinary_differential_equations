@@ -1,136 +1,110 @@
 \input{plantillas/apuntes/base.tex}
-\hypersetup{pdftitle={Ecuaciones diferenciales · Apuntes en pocas palabras · C01}}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Apuntes en pocas palabras - C01}}
 \begin{document}
 \encabezado{C01}{Introducción y variables separables}
-{\small\color{gris}\textsf{Material de apoyo docente · Unidad I · Versión para revisión}}
+{\small\color{gris}\textsf{Unidad I · Material para estudiantes · Versión para revisión docente}}
 
-\cab{Resumen}
-El propósito de esta clase es pasar de reconocer una ecuación diferencial a determinar una función que la satisfaga. Primero se distingue el orden de la linealidad; luego, una familia de soluciones de un problema de valor inicial (PVI). La separación de variables transforma ciertas EDO de primer orden en dos integrales. Al dividir, no deben olvidarse las soluciones excluidas; al concluir, se debe precisar el intervalo de validez.
-
-\cab{Conceptos esenciales}
-\textbf{EDO y orden.} Una ecuación diferencial ordinaria relaciona una función desconocida \(y(x)\) y sus derivadas respecto de \(x\). Su orden \(n\) es el mayor índice de derivación del que depende efectivamente la ecuación.
-
-\textbf{Linealidad.} Una EDO de orden \(n\) es lineal cuando puede escribirse
+\cab{1. Ecuaciones diferenciales ordinarias}
+Una EDO relaciona una función desconocida \(y(x)\) con sus derivadas:
+\[
+F(x,y,y',\ldots,y^{(n)})=0.
+\]
+\textbf{Orden:} el mayor índice de derivación que aparece efectivamente en la ecuación.
+Es \textbf{lineal} si se puede escribir
 \[
 a_n(x)y^{(n)}+\cdots+a_1(x)y'+a_0(x)y=g(x),
 \]
-con coeficientes dependientes solo de \(x\) y \(a_n\) no idénticamente nula. Los productos entre \(y\) y sus derivadas, o las funciones no lineales de ellas, impiden esta forma.
+donde los coeficientes dependen solo de \(x\) y \(a_n\) no es idénticamente nula.
 
-\textbf{Solución e intervalo.} Una solución es una función \(y\in C^n(I)\) que satisface la EDO en cada punto del intervalo \(I\). Puede expresarse explícitamente como \(y=f(x)\) o mediante una relación implícita que define una rama admisible. Una familia general contiene todas las soluciones en el intervalo considerado; fijar los parámetros produce una solución particular. Una solución singular no pertenece a la familia paramétrica de referencia.
+\begin{tabularx}{\textwidth}{@{}Xll@{}}
+\toprule
+\textbf{EDO} & \textbf{Orden} & \textbf{Linealidad}\\
+\midrule
+\(xy''+3y'=e^x\) & 2 & Lineal\\
+\((y'')^3+y=0\) & 2 & No lineal\\
+\(yy'+x=0\) & 1 & No lineal\\
+\bottomrule
+\end{tabularx}
 
-\textbf{PVI.} A una EDO de primer orden se añade \(y(x_0)=y_0\). Se busca una solución en un intervalo que contiene \(x_0\); la existencia y la unicidad no se presuponen.
+\cab{2. Soluciones y problemas de valor inicial}
+Una \textbf{solución} es una función \(y\in C^n(I)\) que satisface la EDO en cada punto del intervalo \(I\).
+Una familia \textbf{general} contiene todas las soluciones en el intervalo considerado; una solución \textbf{particular} se obtiene al fijar las constantes. Una solución \textbf{singular} no pertenece a la familia paramétrica de referencia.
 
-\cab{Procedimiento: variables separables}
+Por ejemplo, para \(xy'+y=0\), en un intervalo que no contiene cero, la familia general es \(y=C/x\). Al fijar \(C=2\), se obtiene una particular.
+Un \textbf{PVI} de primer orden añade una condición \(y(x_0)=y_0\). Si \(y(2)=3\), entonces \(C/2=3\), y la solución es \(y=6/x\) en \((0,\infty)\). La existencia y unicidad no están garantizadas para cualquier PVI.
+
+\cab{3. Método de variables separables}
+Se reconoce por la forma \(\dfrac{\dd y}{\dd x}=g(x)h(y)\).
 \begin{enumerate}
-\item Identificar \(y'=g(x)h(y)\).
-\item Buscar \(h(c)=0\) e incluir \(y=c\) cuando satisfaga la ecuación original.
-\item En tramos con \(h(y)\ne0\), separar: \(\dfrac{\dd y}{h(y)}=g(x)\,\dd x\).
-\item Integrar: \(\displaystyle \int\frac{\dd y}{h(y)}=\int g(x)\,\dd x+C\).
-\item Despejar \(y\), si es posible; de lo contrario, conservar la relación implícita y sus ramas.
-\item Incorporar los casos excluidos y, si corresponde, imponer el dato inicial.
-\item Indicar la familia o solución y sus intervalos de validez.
+\item Identificar \(g(x)\) y \(h(y)\).
+\item Buscar las raíces \(h(c)=0\) y las soluciones constantes \(y=c\).
+\item En los tramos donde \(h(y)\ne0\), separar e integrar:
+\[
+\boxed{\frac{\dd y}{h(y)}=g(x)\,\dd x
+\quad\Longrightarrow\quad
+\int\frac{\dd y}{h(y)}=\int g(x)\,\dd x+C.}
+\]
+\item Despejar \(y\), si es posible, y recuperar las soluciones excluidas. Si hay dato inicial, determinar la constante y la rama adecuada.
+\item Indicar el intervalo de validez.
 \end{enumerate}
-\textbf{Justificación.} En un tramo donde \(h\ne0\), si \(H'=1/h\) y \(G'=g\), la regla de la cadena da \((H(y(x)))'=G'(x)\), de donde \(H(y(x))=G(x)+C\).
-
-\refmetodo{Zill, § 1.1, pp. 3--10; § 1.2, pp. 15--18; § 2.2, pp. 47--51 (páginas impresas).}
 
 \clearpage
-\encabezado{C01}{Preguntas y ejercicios}
-\cab{Preguntas para conducir la clase}
-\textbf{¿Por qué \( (y'')^3+y=0\) es de orden dos y no de orden tres?}
-El índice de la derivada mayor es dos; elevarla al cubo afecta la linealidad, no el orden.
+\encabezado{C01}{Aplicación y práctica}
 
-\textbf{¿Por qué no basta dar una fórmula para \(y\)?}
-Hay que indicar un intervalo en el que la fórmula sea una función suficientemente regular y satisfaga la EDO. En un PVI ese intervalo contiene el punto inicial.
-
-\textbf{¿Qué ocurre al dividir por \(h(y)\)?}
-Quedan fuera los valores en que \(h\) se anula. Debemos estudiar las soluciones constantes correspondientes, y posibles empalmes en casos de no unicidad. Al exponentiar \(\ln|y|\), también deben recuperarse ambos signos.
-
-\cab{Tres ejercicios con solución}
-{\sffamily\bfseries 1. Reconocer y clasificar}\enspace\refmetodo{§ 1.1, pp. 3--6}
-
-Determine el orden y la linealidad de \(y'''+x^2y'=\cos x\), \(y\,y''+1=0\) y \(y'-e^y=0\).
-\begin{solucion}
-La primera es de orden tres y lineal; la segunda, de orden dos y no lineal debido al producto \(y\,y''\); la tercera, de orden uno y no lineal porque \(e^y\) depende no linealmente de la incógnita.
-\end{solucion}
-
-{\sffamily\bfseries 2. Separar sin perder una solución}\enspace\refmetodo{§ 2.2, pp. 47--50}
-
-Resuelva \(y'=2x(y-2)\). Indique las soluciones constantes y los intervalos.
-\begin{solucion}
-La raíz de \(h(y)=y-2\) da \(y=2\). Para \(y\ne2\),
+\cab{Ejemplo resuelto}
+Resolver \(y'=2x(y-2)\).
+\begin{enumerate}
+\item Identificamos \(g(x)=2x\), \(h(y)=y-2\).
+\item Como \(h(2)=0\), tenemos la solución constante \(y=2\).
+\item Para \(y\ne2\), separamos:
 \[
-\int\frac{\dd y}{y-2}=\int 2x\,\dd x
+\frac{\dd y}{h(y)}=g(x)\,\dd x
+\quad\Longrightarrow\quad
+\frac{\dd y}{y-2}=2x\,\dd x.
+\]
+\item Integramos y despejamos:
+\[
+\int\frac{\dd y}{y-2}=\int 2x\,\dd x+C_1
 \quad\Longrightarrow\quad
 \ln|y-2|=x^2+C_1.
 \]
-Por tanto, \(y=2+Ce^{x^2}\), inicialmente con \(C\ne0\). Al incorporar \(C=0\), se incluye la solución constante. La familia es general en \(\R\): para toda solución, \((e^{-x^2}(y-2))'=0\).
-\end{solucion}
-
-{\sffamily\bfseries 3. Elegir la rama y el intervalo de un PVI}
-
-\refmetodo{§ 1.2, pp. 15--17; § 2.2, pp. 48--49}
-
-Resuelva \(y'=-x/y\), \(y(0)=-3\), e indique el intervalo máximo.
-\begin{solucion}
-La EDO exige \(y\ne0\). Separando, \(y\,\dd y=-x\,\dd x\), obtenemos \(x^2+y^2=C\). El dato inicial da \(C=9\) y selecciona la rama negativa:
 \[
-\boxed{y=-\sqrt{9-x^2},\qquad -3<x<3.}
+|y-2|=e^{C_1}e^{x^2}
+\quad\Longrightarrow\quad
+y=2+Ce^{x^2},\quad C\ne0.
 \]
-No es posible extender esta rama a través de \(x=\pm3\), donde \(y=0\) y la EDO no está definida. La rama positiva no satisface el PVI.
-\end{solucion}
+\item Recuperamos \(y=2\) tomando \(C=0\). La familia general es
+\[
+\boxed{y=2+Ce^{x^2},\qquad C\in\R,\quad x\in\R.}
+\]
+\end{enumerate}
+Si además \(y(0)=5\), entonces \(2+C=5\), luego \(C=3\).
 
-\cab{Errores frecuentes}
-Confundir el índice con el exponente; tratar una relación implícita como si todas sus ramas fueran soluciones; perder las constantes al dividir; omitir el valor absoluto en la integral de \(1/y\); imponer datos iniciales antes de comprender qué familia se está obteniendo. Reservar la sustitución de una solución en la EDO para enseñar qué significa satisfacerla, no como paso rutinario.
+\cab{Ejercicios}
+\begin{enumerate}
+\item Determine el orden y la linealidad de
+\(y'''+x^2y'=\cos x\), \(yy''+1=0\) y \(y'-e^y=0\).
+\item Resuelva \(y'=3(y-1)\). Incluya las soluciones constantes.
+\item Resuelva \(y'=-x/y,\ y(0)=-3\). Determine el intervalo máximo.
+\end{enumerate}
 
-\clearpage
-\encabezado{C01}{Planificación docente}
-{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos al estudiante}}
+\cab{Soluciones}
+{\color{solucion}
+\textbf{1.} Orden 3, lineal; orden 2, no lineal (producto \(yy''\)); orden 1, no lineal (exponencial de \(y\)).
 
-La clase dispone de 120 minutos: 110 planificados y 10 de reserva. Los minutos siguientes reproducen las marcas del Beamer aprobado; orientan el inicio de cada actividad y no son tiempos rígidos.
+\textbf{2.} La solución constante es \(y=1\). Para \(y\ne1\),
+\(\dd y/(y-1)=3\,\dd x\), por lo que
+\(\ln|y-1|=3x+C_1\). La familia general es
+\(\boxed{y=1+Ce^{3x}}\), \(C\in\R\), en \(\R\).
 
-\smallskip
-{\small
-\setlength{\tabcolsep}{6pt}
-\renewcommand{\arraystretch}{1.12}
-\begin{tabularx}{\textwidth}{@{}rX@{}}
-\toprule
-\textbf{Minuto} & \textbf{Actividad}\\
-\midrule
-0 & Repaso: derivada, integral y diferenciación implícita.\\
-10 & Definición de EDO y orden.\\
-15 & Linealidad.\\
-20 & Ejemplo de clasificación.\\
-23 & Ejercicio de clasificación.\\
-35 & Retroalimentación del ejercicio.\\
-40 & Soluciones de una EDO.\\
-43 & Ejemplo: familia de soluciones.\\
-46 & Ejemplo: soluciones particulares e intervalos.\\
-49 & Definición de PVI.\\
-52 & Ejemplo de PVI.\\
-55 & Ejemplo de solución singular.\\
-58 & Ejercicio de verificación y condición inicial.\\
-63 & Retroalimentación del ejercicio.\\
-65 & Definición y motivación de variables separables.\\
-68 & Procedimiento: identificar, separar e integrar.\\
-72 & Recuperar soluciones y casos excluidos.\\
-75 & Justificación por la regla de la cadena.\\
-78 & Ejemplo de EDO separable.\\
-81 & Conclusión de la familia general.\\
-84 & Ejemplo de PVI separable.\\
-87 & Ejemplo de intervalo máximo.\\
-90 & Ejercicios de separación.\\
-97 & Retroalimentación y discusión de intervalos.\\
-100 & Cierre: orden, linealidad, PVI, intervalos y divisiones.\\
-110 & Referencias y cierre del contenido planificado.\\
-110--120 & Reserva; ejemplo complementario de no unicidad si procede.\\
-\bottomrule
-\end{tabularx}
+\textbf{3.} La EDO exige \(y\ne0\). Separando,
+\(y\,\dd y=-x\,\dd x\), resulta \(x^2+y^2=C\).
+El dato inicial da \(C=9\) y selecciona la rama negativa:
+\[
+\boxed{y=-\sqrt{9-x^2},\qquad x\in(-3,3).}
+\]
+En los extremos \(y=0\) y la EDO no está definida.
 }
 
-\cab{Decisiones de conducción}
-Si se necesita recuperar tiempo, reducir la discusión del ejemplo de singularidad o dejar la no unicidad como lectura complementaria. No suprimir la definición de PVI, la explicación de soluciones excluidas ni el ejercicio de intervalos. Los tres ejercicios de este apunte constituyen alternativas o material de refuerzo; no se añaden automáticamente al tiempo del Beamer.
-
-\cab{Bibliografía de apoyo}
-{\small Dennis G. Zill, \emph{A First Course in Differential Equations with Modeling Applications}, 12.ª edición, versión métrica, Cengage, copyright 2024. § 1.1, pp. 3--14; § 1.2, pp. 15--21; § 2.2, pp. 47--55. Numeración impresa. El resumen, la secuencia didáctica y los ejercicios son redacción original del curso; se apoyan en el Beamer de C01 y en los conceptos y métodos de las secciones indicadas.}
+\refmetodo{Referencia: Zill, 12.ª edición métrica, §§ 1.1--1.2 (pp. 3--21), 2.2 (pp. 47--55). Beamer aprobado de C01.}
 \end{document}

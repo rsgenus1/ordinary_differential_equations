@@ -382,6 +382,10 @@
 - [x] Aprobación docente.
 
 
-## Apuntes en pocas palabras
+## Apuntes en pocas palabras (estudiantes)
 
-- Clase 01: [PDF](../material_compilado/apuntes/c01.pdf) y [fuente](../clases/unidad_01/c01/apunte.tex). Pendiente de revisión docente independiente del Beamer.
+- Clase 01: [PDF](../material_compilado/apuntes/c01.pdf) y [fuente](../clases/unidad_01/c01/apunte.tex). Nuevo formato breve de consulta y práctica, pendiente de revisión docente independiente del Beamer.
+
+## Preparación docente
+
+- Clase 01: [PDF](../material_compilado/preparacion_docente/c01.pdf) y [fuente](../clases/unidad_01/c01/preparacion_docente.tex). Se conserva el antiguo apunte de apoyo docente, renombrado para distinguirlo del apunte estudiantil. Pendiente de revisión.

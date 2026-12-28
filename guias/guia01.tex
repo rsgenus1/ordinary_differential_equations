@@ -1,0 +1,237 @@
+\input{plantillas/guias/base.tex}
+\hypersetup{pdftitle={Guía 1 - EDO de primer orden y modelación}}
+\begin{document}
+\GuiaTitulo{1}{EDO de primer orden y modelación}
+\cab{C01 · Clasificación, soluciones y PVI}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt]
+\item Forma normal: \((xy+x^2y)\dd x+xy\dd y=0\).
+\item Forma normal: \(x^2y''=1-y'\).
+\item Forma normal: \(y=y'-yy'''\).
+\item Forma normal: \(y\dd x+xy^2\dd y=0\).
+\item Verifique \(y=x^3\) para \(y'+y=x^3+3x^2\).
+\item Verifique \(y=e^{2x}\) para \(y''-y'-y=e^{2x}\).
+\item Verifique \(y=xe^{-x}\) para \(y'+y=e^{-x}\).
+\item Verifique \(y=xe^x\) para \(y''-2y'+y=0\).
+\item Verifique que \(x^2+y^3=1\) define ramas de solución de \(y'=-2x/(3y^2)\).
+\item Verifique \(y=(x^2/6+C)^3\) y \(y=0\) para \(y'=x\sqrt[3]{y^2}\). Identifique la solución singular respecto de esa familia.
+\item Sabiendo que \(y=Ce^{3x}\) es la familia general de \(y'=3y\), resuelva \(y(0)=2\).
+\item Clasifique \(x^2y'''+\cos(x)y'=x^3\).
+\item Clasifique \((y'')^2+xy=1\).
+\item Clasifique \(y'+y\cos x=0\).
+\item De \(y=C/(x-2)\), familia de \((x-2)y'+y=0\) donde \(x\ne2\), halle la particular con \(y(3)=4\) y su intervalo máximo.
+\end{enumerate}
+\cab{C01 · Variables separables}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Resuelva \(y'=e^{41x}\).
+\item Resuelva \(\dd s/\dd t=st+s\).
+\item Resuelva \(t\,\dd r/\dd t=1\).
+\item Resuelva \(y'=xy+x-y-1\).
+\item Resuelva \(y'=4/x,\ y(e)=-1\).
+\item Resuelva \(y'-y\sqrt{x}=0\), \(x>0\).
+\item Resuelva \(H'=5(t-2)^4,\ H(2)=1\).
+\item Resuelva \(y'=-y^2/(1+x^2),\ y(0)=1/2\).
+\item Resuelva \(y'=x(y-4)\).
+\item Resuelva \(y'=6xy^2,\ y(0)=1\); intervalo máximo.
+\item Resuelva \(y'=-2x/y,\ y(0)=2\); intervalo máximo.
+\item Resuelva \(y'=2(y+3),\ y(1)=0\).
+\end{enumerate}
+\cab{C02–C03 · Lineales de primer orden}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Resuelva \(y'-10y=12\).
+\item Resuelva \(y'-xy=x^3\).
+\item Resuelva \(y'+y/x=x\), \(x>0\).
+\item Resuelva \(2y'+3y/x=1/x^2,\ x>0\).
+\item Resuelva \(y'+y/x=e^x,\ x>0\).
+\item Resuelva \(y'-y=-2xe^x\).
+\item Resuelva \(y'+4y=24,\ y(0)=2\).
+\item Resuelva \(y'+y/x=\ln x,\ y(1)=-1/4\).
+\item Use factor integrante para \(3y'+6y=9x\).
+\item Use Leibniz en \(xy'+4y=5x^3,\ x>0\).
+\item Resuelva \(y'+2y=e^{-2x},\ y(0)=4\).
+\item Resuelva \(y'+(\tan x)y=\cos x,\ |x|<\pi/2\).
+\end{enumerate}
+\cab{C02 · Exactas y factor integrante}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Compruebe exactitud y resuelva \(2xy^3\dd x+3x^2y^2\dd y=0\).
+\item Compruebe exactitud y resuelva \((1+y)\dd x+(1+x)\dd y=0\).
+\item Compruebe exactitud y resuelva \((y^2+2xy)\dd x+(2xy+x^2)\dd y=0\).
+\item Compruebe exactitud y resuelva \((y\cos(xy)+1)\dd x+x\cos(xy)\dd y=0\).
+\item Decida exactitud y resuelva si procede: \(\dd x/x+\dd y/y=0\).
+\item Decida exactitud y resuelva solo si procede: \(xy^3\dd x+x^2y\dd y=0\).
+\item Decida exactitud y resuelva solo si procede: \(x\sin y\dd x+y\cos x\dd y=0\).
+\item Decida exactitud y resuelva si procede: \((e^{xy}+xye^{xy})\dd x+x^2e^{xy}\dd y=0\).
+\item Encuentre factor integrante y resuelva \(e^x\dd x+2e^x\dd y=0\).
+\item Encuentre factor integrante en \(x>0\): \(2y^2\dd x+xy\dd y=0\).
+\item Compruebe exactitud y resuelva \(y^2e^{xy^2}\dd x+2xye^{xy^2}\dd y=0\).
+\item Encuentre factor y resuelva \(2e^{-y}\dd x=e^{-y}\dd y\).
+\item Resuelva por exactitud \((3x^2+2y)\dd x+(2x+6y^2)\dd y=0\).
+\item Resuelva por exactitud \((2xe^y+1)\dd x+x^2e^y\dd y=0\).
+\item Encuentre \(\mu(x)\) y resuelva \(5y\dd x+x\dd y=0,\ x>0\).
+\item Encuentre \(\mu(y)\) y resuelva \(y\dd x+3x\dd y=0,\ y>0\).
+\item Resuelva por exactitud \((y+4x)\dd x+(x+2y)\dd y=0,\ y(0)=2\).
+\end{enumerate}
+\cab{C02 · Homogéneas y selección de método}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Resuelva como homogénea \(y\dd x+x\dd y=0,\ x>0\).
+\item Resuelva como homogénea \(y'=(x+3y)/(3x+y)\), \(x>0,\ 3x+y\ne0\).
+\item Resuelva \((x^2-xy)\dd x+x^2\dd y=0,\ x>0\), como homogénea.
+\item Identifique método y resuelva \(y'-4y=2e^{4x}\).
+\item Identifique método y resuelva \((2x+1)\dd x+3\dd y=0\).
+\item Identifique método y resuelva \((y+2x^2y)\dd x+x\dd y=0,\ x>0\).
+\item Identifique método y resuelva \(\dd y+y\dd x=0,\ y(0)=2\).
+\item Resuelva por sustitución homogénea \(y'=3+2y/x,\ x>0\).
+\item Resuelva \((x-4y)\dd x+2x\dd y=0,\ x>0\), como homogénea.
+\item Traslade el origen y resuelva \(-(2x+y-5)\dd x+(x-2)\dd y=0,\ x>2\).
+\item Traslade y resuelva \(-(3y-x-2)\dd x+(x-1)\dd y=0,\ x>1\).
+\end{enumerate}
+\cab{C03 · Bernoulli}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Resuelva \(y'+2y/x=y^2,\ x>0\).
+\item Resuelva \(y'+(x^3-3/x)y=y^2,\ x>0\).
+\item Resuelva \(y'+3y=1/y\).
+\item Resuelva \(yy'+2y^2/x=1,\ y(1)=1\).
+\item Resuelva \(y'+4y=2y^2\).
+\item Resuelva \(y'-2y=xy^3\).
+\item Resuelva \(y'+2y=6/y,\ y(0)=-2\).
+\end{enumerate}
+\cab{C03–C04 · Reducción cuando no aparece y}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Resuelva \(y''=3(y')^2\), mediante \(u=y'\).
+\item Resuelva \(y''+4y'=8\).
+\item Resuelva \(xy''=4y',\ x>0\).
+\item Resuelva \(y''=2x,\ y(0)=3,\ y'(0)=-2\).
+\item Resuelva \(y''-3y'=9,\ y(0)=1,\ y'(0)=0\).
+\item Resuelva \(y''+2y'=6x\).
+\item Resuelva \(y''=-(y')^2,\ y'(0)=1,\ y(0)=0\).
+\end{enumerate}
+\cab{C04 · Crecimiento y decrecimiento}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Un cultivo bacteriano crece a tasa relativa constante. A las 2 h hay 1200 bacterias y a las 4 h, 4800. Determine la población inicial.
+\item Una muestra de yodo-131 tiene vida media de 8 días y masa inicial 120 mg. ¿Cuándo quedarán 7,5 mg?
+\item Una muestra arqueológica conserva el 12,5\% del C-14 original, cuya vida media es 5730 años. Estime su antigüedad.
+\item Una sustancia de 90 g se reduce a 70 g en 5 min. Determine cuándo quedan 40 g bajo tasa relativa constante.
+\item En el modelo anterior, calcule la masa tras 20 min.
+\item Un cultivo inicia con 500 células y alcanza 800 en 4 min. Halle el modelo.
+\item Una población se triplica en 6 h. Determine \(k\) y el factor de crecimiento en 18 h.
+\item Una masa de 240 g pierde el 25\% en 2 días. Halle el modelo y la vida media.
+\item Una muestra tiene 50 mg a las 3 h y 25 mg a las 7 h. Halle su masa inicial.
+\end{enumerate}
+\clearpage
+\encabezado{Guía 1}{Soluciones y pistas}
+\begingroup\color{solucion}
+\cab{C01 · Clasificación, soluciones y PVI}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt]
+\item \(y'=-(1+x)\) donde \(xy\ne0\).
+\item \(y''=(1-y')/x^2,\ x\ne0\).
+\item \(y'''=(y'-y)/y,\ y\ne0\).
+\item \(y'=-1/(xy)\), donde \(xy\ne0\).
+\item \(y'=3x^2\); se cumple.
+\item \(4e^{2x}-2e^{2x}-e^{2x}=e^{2x}\).
+\item \(y'=(1-x)e^{-x}\); la suma es \(e^{-x}\).
+\item \(y'=(x+1)e^x,\ y''=(x+2)e^x\); la suma es cero.
+\item \(2x+3y^2y'=0\); válido donde \(y\ne0\), es decir, \(x\ne\pm1\).
+\item \(y'=x(x^2/6+C)^2\); \(y=0\) no se obtiene fijando \(C\). La familia no es exhaustiva.
+\item \(C=2\), \(y=2e^{3x}\).
+\item Orden 3, lineal.
+\item Orden 2, no lineal.
+\item Orden 1, lineal.
+\item \(C=4,\ y=4/(x-2)\), \(I=(2,\infty)\).
+\end{enumerate}
+\cab{C01 · Variables separables}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(y=e^{41x}/41+C\).
+\item \(s=Ce^{t^2/2+t}\), incluido cero.
+\item \(r=\ln|t|+C,\ t\ne0\).
+\item \(y'=(x-1)(y+1)\); \(y=-1+Ce^{x^2/2-x}\), incluido \(C=0\).
+\item \(y=4\ln x-5,\ x>0\).
+\item \(y=Ce^{2x^{3/2}/3}\), incluido cero.
+\item \(H=(t-2)^5+1\).
+\item \(1/y=\arctan x+2\); \(y=1/(2+\arctan x)\) en \(\R\).
+\item \(y=4+Ce^{x^2/2}\); \(C=0\) da \(y=4\).
+\item \(-1/y=3x^2-1\), \(y=1/(1-3x^2)\), \(I=(-1/\sqrt3,1/\sqrt3)\).
+\item \(y^2=4-2x^2\), \(y=\sqrt{4-2x^2}\), \(I=(-\sqrt2,\sqrt2)\).
+\item \(y=-3+3e^{2(x-1)}\).
+\end{enumerate}
+\cab{C02–C03 · Lineales de primer orden}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(y=-6/5+Ce^{10x}\).
+\item \(\mu=e^{-x^2/2}\). Pista: \(\int x^3e^{-x^2/2}\dd x=-(x^2+2)e^{-x^2/2}\). \(y=-(x^2+2)+Ce^{x^2/2}\).
+\item \(\mu=x\); \(xy=x^3/3+C\); \(y=x^2/3+C/x\).
+\item \(p=3/(2x),q=1/(2x^2)\); \(\mu=x^{3/2}\); \(y=1/x+Cx^{-3/2}\).
+\item \(xy=\int xe^x\dd x+C=(x-1)e^x+C\); \(y=[(x-1)e^x+C]/x\).
+\item \(y=e^x(C-x^2)\).
+\item \(y=6-4e^{-4x}\).
+\item \(xy=x^2\ln x/2-x^2/4+C\), \(C=0\); \(y=x\ln x/2-x/4,\ x>0\).
+\item \(p=2,q=3x,\ \mu=e^{2x}\); \(y=3x/2-3/4+Ce^{-2x}\).
+\item \(y=x^{-4}(\int5x^6\dd x+C)=5x^3/7+C/x^4\).
+\item \(y=e^{-2x}(x+4)\).
+\item \(\mu=\sec x\), \(y=\cos x(x+C)\).
+\end{enumerate}
+\cab{C02 · Exactas y factor integrante}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(M_y=N_x=6xy^2\); \(x^2y^3=C\).
+\item \(M_y=N_x=1\); \(x+xy+y=C\).
+\item \(M_y=N_x=2y+2x\); \(xy^2+x^2y=C\).
+\item \(M_y=N_x=\cos(xy)-xy\sin(xy)\); \(\sin(xy)+x=C\).
+\item Exacta en cuadrantes; \(\ln|x|+\ln|y|=C\).
+\item \(M_y=3xy^2,\ N_x=2xy\); no exacta en un abierto.
+\item \(M_y=x\cos y,\ N_x=-y\sin x\); no exacta.
+\item Exacta; \(\Phi=xe^{xy}=C\).
+\item \(r=-1\), \(\mu=e^{-x}\); \(x+2y=C\).
+\item \(r=3/x\) donde \(y\ne0\), \(\mu=x^3\); \(x^4y^2/2=C\), \(y=C_1/x^2\), incluido cero.
+\item \(\Phi=e^{xy^2}\); \(xy^2=C\).
+\item \(M=2e^{-y},N=-e^{-y}\); \(r=2,\ \mu=e^{2x}\); \(e^{2x-y}=C\); \(y=2x+C_1\).
+\item \(M_y=N_x=2\); \(x^3+2xy+2y^3=C\).
+\item \(M_y=N_x=2xe^y\); \(x^2e^y+x=C\).
+\item \(r=4/x\), \(\mu=x^4\); \(x^5y=C\).
+\item \(s=(3-1)/y\), \(\mu=y^2\); \(xy^3=C\).
+\item \(xy+2x^2+y^2=4\); \(y=(-x+\sqrt{16-7x^2})/2\), \(|x|<4/\sqrt7\).
+\end{enumerate}
+\cab{C02 · Homogéneas y selección de método}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(y=xu\) da \(xu'=-2u\), \(u=C/x^2\); \(y=C/x\).
+\item Pista: \(xu'=(1-u^2)/(3+u)\). Las rectas \(y=\pm x\) son soluciones. Integrar \((3+u)/(1-u^2)\): \(\ln|1+u|-2\ln|1-u|=\ln x+C\). \((x+y)/(x-y)^2=C_1\); incluir \(y=x\).
+\item \(xu'=-1\), \(u=C-\ln x\); \(y=x(C-\ln x)\).
+\item Lineal; \(y=e^{4x}(2x+C)\).
+\item Exacta; \(x^2+x+3y=C\).
+\item Lineal homogénea; \(\mu=xe^{x^2}\); \(y=Ce^{-x^2}/x\).
+\item Separable; \(y=2e^{-x}\).
+\item \(xu'=3+u\); \(u=-3+Cx\); \(y=-3x+Cx^2\).
+\item \(xu'=u-1/2\); \(y=x/2+Cx^2\).
+\item Pista: cero común \((2,1)\). \(X=x-2,Y=y-1\), \(Y'=2+Y/X\); \(Y=Xu\), \(Xu'=2\); \(y=1+(x-2)(C+2\ln(x-2))\).
+\item Cero común \((1,1)\); \(Y'=3Y/X-1\), \(Xu'=2u-1\). \(y=1+(x-1)/2+C(x-1)^3\).
+\end{enumerate}
+\cab{C03 · Bernoulli}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(u=1/y\), \(u'-2u/x=-1\); \(u=x+Cx^2\). \(y=0\) o \(y=1/(x+Cx^2)\).
+\item Pista: \(u=1/y\), factor \(x^3e^{-x^4/4}\). \((\mu u)'=-\mu\); \(\mu u=e^{-x^4/4}+C\); \(y=x^3/(1+Ce^{x^4/4})\) o cero.
+\item \(u=y^2,\ u'+6u=2\); \(y=\pm\sqrt{1/3+Ce^{-6x}}\) donde radicando positivo.
+\item \(u=y^2,\ u'+4u/x=2\); \(u=2x/5+C/x^4,\ C=3/5\); \(y=\sqrt{2x/5+3/(5x^4)},x>0\).
+\item \(u=1/y,\ u'-4u=-2\); \(u=1/2+Ce^{4x}\); \(y=0\) o \(1/u\).
+\item \(u=y^{-2},\ u'+4u=-2x\); \(u=-x/2+1/8+Ce^{-4x}\); \(y=0\) o \(y=\pm u^{-1/2}\) donde \(u>0\).
+\item \(u=y^2,\ u'+4u=12\); \(u=3+e^{-4x}\); \(y=-\sqrt{3+e^{-4x}}\).
+\end{enumerate}
+\cab{C03–C04 · Reducción cuando no aparece y}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(u'=3u^2\); \(u=0\) da \(y=C_2\); si \(u\ne0\), \(u=-1/(3x+C_1)\), \(y=-\ln|3x+C_1|/3+C_2\).
+\item \(u'+4u=8\), \(u=2+C_1e^{-4x}\); \(y=2x+C_2+C_3e^{-4x}\).
+\item \(xu'=4u\); \(u=C_1x^4\); \(y=C_2+C_3x^5\).
+\item \(u=x^2-2\); \(y=x^3/3-2x+3\).
+\item \(u'-3u=9\); \(u=3e^{3x}-3\); \(y=e^{3x}-3x\).
+\item \(u=3x-3/2+C_1e^{-2x}\); \(y=3x^2/2-3x/2+C_2+C_3e^{-2x}\).
+\item \(u'= -u^2,\ u=1/(1+x)\); \(y=\ln(1+x),x>-1\).
+\end{enumerate}
+\cab{C04 · Crecimiento y decrecimiento}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(e^{2k}=4,\ k=\ln2\ {\rm h}^{-1}\); \(P_0=1200/4=300\).
+\item \(7.5/120=2^{-4}\); 32 días.
+\item \(0.125=2^{-3}\); 17190 años.
+\item \(k=\ln(7/9)/5\); \(t=5\ln(4/9)/\ln(7/9)\) min.
+\item \(90(7/9)^4\) g.
+\item \(P=500(8/5)^{t/4}\), \(t\) en min.
+\item \(k=\ln3/6\ {\rm h}^{-1}\); \(e^{18k}=27\).
+\item \(M=240(3/4)^{t/2}\); \(T=2\ln2/\ln(4/3)\) días.
+\item \(k=-\ln2/4\); \(M_0=50\,2^{3/4}\) mg.
+\end{enumerate}
+\endgroup
+\end{document}

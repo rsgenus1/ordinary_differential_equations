@@ -1,0 +1,229 @@
+\input{plantillas/guias/base.tex}
+\hypersetup{pdftitle={Guía 2 - EDO lineales de orden superior}}
+\begin{document}
+\GuiaTitulo{2}{EDO lineales de orden superior}
+\cab{C07 · Independencia, Wronskiano y conjunto fundamental}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt]
+\item Calcule el Wronskiano de \(\{e^x,e^{2x}\}\) y decida independencia.
+\item Calcule el Wronskiano de \(\{e^x+e^{-x},e^x-e^{-x}\}\).
+\item Calcule el Wronskiano de \(\{\sin2x,\cos2x\}\).
+\item Calcule el Wronskiano de \(\{\ln x,\ln x+1\}\), \(x>0\).
+\item Decida independencia de \(\{1,\sin^2x,\cos^2x\}\), calculando \(W\) y justificando su conclusión.
+\item Calcule \(W(\ln x,1/x,x)\), \(x>0\), y decida independencia.
+\item Compruebe que \(y_1=x^3,\ y_2=x^3\ln x\) son soluciones de \(x^2y''-5xy'+9y=0\), \(x>0\).
+\item Justifique que las combinaciones \(C_1y_1+C_2y_2\) del inciso anterior son soluciones.
+\item Decida mediante \(W\) si las dos soluciones anteriores son fundamentales en \((0,\infty)\).
+\item Decida por definición si \(\{1,2x,3+4x\}\) es independiente en \(\R\).
+\item Decida independencia de \(\{x,x^2,x^4\}\) por definición.
+\item Calcule \(W(1,x^2,x^3)\) y decida independencia en \(\R\).
+\item Con las soluciones dadas \(1,x,x^2\) de \(y'''=0\), resuelva el PVI \(y(0)=3,y'(0)=4,y''(0)=-2\).
+\item Indique el mayor intervalo en que el teorema garantiza solución única de \((x+2)y''+xy'+y=\sin x\), \(y(1)=y'(1)=0\).
+\end{enumerate}
+\cab{C08 · Identidad de Abel y segunda solución}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Use Abel para resolver \(y''+y=0\), \(y_1=\sin x\) en \((0,\pi)\).
+\item Use Abel en \(xy''+y'=0,\ y_1=\ln x\), \(x>1\).
+\item Use Abel en \(y''-5y'-50y=0,\ y_1=e^{-5x}\).
+\item Use Abel en \(y''-7y'+6y=0,\ y_1=e^x\).
+\item Use Abel en \(y''+6y'+9y=0,\ y_1=e^{-3x}\).
+\item Use Abel en \(y''-9y=0,\ y_1=e^{3x}\).
+\item Halle \(W(x)\) de dos soluciones de \(y''+(3/x)y'+q(x)y=0\), \(x>0\), si \(W(1)=2\).
+\item Dada \(y_1=x^2\) de \(y''-2y/x^2=0\), \(x>0\), use Abel para hallar una segunda solución.
+\end{enumerate}
+\cab{C08 · Polinomio característico y raíces}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Halle una base real asociada a \(P(r)=r^2+r-2\).
+\item Halle una base real asociada a \(P(r)=r^2+r-6\).
+\item Halle una base asociada a \(P(r)=r^2(r+4)\).
+\item Halle una base asociada a \(P(r)=2r^2-3r-2\).
+\item Halle una base asociada a \(P(r)=2r^2-r-3\).
+\item Halle una base real asociada a \(P(r)=r^2+25\).
+\item Halle una base real asociada a \(P(r)=r^2-2r+5\).
+\item Halle una base real asociada a \(P(r)=r^2+2r+2\).
+\item Resuelva \(y''+2y'-24y=0\).
+\item Resuelva \(y''-y'-2y=0\).
+\item Resuelva \(2y''+5y'-3y=0\).
+\item Resuelva \(y''+7y=0\).
+\item Resuelva \(y''-6y'+10y=0\).
+\item Resuelva \(y'''-2y''-y'=0\).
+\item Resuelva \(y'''-4y''+y'+6y=0\).
+\item Resuelva \(y'''-4y''+4y'-16y=0\).
+\item Resuelva \(2y^{(4)}-13y'''+28y''-20y'=0\).
+\item Resuelva \(y''+8y'+16y=0\).
+\item Resuelva \(y''-4y=0\).
+\item Resuelva \(y''-3y'-4y=0\).
+\item Resuelva \(2y''-3y'+2y=0\).
+\item Resuelva \(6y''+5y'-6y=0\).
+\item Resuelva \(y''-4y'+5y=0\).
+\item Resuelva \(3y''-2y'=0\).
+\item Resuelva \(4y''-4y'+5y=0\).
+\item Halle una base asociada a \(P(r)=(r+3)^3\).
+\item Halle una base asociada a \(P(r)=(r^2+9)^2\).
+\item Halle una base asociada a \(P(r)=r^2(r-2)(r^2+1)\).
+\item Resuelva \(y''+2y'+5y=0,\ y(0)=3,y'(0)=1\).
+\item Resuelva \(y''-8y'+16y=0,\ y(0)=1,y'(0)=2\).
+\item Resuelva \(y'''+8y''+16y'=0\).
+\item Resuelva \(y''-4y'+13y=0,\ y(0)=0,y'(0)=6\).
+\end{enumerate}
+\cab{C09 · Coeficientes indeterminados, resonancia y anuladores}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Halle una particular de \(y''+10y'+y=5x^2+99x\).
+\item Halle una particular de \(y''-y'-y=e^{2x}\).
+\item Halle una particular de \(y''-7y'+7y=-2e^{3x}\).
+\item Halle una particular de \(y''+5y=3\sin2x\).
+\item Halle una particular de \(y''-4y=-4e^{-2x}\).
+\item Halle una particular de \(y''-2y'+12y=24x^3-4x+26\).
+\item Resuelva \(y''-5y'+6y=30x^2-50x+10\).
+\item Resuelva \(2y''-17y'+30y=15e^x\).
+\item Resuelva \(y''-2y'+10y=24e^{-x}\).
+\item Resuelva \(y''+3y'-3y=5x^2\).
+\item Resuelva \(2y''-9y'-6y=-45x\).
+\item Resuelva \(y''-3y'+5y=5\).
+\item Resuelva \(y''+4y'+3y=-e^{2x},\ y(0)=0,y'(0)=3\).
+\item Halle un ensayo adecuado para \(P(D)y=x^2e^{3x}\), \(P(r)=(r-3)^2(r+1)\).
+\item Halle un ensayo adecuado para \((D^2+4)^2y=e^x+\cos2x\).
+\item Halle un anulador de \(x^3+e^{2x}\sin x\).
+\item Halle una particular de \(y''+16y=8\cos4x\).
+\item Halle una particular de \(y''+6y'+9y=6e^{-3x}\).
+\item Resuelva \(y''-y'=3x+2\).
+\item Resuelva \(y''+y=2x+\sin x\).
+\end{enumerate}
+\cab{C10 · Variación de parámetros}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Para la EDO normalizada con base \(e^x,e^{-x}\) y \(g=-x\), halle una particular por variación de parámetros.
+\item Para la EDO normalizada con base \(e^{2x},e^{3x}\) y \(g=2e^x\), halle una particular.
+\item Para la EDO normalizada con base \(e^{-x},e^{2x}\) y \(g=-4x\), halle una particular.
+\item Para la EDO normalizada con base \(1,e^{-3x}\) y \(g=6x+2\), halle una particular.
+\item Resuelva \(y''-5y'+6y=5x,\ y(0)=3,y'(0)=7\), por variación de parámetros.
+\item Resuelva \(y''+4y=2\sec2x,\ |x|<\pi/4\), por variación de parámetros.
+\item Resuelva \(y''=1/x^3,\ x>0\), usando la base \(1,x\) y variación de parámetros.
+\item Halle una particular de \(y''-y=2e^{-x}\) por variación de parámetros.
+\item Halle una particular de \(2y''+8y=4\sin2x\) por variación de parámetros.
+\end{enumerate}
+\cab{C10 · Modelo masa-resorte}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Una masa de \(1/2\) kg está unida a un resorte con \(k=8\) N/m. Sin amortiguamiento ni fuerza externa, plantee la EDO y determine el período.
+\item Una masa de 15 kg oscila sin amortiguamiento con frecuencia \(1/(2\pi)\) Hz. Halle \(k\), la EDO y la nueva frecuencia y EDO si se cambia a 60 kg.
+\item Un resorte de longitud natural 6 m se alarga a 10 m con una masa de peso 10 N. Tome \(g=9.8\) m/s\(^2\) y \(c=5\) N\,s/m. Desde el equilibrio, velocidad inicial 4 m/s hacia abajo. Halle el movimiento y su desplazamiento máximo.
+\item Una masa de 2 kg, \(k=18\) N/m, \(c=8\) N\,s/m, parte en reposo 1 m bajo el equilibrio. Halle \(x(t)\) y los cruces del equilibrio (eje positivo abajo).
+\item En el sistema anterior, la velocidad inicial es 3 m/s hacia arriba. Halle el movimiento y los cruces.
+\item Para \(m=2,k=32,c=0\), \(x(0)=2,x'(0)=-4\), determine la amplitud y el período.
+\item Para \(m=1,k=9,c=6\), \(x(0)=2,x'(0)=1\), clasifique y resuelva.
+\item Para \(m=1,k=8,c=6\), \(x(0)=0,x'(0)=2\), clasifique y resuelva.
+\item Para \(m=2,k=20,c=4\), \(x(0)=1,x'(0)=2\), clasifique y resuelva.
+\end{enumerate}
+\clearpage
+\encabezado{Guía 2}{Soluciones y pistas}
+\begingroup\color{solucion}
+\cab{C07 · Independencia, Wronskiano y conjunto fundamental}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt]
+\item \(W=e^{3x}\ne0\); independientes.
+\item \(W=(e^x+e^{-x})^2-(e^x-e^{-x})^2=4\); independientes.
+\item \(W=-2\); independientes.
+\item \(W=-1/x\); independientes.
+\item \(W=0\) porque la primera columna es suma de las otras dos; \(1-\sin^2x-\cos^2x=0\) prueba dependencia.
+\item Pista: use una matriz de orden 3. \(W=-2\ln x/x^3\); \(W(e)\ne0\), independientes aunque \(W(1)=0\).
+\item Para \(y_1\), \(6x^3-15x^3+9x^3=0\). Para \(y_2\), \(y_2'=x^2(3\ln x+1)\), \(y_2''=x(6\ln x+5)\); los términos se cancelan.
+\item Por superposición de soluciones de una EDO lineal homogénea.
+\item \(W=x^5\ne0\). La EDO es regular de orden 2 en ese intervalo; forman una base.
+\item \(3\cdot1+2(2x)-(3+4x)=0\); dependiente.
+\item Comparar coeficientes en \(Ax+Bx^2+Cx^4=0\) da \(A=B=C=0\); independiente.
+\item \(W=6x^2\); \(W(1)\ne0\).
+\item \(W=2\); \(C_1=3,C_2=4,2C_3=-2\); \(y=3+4x-x^2\).
+\item Coeficientes continuos y principal no nulo en \((-2,\infty)\).
+\end{enumerate}
+\cab{C08 · Identidad de Abel y segunda solución}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(p=0,\ v'=1/\sin^2x,\ v=-\cot x\), \(y_2=-\cos x\); \(y=C_1\sin x+C_2\cos x\).
+\item \(p=1/x,\ v'=1/[x(\ln x)^2]\), \(v=-1/\ln x\); \(y_2=-1\), \(y=C_1+C_2\ln x\).
+\item \(p=-5,\ v'=e^{15x}\); \(v=e^{15x}/15\); \(y_2=e^{10x}/15\). Base \(e^{-5x},e^{10x}\).
+\item \(p=-7,\ v'=e^{5x}\); \(y_2=e^{6x}/5\). Base \(e^x,e^{6x}\).
+\item \(v'=e^{-6x}/e^{-6x}=1\); \(v=x\), \(y_2=xe^{-3x}\).
+\item \(v'=e^{-6x}\), \(y_2=-e^{-3x}/6\). Base \(e^{3x},e^{-3x}\).
+\item \(W=Ce^{-3\ln x}=Cx^{-3}\); \(W=2/x^3\).
+\item \(p=0,\ v'=x^{-4}\), \(v=-1/(3x^3)\); \(y_2=-1/(3x)\). Base \(x^2,x^{-1}\).
+\end{enumerate}
+\cab{C08 · Polinomio característico y raíces}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \((r-1)(r+2)\); \(e^x,e^{-2x}\).
+\item \((r-2)(r+3)\); \(e^{2x},e^{-3x}\).
+\item \(1,x,e^{-4x}\).
+\item \((2r+1)(r-2)\); \(e^{-x/2},e^{2x}\).
+\item \((2r-3)(r+1)\); \(e^{3x/2},e^{-x}\).
+\item \(\cos5x,\sin5x\).
+\item \(1\pm2i\); \(e^x\cos2x,e^x\sin2x\).
+\item \(-1\pm i\); \(e^{-x}\cos x,e^{-x}\sin x\).
+\item \(P=(r-4)(r+6)\); \(y=C_1e^{4x}+C_2e^{-6x}\).
+\item \(P=(r-2)(r+1)\); \(y=C_1e^{2x}+C_2e^{-x}\).
+\item \(P=(2r-1)(r+3)\); \(y=C_1e^{x/2}+C_2e^{-3x}\).
+\item \(r=\pm i\sqrt7\); \(y=A\cos(\sqrt7 x)+B\sin(\sqrt7 x)\).
+\item \(r=3\pm i\); \(y=e^{3x}(A\cos x+B\sin x)\).
+\item \(P=r(r^2-2r-1)\); \(y=C_1+C_2e^{(1+\sqrt2)x}+C_3e^{(1-\sqrt2)x}\).
+\item \(P=(r-2)(r-3)(r+1)\); \(y=C_1e^{2x}+C_2e^{3x}+C_3e^{-x}\).
+\item \(P=(r-4)(r^2+4)\); \(y=C_1e^{4x}+C_2\cos2x+C_3\sin2x\).
+\item Pista: \(P=r(r-2)^2(2r-5)\). \(y=C_1+(C_2+C_3x)e^{2x}+C_4e^{5x/2}\).
+\item \(P=(r+4)^2\); \(y=(A+Bx)e^{-4x}\).
+\item \(P=(r-2)(r+2)\); \(y=Ae^{2x}+Be^{-2x}\).
+\item \(P=(r-4)(r+1)\); \(y=Ae^{4x}+Be^{-x}\).
+\item \(r=(3\pm i\sqrt7)/4\); \(y=e^{3x/4}(A\cos(\sqrt7 x/4)+B\sin(\sqrt7 x/4))\).
+\item \(P=(3r-2)(2r+3)\); \(y=Ae^{2x/3}+Be^{-3x/2}\).
+\item \(r=2\pm i\); \(y=e^{2x}(A\cos x+B\sin x)\).
+\item \(P=r(3r-2)\); \(y=A+Be^{2x/3}\).
+\item \(r=1/2\pm i\); \(y=e^{x/2}(A\cos x+B\sin x)\).
+\item \(e^{-3x},xe^{-3x},x^2e^{-3x}\).
+\item \(\cos3x,\sin3x,x\cos3x,x\sin3x\).
+\item \(1,x,e^{2x},\cos x,\sin x\).
+\item \(r=-1\pm2i\); \(A=3,-A+2B=1\); \(y=e^{-x}(3\cos2x+2\sin2x)\).
+\item Raíz 4 doble; \(y=(A+Bx)e^{4x}\), \(A=1,4A+B=2\); \(y=(1-2x)e^{4x}\).
+\item \(P=r(r+4)^2\); \(y=C_1+(C_2+C_3x)e^{-4x}\).
+\item \(r=2\pm3i\); \(A=0,3B=6\); \(y=2e^{2x}\sin3x\).
+\end{enumerate}
+\cab{C09 · Coeficientes indeterminados, resonancia y anuladores}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(y_p=Ax^2+Bx+C\); \(A=5,20A+B=99,2A+10B+C=0\); \(y_p=5x^2-x\).
+\item \(y_p=Ae^{2x}\), \(P(2)=1\); \(y_p=e^{2x}\).
+\item \(P(3)=-5\); \(y_p=2e^{3x}/5\).
+\item \(y_p=A\cos2x+B\sin2x\); \(P(D)y_p=y_p\); \(y_p=3\sin2x\).
+\item Raíz \(-2\) simple; \(y_p=Axe^{-2x}\); \(P(D)y_p=-4Ae^{-2x}\), \(A=1\).
+\item Pista: ensayo cúbico completo. Comparar coeficientes da \(A=2,B=1,C=-1,D=11/6\); \(y_p=2x^3+x^2-x+11/6\).
+\item \(y_h=C_1e^{2x}+C_2e^{3x}\); \(y_p=5x^2\) por comparación; sumar.
+\item Raíces \(6,5/2\), \(P(1)=15\); \(y=C_1e^{6x}+C_2e^{5x/2}+e^x\).
+\item \(r=1\pm3i,\ P(-1)=13\); \(y=e^x(A\cos3x+B\sin3x)+(24/13)e^{-x}\).
+\item \(r=(-3\pm\sqrt{21})/2\); \(y_p=Ax^2+Bx+C\), \(A=-5/3,B=-10/3,C=-40/9\); sumar \(y_h\).
+\item \(r=(9\pm\sqrt{129})/4\); \(y_p=15x/2-45/4\); sumar \(y_h\).
+\item \(r=(3\pm i\sqrt{11})/2\); \(y_p=1\); \(y=1+e^{3x/2}(A\cos(\sqrt{11}x/2)+B\sin(\sqrt{11}x/2))\).
+\item \(P(2)=15\); \(y=C_1e^{-x}+C_2e^{-3x}-e^{2x}/15\). \(C_1+C_2=1/15,\ -C_1-3C_2=47/15\); \(C_1=5/3,C_2=-8/5\).
+\item \(s=2\); \(y_p=x^2e^{3x}(Ax^2+Bx+C)\).
+\item Para \(e^x\), no hay resonancia; para \(2i\), \(s=2\). \(y_p=Ae^x+x^2(B\cos2x+C\sin2x)\).
+\item \(D^4[(D-2)^2+1]\).
+\item \(y_p=x(A\cos4x+B\sin4x)\); \(P(D)y_p=-8A\sin4x+8B\cos4x\); \(y_p=x\sin4x\).
+\item Raíz \(-3\) doble; \(y_p=Ax^2e^{-3x}\); \(P(D)y_p=2Ae^{-3x}\); \(y_p=3x^2e^{-3x}\).
+\item \(P=r(r-1)\); \(y_p=Ax^2+Bx\); \(-2Ax+2A-B=3x+2\); \(A=-3/2,B=-5\); \(y=C_1+C_2e^x-3x^2/2-5x\).
+\item \(y_p=2x-\tfrac12 x\cos x\), suma de ensayos de polinomio y seno resonante; \(y=C_1\cos x+C_2\sin x+y_p\).
+\end{enumerate}
+\cab{C10 · Variación de parámetros}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(W=-2\); \(u_1'=-xe^{-x}/2,\ u_2'=xe^x/2\); \(u_1=(x+1)e^{-x}/2,\ u_2=(x-1)e^x/2\); \(y_p=x\).
+\item \(W=e^{5x}\); \(u_1'=-2e^{-x},u_2'=2e^{-2x}\); \(u_1=2e^{-x},u_2=-e^{-2x}\); \(y_p=e^x\).
+\item \(W=3e^x\); \(u_1'=4xe^x/3,u_2'=-4xe^{-2x}/3\); \(u_1=4(x-1)e^x/3,u_2=(2x+1)e^{-2x}/3\); \(y_p=2x-1\).
+\item \(W=-3e^{-3x}\); \(u_1'=2x+2/3,\ u_2'=-(2x+2/3)e^{3x}\); \(u_1=x^2+2x/3,\ u_2=-2xe^{3x}/3\); \(y_p=x^2\).
+\item \(W=e^{5x}\), \(u_1'=-5xe^{-2x},u_2'=5xe^{-3x}\). Integrar: \(y_p=5x/6+25/36\). \(y=C_1e^{2x}+C_2e^{3x}+y_p\). Los datos dan \(C_1=3/4,C_2=14/9\).
+\item \(y_1=\cos2x,y_2=\sin2x,W=2\); \(u_1'=-\tan2x,\ u_2'=1\); \(y_p=\tfrac12\cos2x\ln(\cos2x)+x\sin2x\); sumar \(y_h\).
+\item \(W=1,\ u_1'=-1/x^2,u_2'=1/x^3\); \(u_1=1/x,u_2=-1/(2x^2)\); \(y=C_1+C_2x+1/(2x)\).
+\item \(y_1=e^x,y_2=e^{-x},W=-2\); \(u_1'=e^{-2x},u_2'=-1\); \(y_p=-e^{-x}/2-xe^{-x}\), equivalente a \(-xe^{-x}\).
+\item Normalizar \(g=2\sin2x\). \(W=2,\ u_1'=-\sin^22x,u_2'=\cos2x\sin2x\). Integrar y simplificar: \(y_p=-x\cos2x/2\) salvo términos homogéneos.
+\end{enumerate}
+\cab{C10 · Modelo masa-resorte}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(mx''+kx=0\), \(x''+16x=0\). \(\omega=\sqrt{8/(1/2)}=4\); \(T=2\pi/\omega=\pi/2\) s.
+\item \(\omega=2\pi f=1\), \(k=m\omega^2=15\) N/m; \(15x''+15x=0\). Luego \(60x''+15x=0,\omega=1/2,\ f=1/(4\pi)\) Hz.
+\item Pista: eje positivo hacia abajo, \(k=10/4=2.5\), \(m=10/9.8\). La EDO normalizada es \(x''+4.9x'+2.45x=0\), raíces \(r_\pm=(-4.9\pm\sqrt{14.21})/2\). \(x=4(e^{r_+t}-e^{r_-t})/(r_+-r_-)\). El máximo se obtiene en \(t_*=\ln(r_-/r_+)/(r_+-r_-)\); sustituir en \(x(t_*)\).
+\item \(x''+4x'+9x=0\), \(r=-2\pm i\sqrt5\); \(x=e^{-2t}[\cos(\sqrt5t)+2\sin(\sqrt5t)/\sqrt5]\). Cruces \(t=(\pi-\arctan(\sqrt5/2)+n\pi)/\sqrt5,\ n\ge0\).
+\item \(x(0)=1,x'(0)=-3\); \(x=e^{-2t}[\cos(\sqrt5t)-\sin(\sqrt5t)/\sqrt5]\). Cruces \(t=(\arctan\sqrt5+n\pi)/\sqrt5,\ n\ge0\).
+\item \(\omega=4\), \(A=2,B=-1\); \(x=2\cos4t-\sin4t\), amplitud \(\sqrt5\) m, \(T=\pi/2\) s.
+\item \(\Delta=36-36=0\), raíz doble \(-3\); \(x=(2+7t)e^{-3t}\).
+\item \(\Delta=36-32=4>0\), raíces \(-2,-4\); \(x=e^{-2t}-e^{-4t}\).
+\item \(\Delta=16-160=-144\), raíces \(-1\pm3i\); \(x=e^{-t}(\cos3t+\sin3t)\).
+\end{enumerate}
+\endgroup
+\end{document}

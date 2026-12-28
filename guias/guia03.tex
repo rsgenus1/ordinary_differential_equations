@@ -1,0 +1,262 @@
+\input{plantillas/guias/base.tex}
+\hypersetup{pdftitle={Guía 3 - Laplace y series de potencias}}
+\begin{document}
+\GuiaTitulo{3}{Laplace y series de potencias}
+En transformadas directas indique una región de convergencia. En las inversas y PVI se considera \(t\ge0\); en series, no se estudian los extremos del intervalo.
+\cab{C13 · Definición de la transformada de Laplace}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt]
+\item Calcule por definición \(\Lap\{e^{-t}\}\) e indique la convergencia.
+\item Calcule por definición \(\Lap\{te^t\}\).
+\item Calcule por definición \(\Lap\{e^{t+2}\}\).
+\item Calcule por definición \(\Lap\{t+e^t\}\).
+\item Por definición, transforme la función que vale 0 para \(0\le t<2\) y 3 para \(t\ge2\).
+\item Por definición, transforme la función que vale 1 para \(0\le t\le1\) y \(t\) para \(t>1\).
+\item Por definición, transforme \(f(t)=1-t\) para \(0\le t<\pi\), y cero después.
+\item Calcule por definición \(\Lap\{e^{4t}\}\).
+\item Calcule por definición \(\Lap\{2t\}\).
+\item Determine si \(e^{t^2}\) es de orden exponencial y si \(t^3\) lo es.
+\end{enumerate}
+\cab{C13 · Tabla, linealidad y derivación en s}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Calcule \(\Lap\{4t^3\}\).
+\item Calcule \(\Lap\{1+2t\}\).
+\item Calcule \(\Lap\{4-t+2t^3\}\).
+\item Calcule \(\Lap\{2\cos3t-\sin(-t)\}\).
+\item Calcule \(\Lap\{6e^{3t}-e^t\}\).
+\item Calcule \(\Lap\{4+2\cos4t\}\).
+\item Calcule \(\Lap\{(1-2t)^2\}\).
+\item Calcule \(\Lap\{2e^{-5t}+10\sin2t\}\).
+\item Calcule \(\Lap\{\tfrac1{15}\cos5t+\tfrac1{10}\cos10t\}\).
+\item Calcule \(\Lap\{\tfrac12e^{7t}-\tfrac14\sin6t\}\).
+\item Use integración por partes para deducir \(\Lap\{t^n\}=n!/s^{n+1}\), \(n\in\mathbb N_0\).
+\item Calcule \(\Lap\{t\cos3t\}\).
+\item Calcule \(\Lap\{t^2e^{-2t}\}\) derivando respecto de \(s\).
+\item Calcule \(\Lap\{t\sin5t\}\).
+\item Calcule \(\Lap\{3t^4-2e^{-3t}\}\).
+\end{enumerate}
+\cab{C13 · Transformada de derivadas}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Despeje \(Y(s)\), sin invertir: \(y'+y=1,\ y(0)=3\).
+\item Despeje \(Y(s)\): \(y'-2y=-1-2t,\ y(0)=2\).
+\item Despeje \(Y(s)\): \(-4y'+3y=9t,\ y(0)=4\).
+\item Despeje \(Y(s)\): \(y''-2y'-3y=-3t,\ y(0)=1,y'(0)=4\).
+\item Si \(y(0)=2,y'(0)=-3\), transforme \(2y''+3y'+y\) en términos de \(Y\).
+\item Despeje \(Y(s)\): \(y''+5y'+6y=e^{-t},\,y(0)=1,y'(0)=2\).
+\end{enumerate}
+\cab{C13 · Inversa y fracciones parciales}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Invierta \(4/s-6/s^2\).
+\item Invierta \(1/(s^2+16)+s/(s^2+25)\).
+\item Invierta \(25/(4s^2+36)\).
+\item Invierta \(s/(s^2+s)\).
+\item Invierta \((7s-2)/(s^2+36)\).
+\item Invierta \((1-s-s^3+s^4)/s^6\).
+\item Invierta \((5s-1)/[(s-1)(s+2)]\).
+\item Invierta \(4s/(2s^2-2)\).
+\item Invierta \(5s^2/[(s^2-1)(s^2+4)]\).
+\item Invierta \(4/(s^2-2s-3)\).
+\item Invierta \((3s^2+2s+2)/[(s+2)(s^2+1)]\).
+\item Invierta \((8s^3-5s^2+36s-16)/[(s^2-s)(s^2+4)]\).
+\item Invierta \(8/s^5+4/(s^2+16)\).
+\item Invierta \(1/[s(s+1)^2]\).
+\item Invierta \((2s+5)/[(s+1)(s+4)]\).
+\item Invierta \(1/[s^2(s+2)]\).
+\end{enumerate}
+\cab{C13 · PVI por transformada e inversa}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Resuelva por Laplace \(y'-y=e^{2t},\ y(0)=1\).
+\item Resuelva \(y'+y=t,\ y(0)=-1\).
+\item Resuelva \(y'-3y=-4e^{-t},\ y(0)=2\).
+\item Resuelva \(y'-5y=2-10t,\ y(0)=1\).
+\item Resuelva \(y'+3y=15,\ y(0)=6\).
+\item Resuelva \(y'-3y=-e^{2t}-2e^t,\ y(0)=3\).
+\item Resuelva \(y''+4y=6,\ y(0)=1,y'(0)=2\).
+\item Resuelva \(y''-3y'+2y=0,\ y(0)=0,y'(0)=1\).
+\item Resuelva \(y''+2y'+y=0,\ y(0)=2,y'(0)=-1\).
+\end{enumerate}
+\cab{C14 · Heaviside y segundo teorema de traslación}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Escriba con Heaviside \(f(t)=e^{2t}\) para \(1\le t<2\) y cero fuera.
+\item Transforme la función anterior.
+\item Escriba y transforme una entrada de valor 4 entre \(t=2\) y \(t=5\), cero fuera.
+\item Invierta \(e^{-4s}/(s^2+9)\).
+\item Invierta \(e^{-2s}/s^3\).
+\end{enumerate}
+\cab{C14 · Convolución}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Calcule \((2t)*t\).
+\item Calcule \(e^{2t}*t\).
+\item Calcule \((1+t+t^2)*t\).
+\item Calcule \((2e^{-t})*(3e^t)\).
+\item Use convolución para invertir \(1/[s(s^2+9)]\).
+\item Calcule \(e^{-t}*e^{-t}\).
+\end{enumerate}
+\cab{C14 · Traslación en s, productos y transformadas}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Calcule \(\Lap\{e^{9t}*\cos2t\}\).
+\item Calcule \(\Lap\{(4t^2)*(3e^{-t/2})\}\).
+\item Calcule \(\Lap\{te^{\pi t}\}\) por traslación.
+\item Calcule \(\Lap\{\delta(t-1)*e^{2t}\}\).
+\item Calcule \(\Lap\{8(t^2-2t)*H(t-2)\}\).
+\item Calcule \(\Lap\{H(t-2)*H(t-1)\}\).
+\item Invierta \(1/[(s-4)^2+25]\) por el primer teorema.
+\item Invierta \((s+2)/[(s+2)^2+9]\).
+\item Transforme \(e^{-3t}\sin4t\).
+\end{enumerate}
+\cab{C14–C15 · Impulsos y PVI con retardos}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Resuelva \(y'-2y=e^{2t}-4,\ y(0)=2\), por Laplace.
+\item Resuelva \(y'-4y=\delta(t-1),\ y(0)=0\).
+\item Resuelva \(y''+y=\delta(t-3),\ y(0)=1,y'(0)=0\).
+\item Resuelva \(y'+y=H(t-1)(t-1),\ y(0)=0\).
+\item Resuelva \(y''+16y=2\delta(t-2),\ y(0)=y'(0)=0\).
+\item Resuelva \(y'+2y=H(t-1)-H(t-5),\ y(0)=0\).
+\item Resuelva \(y''+9y=H(t-2),\ y(0)=y'(0)=0\).
+\end{enumerate}
+\cab{C15 · Series: centro, radio e intervalo abierto}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Halle centro, radio e intervalo abierto de \(\sum_{n=0}^\infty nx^n\), sin estudiar extremos.
+\item Halle centro, radio e intervalo abierto de \(\sum_{n=0}^\infty(n^2-n)(x-1)^n\).
+\item Halle centro, radio e intervalo abierto de \(\sum_{n=1}^\infty (x+3)^n/n\).
+\item Halle centro y radio de \(\sum_{n=0}^\infty x^n/(n+1)!\).
+\item Halle centro, radio e intervalo abierto de \(\sum_{n=0}^\infty n(x+7)^n/2^n\).
+\item Halle centro y radio de \(\sum_{n=0}^\infty n!(x-\pi)^n/e^n\).
+\end{enumerate}
+\cab{C15 · Derivación, índices y recurrencias}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item Si \(y=\sum_{n\ge0}a_n(x-2)^n\), escriba \(y'\) e \(y''\) como series desde \(n=0\).
+\item Resuelva por series \(y''+4y=0,\ y(0)=1,y'(0)=0\). Obtenga recurrencia y tres términos no nulos.
+\item Resuelva por series \(y''+2xy=0,\ y(0)=1,y'(0)=0\). Obtenga recurrencia y tres términos no nulos.
+\item Resuelva por series \(y''+xy'=0,\ y(0)=0,y'(0)=1\). Obtenga recurrencia y tres términos no nulos.
+\end{enumerate}
+\clearpage
+\encabezado{Guía 3}{Soluciones y pistas}
+\begingroup\color{solucion}
+\cab{C13 · Definición de la transformada de Laplace}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt]
+\item \(\int_0^\infty e^{-(s+1)t}\dd t=1/(s+1)\), \(s>-1\).
+\item Integrar por partes con \(s>1\); \(F(s)=1/(s-1)^2\).
+\item \(e^2\int_0^\infty e^{-(s-1)t}\dd t=e^2/(s-1),s>1\).
+\item Integrar cada término: \(1/s^2+1/(s-1),s>1\).
+\item \(3\int_2^\infty e^{-st}\dd t=3e^{-2s}/s,\ s>0\).
+\item Integrar en \([0,1]\) y \([1,\infty)\): \(F=1/s+e^{-s}/s^2,\ s>0\).
+\item \(F=\int_0^\pi e^{-st}(1-t)\dd t\). Para \(s\ne0\), \(F=1/s-1/s^2+e^{-\pi s}[(\pi-1)/s+1/s^2]\). En \(s=0\), \(F=\pi-\pi^2/2\); existe para todo \(s\in\R\).
+\item \(1/(s-4),s>4\).
+\item Por partes \(2/s^2,s>0\).
+\item Para \(e^{t^2}\), \(e^{t^2-ct}\to\infty\) para cualquier \(c\); no. Para \(t^3\), \(t^3/e^t\) está acotada en \(t\ge0\); sí.
+\end{enumerate}
+\cab{C13 · Tabla, linealidad y derivación en s}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(24/s^4\), \(s>0\).
+\item \(1/s+2/s^2\), \(s>0\).
+\item \(4/s-1/s^2+12/s^4\), \(s>0\).
+\item \(2s/(s^2+9)+1/(s^2+1)\), \(s>0\).
+\item \(6/(s-3)-1/(s-1)\), \(s>3\).
+\item \(4/s+2s/(s^2+16)\), \(s>0\).
+\item \(1/s-4/s^2+8/s^3\), \(s>0\).
+\item \(2/(s+5)+20/(s^2+4)\), \(s>0\).
+\item \(s/[15(s^2+25)]+s/[10(s^2+100)]\), \(s>0\).
+\item \(1/[2(s-7)]-3/[2(s^2+36)]\), \(s>7\).
+\item Pista: \(I_n=\int_0^\infty t^ne^{-st}\dd t=(n/s)I_{n-1}\) para \(s>0,n\ge1\); \(I_0=1/s\). Inducción.
+\item \(-F'(s)=-\dd[s/(s^2+9)]/\dd s=(s^2-9)/(s^2+9)^2,\ s>0\).
+\item \(F''(s)=\dd^2[(s+2)^{-1}]/\dd s^2=2/(s+2)^3,\ s>-2\).
+\item \(-F'(s)=10s/(s^2+25)^2,\ s>0\).
+\item \(72/s^5-2/(s+3),s>0\).
+\end{enumerate}
+\cab{C13 · Transformada de derivadas}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \((s+1)Y=1/s+3\); \(Y=(3+1/s)/(s+1)\).
+\item \((s-2)Y=2-1/s-2/s^2\).
+\item \((3-4s)Y=9/s^2-16\).
+\item \((s^2-2s-3)Y=s+2-3/s^2\).
+\item \(2(s^2Y-2s+3)+3(sY-2)+Y=(2s^2+3s+1)Y-4s\).
+\item \((s^2+5s+6)Y=1/(s+1)+s+7\).
+\end{enumerate}
+\cab{C13 · Inversa y fracciones parciales}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(4-6t\).
+\item \(\sin4t/4+\cos5t\).
+\item \(25/[4(s^2+9)]\); \(25\sin3t/12\).
+\item Simplificar a \(1/(s+1)\); \(e^{-t}\).
+\item \(7\cos6t-\sin6t/3\).
+\item \(t^5/120-t^4/24-t^2/2+t\).
+\item \(4/[3(s-1)]+11/[3(s+2)]\); \(4e^t/3+11e^{-2t}/3\).
+\item \(1/(s-1)+1/(s+1)\); \(e^t+e^{-t}\).
+\item Pista: descomponer primero en \(1/(s^2-1)+4/(s^2+4)\). \(f=(e^t-e^{-t})/2+2\sin2t\).
+\item \(1/(s-3)-1/(s+1)\); \(e^{3t}-e^{-t}\).
+\item \(2/(s+2)+s/(s^2+1)\); \(2e^{-2t}+\cos t\).
+\item Pista: \(4/s+23/[5(s-1)]-(3s+8)/[5(s^2+4)]\). \(f=4+(23/5)e^t-(3/5)\cos2t-(4/5)\sin2t\).
+\item \(t^4/3+\sin4t\).
+\item \(1/s-1/(s+1)-1/(s+1)^2\); \(1-e^{-t}-te^{-t}\). El último término se deduce derivando \(1/(s+1)\).
+\item \(1/(s+1)+1/(s+4)\); \(e^{-t}+e^{-4t}\).
+\item \(-1/(4s)+1/(2s^2)+1/[4(s+2)]\); \(t/2-1/4+e^{-2t}/4\).
+\end{enumerate}
+\cab{C13 · PVI por transformada e inversa}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \((s-1)Y=1+1/(s-2)\); \(Y=1/(s-2)\); \(y=e^{2t}\).
+\item \((s+1)Y=1/s^2-1\); \(Y=1/s^2-1/s\); \(y=t-1\).
+\item \((s-3)Y=2-4/(s+1)\); \(Y=1/(s+1)+1/(s-3)\); \(y=e^{-t}+e^{3t}\).
+\item \((s-5)Y=1+2/s-10/s^2\); \(Y=1/(s-5)+2/s^2\); \(y=e^{5t}+2t\).
+\item \(Y=(6+15/s)/(s+3)=5/s+1/(s+3)\); \(y=5+e^{-3t}\).
+\item \(Y=[3-1/(s-2)-2/(s-1)]/(s-3)\); descomponer: \(y=e^{3t}+e^{2t}+e^t\).
+\item \((s^2+4)Y=s+2+6/s\); \(Y=3/(2s)-s/[2(s^2+4)]+2/(s^2+4)\); \(y=3/2-\cos2t/2+\sin2t\).
+\item \(Y=1/[(s-1)(s-2)]\); \(y=e^{2t}-e^t\).
+\item \(Y=(2s+3)/(s+1)^2=2/(s+1)+1/(s+1)^2\); \(y=(2+t)e^{-t}\).
+\end{enumerate}
+\cab{C14 · Heaviside y segundo teorema de traslación}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(f=e^{2t}[H(t-1)-H(t-2)]\).
+\item Pista: integrar \(\int_1^2e^{(2-s)t}\dd t\). \(F=(e^{2(2-s)}-e^{2-s})/(2-s)\) si \(s\ne2\), \(F(2)=1\).
+\item \(4[H(t-2)-H(t-5)]\); \(F=4(e^{-2s}-e^{-5s})/s\), con extensión \(F(0)=12\).
+\item \(F=1/(s^2+9)\), \(f=\sin3t/3\). \(f(t-4)=\left.f(t)\right|_{t\to t-4}=\sin(3(t-4))/3\). Resultado \(H(t-4)\sin(3(t-4))/3\).
+\item \(F=1/s^3,\ f=t^2/2\). \(f(t-2)=\left.t^2/2\right|_{t\to t-2}=(t-2)^2/2\); \(H(t-2)(t-2)^2/2\).
+\end{enumerate}
+\cab{C14 · Convolución}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(\int_0^t2u(t-u)\dd u=t^3/3\).
+\item Pista: integrar por partes \(\int_0^t e^{2u}(t-u)\dd u\); \((e^{2t}-1-2t)/4\).
+\item \(\int_0^t(1+u+u^2)(t-u)\dd u=t^2/2+t^3/6+t^4/12\).
+\item \(6e^t\int_0^t e^{-2u}\dd u=3(e^t-e^{-t})\).
+\item \(1*\sin(3t)/3\); \(\int_0^t\sin(3(t-u))/3\dd u=(1-\cos3t)/9\).
+\item \(\int_0^t e^{-u}e^{-(t-u)}\dd u=te^{-t}\).
+\end{enumerate}
+\cab{C14 · Traslación en s, productos y transformadas}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(s/[(s-9)(s^2+4)],s>9\).
+\item \((8/s^3)(3/(s+1/2))=24/[s^3(s+1/2)],s>0\).
+\item \(F(s)=1/s^2\). \(F(s-\pi)=\left.s^{-2}\right|_{s\to s-\pi}=1/(s-\pi)^2,s>\pi\).
+\item \(\Lap\{\delta(t-1)\}=e^{-s}\); producto \(e^{-s}/(s-2),s>2\).
+\item \(8(2/s^3-2/s^2)e^{-2s}/s,\ s>0\).
+\item \((e^{-2s}/s)(e^{-s}/s)=e^{-3s}/s^2,\ s>0\).
+\item \(F=1/(s^2+25), f=\sin5t/5\). \(F(s-4)=\left.F(s)\right|_{s\to s-4}\). Inversa \(e^{4t}\sin5t/5\).
+\item \(F=s/(s^2+9)\), \(f=\cos3t\); \(F(s+2)=\left.F(s)\right|_{s\to s+2}\), \(a=-2\); \(e^{-2t}\cos3t\).
+\item \(F=4/(s^2+16)\); \(F(s+3)=\left.F(s)\right|_{s\to s+3}=4/[(s+3)^2+16]\), \(s>-3\).
+\end{enumerate}
+\cab{C14–C15 · Impulsos y PVI con retardos}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \((s-2)Y=2+1/(s-2)-4/s\); \(Y=2/s+1/(s-2)^2\); \(y=2+te^{2t}\).
+\item \(Y=e^{-s}F,\ F=1/(s-4)\), \(f=e^{4t}\); \(f(t-1)=\left.e^{4t}\right|_{t\to t-1}=e^{4(t-1)}\); \(y=H(t-1)e^{4(t-1)}\).
+\item \(Y=s/(s^2+1)+e^{-3s}/(s^2+1)\); \(f=\sin t\), \(f(t-3)=\left.\sin t\right|_{t\to t-3}\). \(y=\cos t+H(t-3)\sin(t-3)\).
+\item Pista: \(Y=e^{-s}F,\ F=1/[s^2(s+1)]\). \(f=t-1+e^{-t}\); \(f(t-1)=\left.f(t)\right|_{t\to t-1}=t-2+e^{-(t-1)}\); \(y=H(t-1)f(t-1)\).
+\item \(Y=e^{-2s}F,\ F=2/(s^2+16)\); \(f=\sin4t/2\). \(f(t-2)=\left.f(t)\right|_{t\to t-2}\); \(y=H(t-2)\sin(4(t-2))/2\). Salto de velocidad 2.
+\item \(Y=(e^{-s}-e^{-5s})F,\ F=1/[s(s+2)]\); \(f=(1-e^{-2t})/2\). Trasladar \(f(t-1)=\left.f(t)\right|_{t\to t-1}\), \(f(t-5)=\left.f(t)\right|_{t\to t-5}\); \(y=H(t-1)(1-e^{-2(t-1)})/2-H(t-5)(1-e^{-2(t-5)})/2\).
+\item \(Y=e^{-2s}/[s(s^2+9)]\). \(f=(1-\cos3t)/9\); \(f(t-2)=\left.f(t)\right|_{t\to t-2}\); \(y=H(t-2)(1-\cos(3(t-2)))/9\).
+\end{enumerate}
+\cab{C15 · Series: centro, radio e intervalo abierto}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(a=0,\ L=|x|,\ R=1,\ (-1,1)\).
+\item \(a=1,\ L=|x-1|,\ R=1,\ (0,2)\).
+\item \(a=-3,\ L=|x+3|,\ R=1,\ (-4,-2)\).
+\item \(L=\lim |x|/(n+2)=0\); \(a=0,R=\infty\); converge en \(\R\).
+\item \(a=-7,\ L=|x+7|/2,\ R=2,\ (-9,-5)\).
+\item Para \(x\ne\pi\), \(L=\lim (n+1)|x-\pi|/e=\infty\). \(a=\pi,R=0\), converge solo en el centro.
+\end{enumerate}
+\cab{C15 · Derivación, índices y recurrencias}
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*,itemsep=5pt,resume]
+\item \(y'=\sum_{n\ge0}(n+1)a_{n+1}(x-2)^n\), \(y''=\sum_{n\ge0}(n+2)(n+1)a_{n+2}(x-2)^n\).
+\item \(a_{n+2}=-4a_n/[(n+2)(n+1)]\); \(a_0=1,a_1=0\), \(a_2=-2,a_4=2/3\). \(y=1-2x^2+2x^4/3+\cdots=\cos2x\), radio infinito.
+\item Pista: separar el término constante de \(y''\); \(2a_2=0\), \((n+2)(n+1)a_{n+2}+2a_{n-1}=0,\ n\ge1\). \(a_0=1,a_1=0\); \(a_3=-1/3,a_6=1/45\). \(y=1-x^3/3+x^6/45+\cdots\).
+\item \((n+2)(n+1)a_{n+2}+na_n=0,\ n\ge0\). \(a_0=0,a_1=1\); \(a_3=-1/6,a_5=1/40\). \(y=x-x^3/6+x^5/40+\cdots\).
+\end{enumerate}
+\endgroup
+\end{document}

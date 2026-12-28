@@ -60,7 +60,20 @@ Talleres: 5, 11, 16. Evaluaciones regulares: 6, 12, 17. Semana 19: examen de rep
 | 14 | Traslaciones, convolución e impulsos | 20–21 | [TeX](clases/unidad_03/c14/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c14.pdf) |
 | 15 | Aplicaciones de Laplace y series de potencias | 22–23 | [TeX](clases/unidad_03/c15/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c15.pdf) |
 
-Compilar ambos tipos de documentos y sus recopilatorios con `bash scripts/compilar_apuntes.sh` desde la raíz. Los recopilatorios tienen numeración continua y marcadores por clase; se construyen a partir de las mismas fuentes individuales, sin duplicarlas. Los ejercicios se basan en los Beamer aprobados y en los tipos de ejercicios de las guías originales de las tres unidades, sin reproducir sus enunciados. Las tres guías originales existen y se mantienen fuera del repositorio. Sigue pendiente su ampliación aproximada del 50 % de incisos, con metas provisionales de 90, 92 y 93, y la incorporación de las versiones ampliadas compiladas.
+Compilar ambos tipos de documentos y sus recopilatorios con `bash scripts/compilar_apuntes.sh` desde la raíz. Los recopilatorios tienen numeración continua y marcadores por clase; se construyen a partir de las mismas fuentes individuales, sin duplicarlas. Los ejercicios se basan en los Beamer aprobados y en los tipos de ejercicios de las guías originales de las tres unidades, sin reproducir sus enunciados. Las tres guías originales existen y se mantienen fuera del repositorio. Sus versiones ampliadas y adaptadas al temario están disponibles en la sección siguiente.
+
+## Guías de ejercicios
+
+Ampliación de las tres guías originales, con práctica agrupada por las clases aprobadas, soluciones y pistas al final en gris. Los originales no se modifican. Las guías ampliadas están pendientes de revisión docente.
+
+| Guía | Unidad | Incisos originales | Incisos ampliados | Fuente | PDF |
+|---|---|---:|---:|---|---|
+| 1 | Primer orden, reducción y crecimiento | 60 | 90 | [TeX](guias/guia01.tex) | [PDF](material_compilado/guias/guia01.pdf) |
+| 2 | Orden superior, métodos y masa-resorte | 61 | 92 | [TeX](guias/guia02.tex) | [PDF](material_compilado/guias/guia02.pdf) |
+| 3 | Laplace y series de potencias | 62 | 93 | [TeX](guias/guia03.tex) | [PDF](material_compilado/guias/guia03.pdf) |
+| **Total** | | **183** | **275** | | |
+
+Consultar [auditoría de las guías](planificacion/AUDITORIA_GUIAS.md) para las correcciones, reemplazos y distribución. Compilar con `bash scripts/compilar_guias.sh` desde la raíz.
 
 ## Auditoría y desarrollo
 
@@ -71,7 +84,7 @@ Compilar ambos tipos de documentos y sus recopilatorios con `bash scripts/compil
 
 Requisitos locales: TeX Live con XeLaTeX, Beamer, AMS, Latin Modern, STIX Two Math, unicode-math, Polyglossia español y TikZ. Ejecutar `bash scripts/compilar.sh`.
 
-El libro de Zill no se incluye en esta repo pública. Los talleres, controles, pruebas y ampliación de guías se desarrollarán en etapas separadas.
+El libro de Zill no se incluye en esta repo pública. Los talleres, controles y pruebas se desarrollarán en etapas separadas.
 
 ## Identidad visual
 

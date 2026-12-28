@@ -26,19 +26,41 @@ Talleres: 5, 11, 16. Evaluaciones regulares: 6, 12, 17. Semana 19: examen de rep
 
 ## Apuntes en pocas palabras (estudiantes)
 
-| Clase | Tema | Fuente | PDF | Estado |
-|---|---|---|---|---|
-| 01 | Introducción y variables separables | [TeX](clases/unidad_01/c01/apunte.tex) | [PDF](material_compilado/apuntes/c01.pdf) | Pendiente de revisión docente |
+**[Apunte en pocas palabras — curso completo (22 páginas)](material_compilado/apuntes/Apunte_en_pocas_palabras.pdf).** Dos páginas por clase, en el orden de los Beamer aprobados. Resumen, método, ejemplo, práctica y soluciones en gris. Formato de C01 aprobado como modelo; colección completa pendiente de revisión docente individual.
 
-Material breve de consulta y práctica: conceptos, procedimiento, ejemplo resuelto, ejercicios y soluciones en gris. Sin instrucciones ni tiempos internos de enseñanza.
+| Clase | Tema | Páginas en el recopilatorio | Fuente | PDF individual |
+|---|---|---:|---|---|
+| 01 | Introducción y variables separables | 1–2 | [TeX](clases/unidad_01/c01/apunte.tex) | [PDF](material_compilado/apuntes/c01.pdf) |
+| 02 | Homogéneas, exactas y lineales | 3–4 | [TeX](clases/unidad_01/c02/apunte.tex) | [PDF](material_compilado/apuntes/c02.pdf) |
+| 03 | Leibniz, Bernoulli y reducción de orden | 5–6 | [TeX](clases/unidad_01/c03/apunte.tex) | [PDF](material_compilado/apuntes/c03.pdf) |
+| 04 | Reducción de orden y crecimiento | 7–8 | [TeX](clases/unidad_01/c04/apunte.tex) | [PDF](material_compilado/apuntes/c04.pdf) |
+| 07 | Independencia lineal y Wronskiano | 9–10 | [TeX](clases/unidad_02/c07/apunte.tex) | [PDF](material_compilado/apuntes/c07.pdf) |
+| 08 | Abel y polinomio característico | 11–12 | [TeX](clases/unidad_02/c08/apunte.tex) | [PDF](material_compilado/apuntes/c08.pdf) |
+| 09 | Coeficientes indeterminados y anuladores | 13–14 | [TeX](clases/unidad_02/c09/apunte.tex) | [PDF](material_compilado/apuntes/c09.pdf) |
+| 10 | Variación de parámetros y masa-resorte | 15–16 | [TeX](clases/unidad_02/c10/apunte.tex) | [PDF](material_compilado/apuntes/c10.pdf) |
+| 13 | Transformada de Laplace, inversa y PVI | 17–18 | [TeX](clases/unidad_03/c13/apunte.tex) | [PDF](material_compilado/apuntes/c13.pdf) |
+| 14 | Traslaciones, convolución e impulsos | 19–20 | [TeX](clases/unidad_03/c14/apunte.tex) | [PDF](material_compilado/apuntes/c14.pdf) |
+| 15 | Aplicaciones de Laplace y series de potencias | 21–22 | [TeX](clases/unidad_03/c15/apunte.tex) | [PDF](material_compilado/apuntes/c15.pdf) |
 
 ## Preparación docente (uso del profesor)
 
-| Clase | Tema | Fuente | PDF | Estado |
-|---|---|---|---|---|
-| 01 | Introducción y variables separables | [TeX](clases/unidad_01/c01/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c01.pdf) | Pendiente de revisión docente |
+**[Preparación docente — curso completo (23 páginas)](material_compilado/preparacion_docente/Preparacion_docente.pdf).** Preguntas de conducción, ejercicios alternativos resueltos, errores frecuentes y planificación de cada sesión. Se conserva el documento de C01 de tres páginas; las demás preparaciones ocupan dos páginas cada una. No incluir los tiempos internos en material de estudiantes.
 
-Se conserva el material docente anterior con preguntas de conducción, ejercicios alternativos, errores frecuentes y planificación temporal. Compilar ambos tipos de documentos con `bash scripts/compilar_apuntes.sh` desde la raíz.
+| Clase | Tema | Páginas en el recopilatorio | Fuente | PDF individual |
+|---|---|---:|---|---|
+| 01 | Introducción y variables separables | 1–3 | [TeX](clases/unidad_01/c01/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c01.pdf) |
+| 02 | Homogéneas, exactas y lineales | 4–5 | [TeX](clases/unidad_01/c02/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c02.pdf) |
+| 03 | Leibniz, Bernoulli y reducción de orden | 6–7 | [TeX](clases/unidad_01/c03/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c03.pdf) |
+| 04 | Reducción de orden y crecimiento | 8–9 | [TeX](clases/unidad_01/c04/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c04.pdf) |
+| 07 | Independencia lineal y Wronskiano | 10–11 | [TeX](clases/unidad_02/c07/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c07.pdf) |
+| 08 | Abel y polinomio característico | 12–13 | [TeX](clases/unidad_02/c08/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c08.pdf) |
+| 09 | Coeficientes indeterminados y anuladores | 14–15 | [TeX](clases/unidad_02/c09/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c09.pdf) |
+| 10 | Variación de parámetros y masa-resorte | 16–17 | [TeX](clases/unidad_02/c10/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c10.pdf) |
+| 13 | Transformada de Laplace, inversa y PVI | 18–19 | [TeX](clases/unidad_03/c13/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c13.pdf) |
+| 14 | Traslaciones, convolución e impulsos | 20–21 | [TeX](clases/unidad_03/c14/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c14.pdf) |
+| 15 | Aplicaciones de Laplace y series de potencias | 22–23 | [TeX](clases/unidad_03/c15/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c15.pdf) |
+
+Compilar ambos tipos de documentos y sus recopilatorios con `bash scripts/compilar_apuntes.sh` desde la raíz. Los recopilatorios tienen numeración continua y marcadores por clase; se construyen a partir de las mismas fuentes individuales, sin duplicarlas. Los ejercicios se basan en los Beamer aprobados y en los tipos de ejercicios de las guías originales de las tres unidades, sin reproducir sus enunciados. Las guías originales se mantienen fuera del repositorio y su ampliación sigue siendo una etapa independiente.
 
 ## Auditoría y desarrollo
 
@@ -49,7 +71,7 @@ Se conserva el material docente anterior con preguntas de conducción, ejercicio
 
 Requisitos locales: TeX Live con XeLaTeX, Beamer, AMS, Latin Modern, STIX Two Math, unicode-math, Polyglossia español y TikZ. Ejecutar `bash scripts/compilar.sh`.
 
-El libro de Zill no se incluye en esta repo pública. Los demás apuntes, talleres, controles, pruebas y ampliación de guías se desarrollarán en etapas separadas.
+El libro de Zill no se incluye en esta repo pública. Los talleres, controles, pruebas y ampliación de guías se desarrollarán en etapas separadas.
 
 ## Identidad visual
 

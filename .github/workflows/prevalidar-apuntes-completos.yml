@@ -1,0 +1,30 @@
+name: Compilar y verificar todos los apuntes
+on:
+  push:
+    branches: [revision-apuntes-completos]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended lmodern poppler-utils
+      - name: Compilar y verificar documentos individuales y recopilatorios
+        run: |
+          bash scripts/compilar_apuntes.sh
+          pdftotext material_compilado/apuntes/Apunte_en_pocas_palabras.pdf /tmp/apuntes.txt
+          if grep -iE 'Planificación docente|Preguntas para conducir|110 minutos' /tmp/apuntes.txt; then exit 1; fi
+          for n in 01 02 03 04 07 08 09 10 13 14 15; do
+            grep -F "C$n" /tmp/apuntes.txt >/dev/null
+          done
+      - name: Publicar PDF validados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/apuntes/*.pdf material_compilado/preparacion_docente/*.pdf
+          git commit -m "Compilar apuntes y preparación docente de todas las clases [skip ci]"
+          git push origin HEAD:revision-apuntes-completos

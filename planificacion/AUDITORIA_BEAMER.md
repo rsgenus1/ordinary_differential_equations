@@ -384,8 +384,36 @@
 
 ## Apuntes en pocas palabras (estudiantes)
 
-- Clase 01: [PDF](../material_compilado/apuntes/c01.pdf) y [fuente](../clases/unidad_01/c01/apunte.tex). Nuevo formato breve de consulta y práctica, pendiente de revisión docente independiente del Beamer.
+Formato de C01 (dos páginas) aceptado como modelo por el docente. Colección completa de 22 páginas: [PDF](../material_compilado/apuntes/Apunte_en_pocas_palabras.pdf). Revisión individual pendiente; las presentaciones aprobadas no se alteran.
+
+| Clase | Apunte | Preparación docente | Estado |
+|---|---|---|---|
+| 01 | [PDF](../material_compilado/apuntes/c01.pdf) | [PDF](../material_compilado/preparacion_docente/c01.pdf) | Formato aceptado; preparación conservada |
+| 02 | [PDF](../material_compilado/apuntes/c02.pdf) | [PDF](../material_compilado/preparacion_docente/c02.pdf) | Pendiente de revisión docente individual |
+| 03 | [PDF](../material_compilado/apuntes/c03.pdf) | [PDF](../material_compilado/preparacion_docente/c03.pdf) | Pendiente de revisión docente individual |
+| 04 | [PDF](../material_compilado/apuntes/c04.pdf) | [PDF](../material_compilado/preparacion_docente/c04.pdf) | Pendiente de revisión docente individual |
+| 07 | [PDF](../material_compilado/apuntes/c07.pdf) | [PDF](../material_compilado/preparacion_docente/c07.pdf) | Pendiente de revisión docente individual |
+| 08 | [PDF](../material_compilado/apuntes/c08.pdf) | [PDF](../material_compilado/preparacion_docente/c08.pdf) | Pendiente de revisión docente individual |
+| 09 | [PDF](../material_compilado/apuntes/c09.pdf) | [PDF](../material_compilado/preparacion_docente/c09.pdf) | Pendiente de revisión docente individual |
+| 10 | [PDF](../material_compilado/apuntes/c10.pdf) | [PDF](../material_compilado/preparacion_docente/c10.pdf) | Pendiente de revisión docente individual |
+| 13 | [PDF](../material_compilado/apuntes/c13.pdf) | [PDF](../material_compilado/preparacion_docente/c13.pdf) | Pendiente de revisión docente individual |
+| 14 | [PDF](../material_compilado/apuntes/c14.pdf) | [PDF](../material_compilado/preparacion_docente/c14.pdf) | Pendiente de revisión docente individual |
+| 15 | [PDF](../material_compilado/apuntes/c15.pdf) | [PDF](../material_compilado/preparacion_docente/c15.pdf) | Pendiente de revisión docente individual |
 
 ## Preparación docente
 
-- Clase 01: [PDF](../material_compilado/preparacion_docente/c01.pdf) y [fuente](../clases/unidad_01/c01/preparacion_docente.tex). Se conserva el antiguo apunte de apoyo docente, renombrado para distinguirlo del apunte estudiantil. Pendiente de revisión.
+[Recopilatorio de preparación docente (23 páginas)](../material_compilado/preparacion_docente/Preparacion_docente.pdf). Incluye preguntas de conducción, ejercicios alternativos resueltos, errores frecuentes y cronograma real de cada clase.
+
+### Alcance y comprobación
+- Guías originales 1, 2 y 3 consultadas para seleccionar tipos y dificultad de ejercicios, no como programa que prevalezca sobre los Beamer.
+- C02: homogéneas, traslación afín, exactas, factor integrante y lineales.
+- C03: Leibniz, Bernoulli y reducción si no aparece y.
+- C04: reducción y tasa relativa constante.
+- C07: independencia por definición, Wronskiano y conjunto fundamental.
+- C08: Abel y raíces con multiplicidad.
+- C09: operadores, tabla de ensayos, resonancia y anuladores.
+- C10: variación de parámetros y masa-resorte.
+- C13: Laplace, derivaciones, inversa, fracciones parciales y PVI.
+- C14: traslaciones, convolución e impulsos; barra de sustitución.
+- C15: Laplace con retardos, radio sin extremos, recurrencias.
+- Los ejercicios nuevos se revisan respecto de las guías originales y la teoría de la sesión. La compilación no reemplaza la validación docente.

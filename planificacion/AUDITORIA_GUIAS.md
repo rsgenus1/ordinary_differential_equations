@@ -1,6 +1,6 @@
 # Auditoría de guías de ejercicios
 
-Versión derivada de los originales Guia1.tex, Guia2.tex y Guia3.tex aportados por el docente. Se conserva la base matemática de los incisos compatibles, se separan por clase, se regulariza la notación y se renumeran de forma continua. No se modifican los originales. No se incorporan temas ajenos a los Beamer aprobados. Revisión docente de esta versión: pendiente.
+Versión derivada de los originales Guia1.tex, Guia2.tex y Guia3.tex aportados por el docente. Se conserva la base matemática de los incisos compatibles, se separan por clase, se regulariza la notación y se renumeran de forma continua. No se modifican los originales. No se incorporan temas ajenos a los Beamer aprobados. Revisión docente de esta versión: **aprobada el 2026-12-28** (versión `d7e3f2d`).
 
 | Guía | Original | Ampliada | Incremento neto |
 |---|---:|---:|---:|

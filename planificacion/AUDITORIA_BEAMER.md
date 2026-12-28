@@ -420,4 +420,4 @@ Formato de C01 (dos páginas) aceptado como modelo por el docente. Colección co
 
 ## Estado de las guías
 
-Las tres guías originales aportadas son la base de trabajo. Las versiones ampliadas contienen 90, 92 y 93 incisos con soluciones y pistas, pendientes de aprobación docente. Los originales no se alteran. Véase [auditoría de las guías](AUDITORIA_GUIAS.md).
+Las tres guías originales aportadas son la base de trabajo. Las versiones ampliadas contienen 90, 92 y 93 incisos con soluciones y pistas, validadas explícitamente por el docente el 2026-12-28 (versión `d7e3f2d`). Los originales no se alteran. Véase [auditoría de las guías](AUDITORIA_GUIAS.md).

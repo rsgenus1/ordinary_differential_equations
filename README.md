@@ -64,7 +64,7 @@ Compilar ambos tipos de documentos y sus recopilatorios con `bash scripts/compil
 
 ## Guías de ejercicios
 
-Ampliación de las tres guías originales, con práctica agrupada por las clases aprobadas, soluciones y pistas al final en gris. Los originales no se modifican. Las guías ampliadas están pendientes de revisión docente.
+Ampliación de las tres guías originales, con práctica agrupada por las clases aprobadas, soluciones y pistas al final en gris. Los originales no se modifican. **Las tres guías ampliadas están validadas por el docente (28 de diciembre de 2026).**
 
 | Guía | Unidad | Incisos originales | Incisos ampliados | Fuente | PDF |
 |---|---|---:|---:|---|---|
@@ -78,6 +78,7 @@ Consultar [auditoría de las guías](planificacion/AUDITORIA_GUIAS.md) para las 
 ## Auditoría y desarrollo
 
 - [Checklist por presentación](planificacion/AUDITORIA_BEAMER.md)
+- [Syllabus corporativo de Ecuaciones Diferenciales 2026-2 (texto completo extraído del documento original)](referencias/Syllabus_ECUACIONES_DIFERENCIALES_2026-2.txt)
 - [Planificación y diferencias con el syllabus](planificacion/contenidos.md)
 - [Bibliografía y originales](referencias/README.md)
 - [Instrucciones de producción](AGENTS.md)

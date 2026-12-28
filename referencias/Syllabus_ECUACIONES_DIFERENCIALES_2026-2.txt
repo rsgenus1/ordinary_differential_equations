@@ -1,0 +1,1010 @@
+SYLLABUS CORPORATIVO — ECUACIONES DIFERENCIALES 2026-2
+Universidad Autónoma de Chile · INSCT116
+Extracción textual del documento original aportado; conserva la paginación de la extracción. No es una reproducción facsimilar. La planificación adaptada está en planificacion/contenidos.md.
+
+--- Página 1 de 25 ---
+
+                                                                                                             SYLLABUS
+    I.        IDENTIFICACIÓN DE LA ASIGNATURA
+
+ CÓDIGO ASIGNATURA                   INSCT116                  NOMBRE ASIGNATURA           ECUACIONES DIFERENCIALES
+
+ CARRERA(S)                          INGENIERIA CIVIL INDUSTRIAL - INGENIERIA CIVIL INFORMATICA - INGENIERIA CIVIL QUIMICA
+
+ CICLO FORMATIVO                     INICIAL                       NIVEL               5            PRERREQUISITOS                                                         % de ASISTENCIA   70%
+
+ FORMATO                             DIURNO-REGULAR
+
+ MODALIDAD                           PRESENCIAL
+
+ RÉGIMEN                             SEMESTRAL                                        X                           BIMESTRAL
+
+ ÁREA DE FORMACIÓN                   BÁSICA                                       X                  PROFESIONAL                                           GENERAL
+
+
+ TIPO DE SYLLABUS                      CORPORATIVO
+
+
+PERÍODO ACADÉMICO                     OTOÑO                            X                                  PRIMAVERA                                               ANUAL
+
+
+                                                                                                                                                                                             AYUDANTÍAS
+ HORAS DE DOCENCIA DIRECTA TOTALES       TEÓRICAS                    54               LABORATORIO/ TALLER                                     APRENDIZAJE MEDIADO (APM)          18                               36
+
+ HORAS DE DOCENCIA DIRECTA SEMANALES
+
+ HORAS                        HORAS                              HORAS                            HORAS                       HORAS                         HORAS CRONOLÓGICAS
+                     4                                                                                                1                   2                                           7      CRÉDITOS SCT-CHILE        6
+ TEÓRICAS                     LABORATORIO                        TALLER                           APM                         AYUDANTÍA                     TRABAJO PERSONAL
+
+--- Página 2 de 25 ---
+
+HORARIO DE ATENCIÓN DEL DOCENTE
+
+--- Página 3 de 25 ---
+
+NOMBRE DOCENTE/TUTOR                                                                                                        E-MAIL DOCENTE/TUTOR
+
+FECHA VERSIÓN SYLLABUS
+
+
+
+
+   II.      DESCRIPCIÓN GENERAL DE LA ASIGNATURA
+
+                                              El propósito de esta asignatura es que, el estudiante tenga una visión clara de cómo determinar ecuaciones diferenciales que describan correctamente a un determinado concepto de
+                                              cualquier ciencia. Además, logren dar soluciones adecuadas para dichas ecuaciones diferenciales y ser capaces de interpretar los resultados en una gran variedad de situaciones
+RESULTADO DE APRENDIZAJE GENERAL DE LA
+ASIGNATURA                                    relacionadas con la ingeniería, con aplicación al área de especialización de física y economía.
+
+
+
+                                                                                                                                             INGENIERIA CIVIL INDUSTRIAL
+
+                                                                                 Emplea la formación científica y tecnológica en ciencias básicas, para participar de la resolución de problemas generales básicos de las
+                                                                                 organizaciones de producción de bienes y servicios.
+
+                                              COMPETENCIAS DISCIPLINARIAS
+
+                                                                                                                                            INGENIERIA CIVIL INFORMATICA
+COMPETENCIAS DEL PERFIL DE EGRESO A LAS QUE
+                                                                                 Emplea la formación científica y tecnológica en ciencias básicas, ciencias de la ingeniería y de la ingeniería aplicada para resolver problemas
+TRIBUTA LA ASIGNATURA
+                                                                                 esenciales y propios de las organizaciones de producción de bienes y servicios.
+
+                                                                                                                                             INGENIERIA CIVIL INDUSTRIAL
+
+                                                                                 Aplica los avances científicos, tecnológicos y metodológicos para la solución de problemas propios de su profesión
+                                              COMPETENCIAS PROFESIONALES
+
+
+                                                                                                                                            INGENIERIA CIVIL INFORMATICA
+
+--- Página 4 de 25 ---
+
+                                                                                 Aplica los avances científicos, tecnológicos y metodológicos para la solución de problemas propios de su profesión.
+
+                                                                                                                                             INGENIERIA CIVIL INDUSTRIAL
+
+                                                                                 Habilidades de comunicación: Organiza coherentemente sus ideas y las comunica de manera oral y escrita considerando el contexto e
+                                                                                 interlocutores.
+                                                                                 Capacidad de abstracción, análisis y síntesis: Identifica los elementos esenciales de una información, situación, procedimiento y comportamiento,
+                                                                                 para reconocer un patrón general y transferirlo a otras situaciones y contextos.
+                                             COMPETENCIAS GENÉRICAS
+
+
+
+                                                                                                                                            INGENIERIA CIVIL INFORMATICA
+
+                                                                                 Habilidades de comunicación: Organiza coherentemente sus ideas y las comunica de manera oral y escrita, considerando el contexto e
+                                                                                 interlocutores
+
+
+
+
+       III.        PLAN DE EVALUACIÓN
+                    SEMANA                       RESULTADO DE                                                                       PROCEDIMIENTO            INSTRUMENTO DE                                          MODALIDAD DE
+    UNIDAD                     PORCENTAJE                                            CRITERIOS DE EVALUACIÓN                                                                       EVIDENCIA DE APRENDIZAJE
+                                                  APRENDIZAJE                                                                         EVALUATIVO               EVALUACIÓN                                          RETROALIMENTACIÓN
+                                            1. Aplica las ecuaciones   1.1 Identifica una ecuación diferencial de primer         Evaluación regular N°1                                                             Retroalimentación
+                                            diferenciales de primer    orden y la resuelve con el método apropiado.                                                                                             individual escrita a través
+                                            orden para resolver        1.2 Resuelve problemas de aplicaciones crecimiento y      Los y las estudiantes                                                                 de CANVAS.
+    Unidad I.                                                                                                                                             Evaluación escrita de
+                                            problemas en el campo                                                                  responderán una
+   Ecuaciones                                                          decrecimiento de población.                                                         desarrollo breve y
+                    Semana 6      20%       disciplinar     de    la                                                               prueba escrita de                               Respuesta del estudiante     Retroalimentación grupal
+diferenciales de                                                       1.3 Entiende la información que lee y escucha                                            extenso.
+                                            economía,                                                                            desarrollo de manera                                                                     oral
+ primer orden                                                          jerarquizando las ideas sobre un tema.
+                                            administración         y                                                                  individual.
+                                            finanzas.
+                                                                                                                                 Modalidad: Presencial
+    Unidad II.                              2. Utiliza diferentes      2.1 Calcula ecuaciones diferenciales de segundo           Evaluación regular N°2   Evaluación escrita de                                     Retroalimentación
+   Ecuaciones                               métodos para resolver      orden y /o superior mediante teoremas y                                             desarrollo breve y                                   individual escrita a través
+                   Semana 12      25%                                                                                                                                              Respuesta del estudiante            de CANVAS.
+diferenciales de                            ecuaciones                 propiedades, con el fin de obtener la solución general.    Los y las estudiantes         extenso.
+segundo orden                               diferenciales      de      2.2 Resuelve problemas utilizando ecuaciones                responderán una
+
+--- Página 5 de 25 ---
+
+                                                                                 diferenciales de segundo orden y/o superior e               prueba escrita de                                                         Retroalimentación grupal
+                                                      segundo orden y/o          Interpreta los resultados matemáticos en el contexto      desarrollo de manera                                                                  oral
+                                                      superior aplicados en      de la situación original del mundo real.                       individual.
+                                                      diferentes contextos de    2.3 Estructura sistemáticamente la información de
+                                                      la Ingeniería.             distintos medios para facilitar la interpretación de un
+                                                                                                                                           Modalidad: Presencial
+                                                                                 fenómeno.
+                                                                                 3.1 Aplica la transformada de Laplace y su inversa en     Evaluación regular N°3                                                          Retroalimentación
+Unidad III. Solución                                                                                                                                                                                                   individual escrita a través
+                                                      3. Resuelve Ecuaciones     la resolución de ecuaciones diferenciales con
+   de ecuaciones                                                                                                                           Los y las estudiantes                                                              de CANVAS.
+                                                      mediante              la   problemas de valor inicial.                                                        Evaluación escrita de
+ diferenciales por                                                                                                                           responderán una
+                                                      Transformada         de    3.2 Utiliza Serie de potencias para resolver Ecuaciones                             desarrollo breve y
+    medio de la           Semana 18        25%                                                                                               prueba escrita de                              Respuesta del estudiante   Retroalimentación grupal
+                                                      Laplace o el desarrollo    Diferenciales.                                                                           extenso.
+ transformada de                                                                                                                           desarrollo de manera                                                                  oral.
+                                                      en Series de potencias     3.3 Entiende la información que lee y escucha                  individual.
+Laplace y series de
+                                                      en un contexto teórico.    jerarquizando las ideas sobre un tema.
+     potencias
+                                                                                                                                           Modalidad: Presencial
+                                                                                                                                              Controles 15%              Controles              Respuestas del             Retroalimentación
+Todas las unidades                         30%                                                                                                 Talleres 10%         Portafolios creados           estudiante           individual escrita a través
+                                                                                                                                              Ayudantía 5%           por estudiantes                                          de CANVAS
+
+
+
+         IV.           DESARROLLO DE LA ASIGNATURA
+                                                                                                                         UNIDAD 1
+
+      NOMBRE                 Ecuaciones diferenciales de primer orden
+
+                                                                                                                                             HORAS APRENDIZAJE
+                                               HORAS TEÓRICAS                                    HORAS LAB/TALLER                            MEDIADO POR                                        HRS CRONOLÓGICAS
+      N DE SEMANAS           6                                         24                                                                                                                                                22
+                                               SEMANALES                                         SEMANALES                                   PLATAFORMA                                         TRABAJO PERSONAL
+                                                                                                                                             SEMANALES
+
+      RESULTADO DE
+      APRENDIZAJE            Aplica las ecuaciones diferenciales de primer orden para resolver problemas en el campo disciplinar de la economía, administración y finanzas
+
+                             Exposición docente con participación de los estudiantes.        ESTRATEGIA                                                                   ESTRATEGIA                   Ejercicios realizados por el estudiante en
+      ESTRATEGIA
+                                                                                             METODOLÓGICA                                                                 METODOLÓGICA                 plataforma mediada y uso de MATLAB
+      METODOLÓGICA           Desarrollo de guía de Aprendizajes
+
+--- Página 6 de 25 ---
+
+               Lectura Previa: Bibliografía                                HRS LAB/TALLER   HRS APM
+
+HRS TEÓRICAS
+
+
+
+               TIPO                       Diagnóstica
+
+               PROCEDIMIENTO              Prueba de selección múltiple
+
+               INSTRUMENTO                Cuestionario en línea
+
+               ESCENARIO                  Presencial
+
+               RETROALIMENTACIÓ           Asincrónica
+               N
+
+               TIPO                       Sumativa
+
+ESTRATEGIA     PROCEDIMIENTO              Actividad APM
+GLOBAL DE
+EVALIACIÓN
+               INSTRUMENTO                Cuestionario en línea
+
+               ESCENARIO                  Presencial
+
+               RETROALIMENTACIÓ           Asincrónica
+               N
+
+               TIPO                       Formativa
+
+               PROCEDIMIENTO              Evaluación regular Nº1
+
+               INSTRUMENTO                Prueba escrita de desarrollo breve y extenso.
+
+               ESCENARIO                  Presencial
+
+--- Página 7 de 25 ---
+
+                          RETROALIMENTACIÓ           Individual / Oral -Escrita / Presencial
+                          N
+
+
+
+                                                            ESTRATEGIA METODOLÓGICA Y ACTIVIDADES1
+                                                                                                                                                                                                 EVALUACIÓN Y
+                   CRITERIOS DE                             DOCENCIA DIRECTA                                TRABAJO AUTÓNOMO                                          EXPERIENCIA DE                                  RECURSOS DE APRENDIZAJES
+     SEMANA                                                                                                                                 CONTENIDOS CLAVES                                 RETROALIMENTACIÓN
+                   EVALUACIÓN                                                                                                                                        APRENDIZAJE APM                                  BIBLIOGRÁFICOS
+                                                                                                                                                                                                     APM
+                                           Teórica          Lab/Taller                  APM                    Trabajo Personal
+
+                                     El docente realiza        N/A        Se entrega APM de acuerdo       Los y las estudiantes             Repaso de derivadas          N/A               Tipo de evaluación:       Zill,   Denis.  Ecuaciones
+                                     una introducción a                   con el avance de la             deberán realizar una guía          e integrales                                                             Diferenciales          con
+                                     la       asignatura                  asignatura                      repaso       de     cálculo                                                       Diagnóstica               aplicaciones de modelado.
+                                                                                                                                            Definición de
+                                     revisando        el                                                  diferencial e integral.            ecuación diferencial                                                     Décima edición. CENGAGE
+                                     Syllabus          y                  El APM contempla un                                                                                                                         Learning
+                                                                                                                                             ordinaria
+                                     presentando los                      desafío a resolver que se                                                                                         Procedimiento:
+                                                                          vincula con los contenidos                                        Orden y grado de
+                                     contenidos.                                                          Los y las estudiantes
+                                                                          estudiados.                                                        una ecuación                                   Revisión del desafío
+                                                                                                          deberán revisar Capítulo           diferencial ordinaria                          planteado
+                 1.1. Identifica y
+                                                                          El    estudiante      deberá    1, Páginas: 1-19                  Solución general,
+                 Resuelve            Los      y      las                  ingresar a la plataforma en                                        particular y singular
+                 ecuaciones          estudiantes                                                           Y Capítulo 2, Páginas: 34-
+        1                                                                 el horario indicado por el                                         de ecuación
+                 diferenciales de    participarán    de                                                   52 del texto Zill, Denis.                                                         Instrumento:
+                                                                          docente, para realizar una
+                 primer orden                                                                             Ecuaciones Diferenciales          Ecuaciones
+                                     una                                  tarea que consiste en un
+                                                                                                          con     aplicaciones     de        diferenciales de                               Rúbrica de evaluación
+                                                                          problema contextualizado
+                                     clase expositiva –                                                   modelado.          Décima          Primer Orden
+                                                                          que estará ubicado en el
+                                     participativa,                                                       edición.         CENGAGE          Ecuación de
+                                                                          nivel cognitivo 3 y 4 de la
+                                                                          taxonomía de Marzano            Learning.                          variables separables                           Retroalimentación:
+                                     realizando
+                                     consultas         y                  (metacognición)          que
+                                                                                                                                                                                            Asincrónica
+                                     resolviendo                          corresponde         a      la
+                                     ejercicios.                          operacionalización        del
+                                                                          desafío planteado.
+                                                                                                          Los y las estudiantes
+                                                                                                          contarán con una guía de
+
+
+1
+    Completar las estrategias metodológicas y actividades de acuerdo con la distribución de horas que tenga la asignatura. Es decir, si ésta no contempla trabajo en Laboratorio/Taller, no completar la columna asociada
+
+--- Página 8 de 25 ---
+
+                                                   Se entrega la                   aprendizaje con ejercicios
+                                                   retroalimentación final de      para      reforzar     los
+                                                   la actividad, enfatizando en    contenidos elaborada por
+                                                   clase presencial aquellos       el profesor.
+                                                   aspectos que se deberán
+                                                   reforzar en las horas de
+                                                   trabajo autónomo
+
+                        Los      y     las   N/A   Se entrega APM de acuerdo       Los y las estudiantes           Ecuación                                           Tipo de evaluación:     Zill,   Denis. Ecuaciones
+                        estudiantes                con el avance de la             deberán      revisar    el       homogénea          y                                                       Diferenciales         con
+                        participarán   de          asignatura                      Capítulo 2 Páginas: 35-73                                                           Formativa               aplicaciones           de
+                                                                                                                    reducibles        a
+                        una                                                        del texto Zill, Denis.           homogéneas             Los y las estudiantes                               modelado.Décima edición.
+                                                   El APM contempla un             Ecuaciones Diferenciales                                                                                    CENGAGE Learning
+                                                                                                                   Ecuación diferencial   encontrarán una actividad
+                        clase expositiva –         desafío a resolver que se       con    aplicaciones    de                                                           Procedimiento:
+                        participativa,             vincula con los contenidos                                       exacta                 de aprendizaje mediado
+                                                                                   modelado.          Décima                               en plataforma CANVAS
+                                                   estudiados.                                                     Factor integrante                                  Revisión del desafío
+                        realizando                                                 edición.        CENGAGE                                 para la semana, que
+                                                                                                                   Ecuación lineal de                                 planteado
+                        consultas       y          El    estudiante      deberá    Learning.                                               deberán responder. Esta
+                                                                                                                    primer orden
+                        resolviendo                ingresar a la plataforma en                                                             actividad es de carácter
+                        ejercicios.                el horario indicado por el                                                              formativo.
+                                                   docente, para realizar una                                                                                          Instrumento:
+    1.2.      Elabora
+    condiciones                                    tarea que consiste en un                                                                                            Rúbrica de evaluación
+                                                   problema contextualizado        Los y las estudiantes
+    iniciales para la
+2                                                  que estará ubicado en el        contarán con una guía de
+    resolución de
+                                                   nivel cognitivo 3 y 4 de la     aprendizaje con ejercicios
+    ecuaciones
+                                                   taxonomía de Marzano            para      reforzar     los                                                          Retroalimentación:
+    diferenciales
+                                                   (metacognición)          que    contenidos elaborada por
+                                                                                   el profesor.                                                                        Asincrónica
+                                                   corresponde         a      la
+                                                   operacionalización        del
+                                                   desafío planteado.
+
+                                                   Se         entrega         la
+                                                   retroalimentación final de
+                                                   la actividad, enfatizando en
+                                                   clase presencial aquellos
+                                                   aspectos que se deberán
+                                                   reforzar en las horas de
+                                                   trabajo autónomo
+
+--- Página 9 de 25 ---
+
+                       Los      y     las   N/A   Se entrega APM de acuerdo       Los y las estudiantes            Control 1                                             Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                       estudiantes                con el avance de la             deberán      revisar    el                                                                                     Diferenciales          con
+                       participarán   de          asignatura                      Capítulo 2 Páginas: 35-73                                                              Formativa               aplicaciones de modelado.
+                       una                                                        del texto Zill, Denis.                                     Los y las estudiantes                               Décima edición. CENGAGE
+                                                  El APM contempla un             Ecuaciones Diferenciales                                                                                       Learning
+                       clase expositiva –         desafío a resolver que se                                                                  encontrarán una actividad
+                                                                                  con    aplicaciones    de       Formula de Leibniz        de aprendizaje mediado      Procedimiento:
+                       participativa,             vincula con los contenidos      modelado.          Décima
+                                                  estudiados.                                                                                en plataforma CANVAS        Revisión del desafío
+                       realizando                                                 edición.        CENGAGE                                    para la semana, que
+                                                                                  Learning.                                                                              planteado
+                       consultas       y          El    estudiante      deberá                                    Ecuación Bernoulli        deberán responder. Esta
+                       resolviendo                ingresar a la plataforma en                                                                actividad es de carácter
+      1.3. Propone     ejercicios.                el horario indicado por el                                                                 formativo.
+                                                  docente, para realizar una      Los y las estudiantes                                                                  Instrumento:
+      métodos de
+                                                  tarea que consiste en un        contarán con una guía de        Casos simples de
+    resolución, para                                                                                                                                                     Rúbrica de evaluación
+        resolver                                  problema contextualizado        aprendizaje con ejercicios       Reducción de Orden.
+3                                                 que estará ubicado en el        para      reforzar     los
+     problemas de
+     aplicación a la                              nivel cognitivo 3 y 4 de la     contenidos elaborada por
+                                                  taxonomía de Marzano            el profesor.                                                                           Retroalimentación:
+     ingeniería con
+    uso de las EDO.                               (metacognición)          que
+                                                                                                                                                                         Asincrónica
+                                                  corresponde         a      la
+                                                  operacionalización        del   Los y las estudiantes
+                                                  desafío planteado.              deberán desarrollar las
+                                                  Se         entrega         la   actividades propuestas en
+                                                  retroalimentación final de      CANVAS y presentar un
+                                                  la actividad, enfatizando en    desarrollo en MATLAB
+                                                  clase presencial aquellos
+                                                  aspectos que se deberán
+                                                  reforzar en las horas de
+                                                  trabajo autónomo
+
+        Plantea        Los      y     las   N/A   Se entrega APM de acuerdo       Los y las estudiantes           Casos simples de                                      Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+      soluciones       estudiantes                con el avance de la             deberán    revisar el            Reducción de Orden.                                                           Diferenciales          con
+       viables de      participarán   de          asignatura                      Capítulo 3                                                                             Formativa               aplicaciones de modelado.
+4    manera oral y     una                                                                                                                   Los y las estudiantes                               Décima edición. CENGAGE
+    escrita frente a                              El APM contempla un             Páginas: 82-111 del texto                                                                                      Learning
+                                                                                                                                             encontrarán una actividad
+                       clase expositiva –         desafío a resolver que se       Zill, Denis. Ecuaciones         Aplicaciones:
+      situaciones                                                                                                                            de aprendizaje mediado      Procedimiento:
+                       participativa,             vincula con los contenidos      Diferenciales         con        Problemas            de
+    problemáticas                                                                                                                            en plataforma CANVAS
+                                                                                  aplicaciones           de        Crecimiento           y                               Revisión del desafío
+     relativas a su
+
+--- Página 10 de 25 ---
+
+                        realizando                 estudiados.                     modelado.         Décima          Decrecimiento         para la semana, que        planteado
+                        consultas       y                                          edición.        CENGAGE                                 deberán responder. Esta
+                        resolviendo                El    estudiante      deberá    Learning.                                               actividad es de carácter
+                        ejercicios.                ingresar a la plataforma en                                                             formativo.
+                                                   el horario indicado por el                                                                                         Instrumento:
+                                                   docente, para realizar una                                                                                         Rúbrica de evaluación
+                                                   tarea que consiste en un
+                                                   problema contextualizado
+                                                   que estará ubicado en el
+                                                   nivel cognitivo 3 y 4 de la     Los y las estudiantes                                                              Retroalimentación:
+                                                   taxonomía de Marzano            contarán con una guía de                                                           Asincrónica
+       contexto.                                   (metacognición)          que    aprendizaje con ejercicios
+                                                   corresponde         a      la   para      reforzar     los
+                                                   operacionalización        del   contenidos elaborada por
+                                                   desafío planteado.              el profesor.
+
+                                                   Se         entrega         la
+                                                   retroalimentación final de
+                                                   la actividad, enfatizando en
+                                                   clase presencial aquellos
+                                                   aspectos que se deberán
+                                                   reforzar en las horas de
+                                                   trabajo autónomo
+
+                        Los      y     las   N/A                                   Los y las estudiantes        Taller 1                                                                      Zill,   Denis.  Ecuaciones
+                        estudiantes                                                deberán    revisar el                                                                                      Diferenciales          con
+    1.1. Identifica y   participarán   de                                          Capítulo 3                   Ejercicios: Todos los                                                         aplicaciones de modelado.
+        Resuelve        una                                                                                     contenidos de la unidad.                                                      Décima edición. CENGAGE
+       ecuaciones                                                                  Páginas: 82-111 del texto                                                                                  Learning
+    diferenciales de    clase expositiva –                                         Zill, Denis. Ecuaciones
+5    primer orden       participativa,                                             Diferenciales         con
+                                                                                   aplicaciones           de
+        Plantea         realizando                                                 modelado.        Décima
+      soluciones        consultas       y                                          edición.       CENGAGE
+       viables de       resolviendo                                                Learning.
+     manera oral y      ejercicios.
+    escrita frente a
+      situaciones
+    problemáticas                                                                  Los y las estudiantes
+
+--- Página 11 de 25 ---
+
+                                                        contarán con una guía de
+                                                        aprendizaje con ejercicios
+                                                        para      reforzar     los
+    relativas a su                                      contenidos elaborada por
+      contexto.                                         el profesor.
+
+
+
+
+                      Los      y      las   N/A   N/A   El estudiante deberá         Todos los contenidos de   Zill,   Denis.  Ecuaciones
+                      estudiantes                       preparar           estudio          la unidad.         Diferenciales          con
+                      deberán realizar la               autónomo      para      la                             aplicaciones de modelado.
+                      Prueba     Regular                evaluación regular                                     Décima edición. CENGAGE
+                      N°1.                                                                                     Learning
+      Todos los
+6   criterios de la                                                                     Prueba Regular 1
+        unidad.
+
+--- Página 12 de 25 ---
+
+                                                                                                       UNIDAD 2
+
+NOMBRE         Ecuaciones diferenciales de segundo orden
+                                                                                                                  HORAS APRENDIZAJE
+                                HORAS TEÓRICAS                                      HORAS LAB/TALLER              MEDIADO POR                                 HRS CRONOLÓGICAS
+N DE SEMANAS   6                                         24                                                                                                                            22
+                                SEMANALES                                           SEMANALES                     PLATAFORMA                                  TRABAJO PERSONAL
+                                                                                                                  SEMANALES
+RESULTADO DE
+               Utiliza diferentes métodos para resolver ecuaciones diferenciales de segundo orden y/o superior aplicados en diferentes contextos de la Ingeniería.
+APRENDIZAJE
+ESTRATEGIA     Exposición docente                                                ESTRATEGIA                                               ESTRATEGIA                 Ejercicios realizados por el estudiante en
+METODOLÓGICA   Lectura Previa                                                    METODOLÓGICA                                             METODOLÓGICA               plataforma mediada y uso de MATLAB
+HRS TEÓRICAS   Aprendizaje basado en problemas                                   HRS LAB/TALLER                                           HRS APM
+               TIPO                 Sumativa
+               PROCEDIMIENTO           Evaluación regular Nº2
+               INSTRUMENTO             Prueba escrita de desarrollo breve y extenso.
+               ESCENARIO               Presencial
+               RETROALIMENTACIÓ        Individual / Oral -Escrita / Presencial
+ESTRATEGIA     N
+GLOBAL DE
+               TIPO                    Sumativa
+EVALUACIÓN
+               PROCEDIMIENTO           Actividad APM
+               INSTRUMENTO             Cuestionario en línea
+               ESCENARIO               Asincrónico
+               RETROALIMENTACIÓ        Asincrónica
+               N
+
+--- Página 13 de 25 ---
+
+                                                              ESTRATEGIA METODOLÓGICA Y ACTIVIDADES2
+                                                                                                                                                                                                      EVALUACIÓN Y
+                    CRITERIOS DE                              DOCENCIA DIRECTA                             TRABAJO AUTÓNOMO                                                EXPERIENCIA DE                                 RECURSOS DE APRENDIZAJES
+     SEMANA                                                                                                                                CONTENIDOS CLAVES                                       RETROALIMENTACIÓN
+                    EVALUACIÓN                                                                                                                                            APRENDIZAJE APM                                 BIBLIOGRÁFICOS
+                                            Teórica           Lab/Taller               APM                    Trabajo Personal                                                                            APM
+
+                                      Los       y       las      N/A       Se entrega APM de             Los y las estudiantes             Ecuaciones     de                                     Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                                      estudiantes                          acuerdo con el avance de      deberán      revisar     el        segundo orden y/o                                     Formativa               Diferenciales          con
+                                      participarán      de                 la asignatura                 Capítulo 4, Páginas: 114 –         Orden Superior          Los y las estudiantes                                 aplicaciones de modelado.
+                                      una            clase                 El APM contempla un           185 del texto Zill, Denis.                                 encontrarán una actividad     Procedimiento:          Décima edición. CENGAGE
+                                      expositiva          –                desafío a resolver que se     Ecuaciones Diferenciales          La ecuación lineal      de aprendizaje mediado en     Revisión del desafío    Learning.
+                                      participativa,                       vincula       con       los   con    aplicaciones     de         homogénea y no          plataforma CANVAS para la     planteado
+                                      realizando                           contenidos estudiados.        modelado.          Décima          homogénea:              semana, que deberán
+                                      consultas           y                El estudiante deberá          edición.        CENGAGE            Definición,             responder. Esta actividad     Instrumento:
+                                      resolviendo                          ingresar a la plataforma      Learning.                          Funciones                                             Rúbrica de evaluación
+                                                                                                                                                                    es de carácter formativo.
+                 2.1. Calcula         ejercicios.                          en el horario indicado por                                       Linealmente
+                 ecuaciones                                                el docente, para realizar                                        independientes                                        Retroalimentación:
+                 diferenciales de                                          una tarea que consiste        Los y las estudiantes              Wronskiano                                            Asincrónica
+                 segundo orden                                             en      un       problema     contarán con una guía de
+                 y /o superior                                             contextualizado        que    aprendizaje con ejercicios        Existencia         de
+        7        mediante                                                  estará ubicado en el nivel    para      reforzar     los         Soluciones          y
+                 teoremas y                                                cognitivo 3 y 4 de la         contenidos elaborada por           superposición      de
+                 propiedades, con                                          taxonomía de Marzano          el profesor.                       soluciones
+                 el fin de obtener                                         (metacognición)        que
+                 la solución                                               corresponde        a     la
+                 general                                                   operacionalización      del
+                                                                           desafío planteado.
+                                                                           Se        entrega        la
+                                                                           retroalimentación final
+                                                                           de       la      actividad,
+                                                                           enfatizando en clase
+                                                                           presencial        aquellos
+                                                                           aspectos que se deberán
+                                                                           reforzar en las horas de
+                                                                           trabajo autónomo
+                    2.2. Resuelve     Los      y      las        N/A       Se entrega APM de             Los y las estudiantes             Formula de Abel                                       Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                     problemas        estudiantes                          acuerdo con el avance de      deberán      revisar    el         para encontrar otra                                   Formativa               Diferenciales          con
+        8
+                      utilizando      participarán    de                   la asignatura                 Capítulo 4, Páginas: 114 –         solución                Los   y   las   estudiantes                           aplicaciones de modelado.
+                     ecuaciones       una          clase                   El APM contempla un           185 del texto Zill, Denis.        Ecuaciones lineales                                   Procedimiento:          Décima edición. CENGAGE
+
+2
+    Completar las estrategias metodológicas y actividades de acuerdo con la distribución de horas que tenga la asignatura. Es decir, si ésta no contempla trabajo en Laboratorio/Taller, no completar la columna asociada
+
+--- Página 14 de 25 ---
+
+                         expositiva         –          desafío a resolver que se     Ecuaciones Diferenciales          con    coeficientes    encontrarán una actividad   Revisión del desafío    Learning.
+                         participativa,                vincula       con       los   con    aplicaciones   de          constantes             de aprendizaje mediado en   planteado
+                         realizando                    contenidos estudiados.        modelado.         Décima                                 plataforma CANVAS para la
+                         consultas          y          El estudiante deberá          edición.        CENGAGE          Ecuación               semana, que deberán         Instrumento:
+                         resolviendo                   ingresar a la plataforma      Learning.                         característica         responder. Esta actividad   Rúbrica de evaluación
+                         ejercicios.                   en el horario indicado por                                                             es de carácter formativo.
+                                                       el docente, para realizar                                      Solución   de     la                               Retroalimentación:
+                                                       una tarea que consiste        Los y las estudiantes             ecuación      lineal                               Asincrónica
+     diferenciales de                                  en      un       problema     contarán con una guía de          homogénea: raíces
+     segundo orden                                     contextualizado        que    aprendizaje con ejercicios        reales y distintas,
+      y/o superior e                                   estará ubicado en el nivel    para      reforzar     los        raíces reales e
+      Interpreta los                                   cognitivo 3 y 4 de la         contenidos elaborada por          iguales y raíces
+        resultados                                     taxonomía de Marzano          el profesor.                      complejas
+     matemáticos en                                    (metacognición)        que                                      conjugadas
+    el contexto de la                                  corresponde        a     la
+    situación original                                 operacionalización      del
+     del mundo real                                    desafío planteado.
+                                                       Se        entrega        la
+                                                       retroalimentación final
+                                                       de       la      actividad,
+                                                       enfatizando en clase
+                                                       presencial        aquellos
+                                                       aspectos que se deberán
+                                                       reforzar en las horas de
+                                                       trabajo autónomo
+                         Los       y       las   N/A   Se entrega APM de             Los y las estudiantes             Control 2                                          Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                         estudiantes                   acuerdo con el avance de      deberán       revisar    el                                                          Formativa               Diferenciales          con
+                         participarán      de          la asignatura                 Capítulo 4, Páginas: 114 –       La ecuación lineal                                                         aplicaciones de modelado.
+                         una            clase          El APM contempla un           157 y Capítulo 5, Páginas:        no – homogénea La      Los y las estudiantes       Procedimiento:          Décima edición. CENGAGE
+     Utiliza cada tipo   expositiva          –         desafío a resolver que se     187 – 224 del texto Zill,         solución particular    encontrarán una actividad   Revisión del desafío    Learning.
+       de ecuación       participativa,                vincula       con       los   Denis.          Ecuaciones                              de aprendizaje mediado en   planteado
+     diferencial en la   realizando                    contenidos estudiados.        Diferenciales          con       Método de los          plataforma CANVAS para la
+9
+    resolución de los    consultas           y         El estudiante deberá          aplicaciones            de        coeficientes           semana, que deberán         Instrumento:
+      problemas del      resolviendo                   ingresar a la plataforma      modelado.           Décima        indeterminados         responder. Esta actividad   Rúbrica de evaluación
+         área de la      ejercicios.                   en el horario indicado por    edición.         CENGAGE
+                                                                                                                                              es de carácter formativo.
+        ingeniería.                                    el docente, para realizar     Learning.                                                                            Retroalimentación:
+                                                       una tarea que consiste                                                                                             Asincrónica
+                                                       en      un       problema     Los y las estudiantes
+                                                       contextualizado        que    deberán desarrollar las
+                                                       estará ubicado en el nivel    actividades propuestas en
+
+--- Página 15 de 25 ---
+
+                                                        cognitivo 3 y 4 de la         CANVAS y presentar un
+                                                        taxonomía de Marzano          desarrollo en MATLAB
+                                                        (metacognición)        que
+                                                        corresponde        a     la   Los y las estudiantes
+                                                        operacionalización      del   contarán con una guía de
+                                                        desafío planteado.            aprendizaje con ejercicios
+                                                        Se        entrega        la   para      reforzar     los
+                                                        retroalimentación final       contenidos elaborada por
+                                                        de       la      actividad,   el profesor.
+                                                        enfatizando en clase
+                                                        presencial        aquellos
+                                                        aspectos que se deberán
+                                                        reforzar en las horas de
+                                                        trabajo autónomo
+                          Los       y       las   N/A   Se entrega APM de             Los y las estudiantes            Método          de                                Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                          estudiantes                   acuerdo con el avance de      deberán      revisar     el       variación       de                                Formativa               Diferenciales          con
+                          participarán      de          la asignatura                 Capítulo 4, Páginas: 114 –        parámetros                                                                aplicaciones de modelado.
+                          una            clase          El APM contempla un           185 del texto Zill, Denis.                              Los y las estudiantes       Procedimiento:          Décima edición. CENGAGE
+                          expositiva          –         desafío a resolver que se     Ecuaciones Diferenciales                                encontrarán una actividad   Revisión del desafío    Learning.
+                          participativa,                vincula       con       los   con    aplicaciones     de       Aplicaciones     de   de aprendizaje mediado en   planteado
+                          realizando                    contenidos estudiados.        modelado.          Décima         ecuaciones       de   plataforma CANVAS para la
+       2.2. Resuelve
+                          consultas           y         El estudiante deberá          edición.        CENGAGE           segundo      orden:   semana, que deberán         Instrumento:
+         problemas
+                          resolviendo                   ingresar a la plataforma      Learning.                         sistemas      masa    responder. Esta actividad   Rúbrica de evaluación
+          utilizando
+                          ejercicios.                   en el horario indicado por                                      resorte.
+         ecuaciones                                                                                                                           es de carácter formativo.
+                                                        el docente, para realizar     Los y las estudiantes                                                               Retroalimentación:
+      diferenciales de
+                                                        una tarea que consiste        contarán con una guía de                                                            Asincrónica
+      segundo orden
+                                                        en      un       problema     aprendizaje con ejercicios
+       y/o superior e
+10                                                      contextualizado        que    para      reforzar     los
+       Interpreta los
+                                                        estará ubicado en el nivel    contenidos elaborada por
+         resultados
+                                                        cognitivo 3 y 4 de la         el profesor.
+      matemáticos en
+                                                        taxonomía de Marzano
+     el contexto de la
+                                                        (metacognición)        que
+     situación original
+                                                        corresponde        a     la
+      del mundo real.
+                                                        operacionalización      del
+                                                        desafío planteado.
+                                                        Se        entrega        la
+                                                        retroalimentación final
+                                                        de       la      actividad,
+                                                        enfatizando en clase
+                                                        presencial        aquellos
+
+--- Página 16 de 25 ---
+
+                                                        aspectos que se deberán
+                                                        reforzar en las horas de
+                                                        trabajo autónomo
+                          Los       y       las   N/A                              Los y las estudiantes         Taller 2                       Zill,   Denis.  Ecuaciones
+                          estudiantes                                              deberán      revisar     el   Ejercicios: Todos los          Diferenciales          con
+                          participarán      de                                     Capítulo 4, Páginas: 114 –    contenidos de la unidad.       aplicaciones de modelado.
+                          una            clase                                     185 del texto Zill, Denis.                                   Décima edición. CENGAGE
+       2.2. Resuelve      expositiva          –                                    Ecuaciones Diferenciales                                     Learning.
+         problemas        participativa,                                           con    aplicaciones     de
+          utilizando      realizando                                               modelado.          Décima
+         ecuaciones       consultas           y                                    edición.        CENGAGE
+      diferenciales de    resolviendo                                              Learning.
+      segundo orden       ejercicios.
+       y/o superior e
+11
+       Interpreta los
+         resultados                                                                Los y las estudiantes
+      matemáticos en                                                               contarán con una guía de
+     el contexto de la                                                             aprendizaje con ejercicios
+     situación original                                                            para      reforzar     los
+      del mundo real.                                                              contenidos elaborada por
+                                                                                   el profesor.
+
+
+
+                          Los      y      las     N/A   N/A                        El estudiante deberá          Todos los contenidos de    .   Zill,   Denis.  Ecuaciones
+                          estudiantes                                              preparar           estudio           la unidad.              Diferenciales          con
+        Todos los
+                          deberán realizar la                                      autónomo      para      la                                   aplicaciones de modelado.
+12    criterios de la
+                          Prueba     Regular                                       evaluación regular                                           Décima edición. CENGAGE
+          unidad.
+                          N°2                                                                                        Prueba Regular 2           Learning.
+
+--- Página 17 de 25 ---
+
+                                                                                                         UNIDAD 3
+NOMBRE         Solución de ecuaciones diferenciales por medio de la transformada de Laplace y series de potencias
+                                                                                                                             HORAS APRENDIZAJE
+                                 HORAS TEÓRICAS                                      HORAS LAB/TALLER                        MEDIADO POR                        HRS CRONOLÓGICAS
+N DE SEMANAS   5                                          24                                                                                                                           22
+                                 SEMANALES                                           SEMANALES                               PLATAFORMA                         TRABAJO PERSONAL
+                                                                                                                             SEMANALES
+RESULTADO DE
+               Resuelve Ecuaciones mediante la Transformada de Laplace o el desarrollo en Series de potencias en un contexto teórico.
+APRENDIZAJE
+ESTRATEGIA     Exposición docente                                                 ESTRATEGIA                                                     ESTRATEGIA          Ejercicios realizados por el estudiante en
+METODOLÓGICA   Lectura Previa                                                     METODOLÓGICA                                                   METODOLÓGICA        plataforma mediada y uso de MATLAB
+HRS TEÓRICAS   Aprendizaje basado en problemas                                    HRS LAB/TALLER                                                 HRS APM
+               TIPO                 Sumativa
+               PROCEDIMIENTO            Actividad APM
+               INSTRUMENTO              Cuestionario en línea
+               ESCENARIO                Asincrónico
+               RETROALIMENTACIÓ         Asincrónica
+ESTRATEGIA     N
+GLOBAL DE
+               TIPO                     Sumativa
+EVALIACIÓN
+               PROCEDIMIENTO            Evaluación regular Nº3
+               INSTRUMENTO              Prueba escrita de desarrollo breve y extenso.
+               ESCENARIO                Presencial
+               RETROALIMENTACIÓ         Individual / Oral -Escrita / Presencial
+               N
+
+--- Página 18 de 25 ---
+
+                                                              ESTRATEGIA METODOLÓGICA Y ACTIVIDADES3
+                                                                                                                                                                                                      EVALUACIÓN Y
+                    CRITERIOS DE                              DOCENCIA DIRECTA                                TRABAJO AUTÓNOMO                                              EXPERIENCIA DE                                 RECURSOS DE APRENDIZAJES
+     SEMANA                                                                                                                                  CONTENIDOS CLAVES                                     RETROALIMENTACIÓN
+                    EVALUACIÓN                                                                                                                                             APRENDIZAJE APM                                 BIBLIOGRÁFICOS
+                                            Teórica           Lab/Taller                APM                     Trabajo Personal                                                                          APM
+
+                                      Los       y       las     N/A        Se entrega APM de acuerdo       Los y las estudiantes             Definición      y                                    Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                                      estudiantes                          con el avance de la             deberán      revisar     el        propiedades de la                                    Formativa               Diferenciales          con
+                                      participarán      de                 asignatura                      Capítulo 7, Páginas: 306 –         Transformada   de                                                            aplicaciones de modelado.
+                                      una            clase                 El APM contempla un             314 del texto Zill, Denis.         Laplace                  Los y las estudiantes       Procedimiento:          Décima edición. CENGAGE
+                                      expositiva          –                desafío a resolver que se       Ecuaciones Diferenciales                                    encontrarán una actividad   Revisión del desafío    Learning.
+                                      participativa,                       vincula con los contenidos      con    aplicaciones     de        Cálculo     de     la    de aprendizaje mediado en   planteado
+                                      realizando                           estudiados.                     modelado.          Décima          Transformada     de      plataforma CANVAS para la
+                                      consultas           y                El     estudiante    deberá     edición.        CENGAGE            diversas funciones       semana, que deberán         Instrumento:
+                                      resolviendo                          ingresar a la plataforma en     Learning.                                                   responder. Esta actividad   Rúbrica de evaluación
+                        Aplica la
+                                      ejercicios.                          el horario indicado por el
+                  transformada de                                                                                                                                      es de carácter formativo.
+                                                                           docente, para realizar una                                        Derivada de        la                                Retroalimentación:
+                      Laplace y su                                                                         Los y las estudiantes
+                                                                           tarea que consiste en un                                           Transformada                                         Asincrónica
+                     inversa en la                                                                         contarán con una guía de
+                                                                           problema contextualizado
+                    resolución de
+        13                                                                 que estará ubicado en el        aprendizaje con ejercicios
+                      ecuaciones
+                                                                           nivel cognitivo 3 y 4 de la     para      reforzar     los
+                  diferenciales con
+                                                                           taxonomía de Marzano            contenidos elaborada por
+                    problemas de
+                                                                           (metacognición)          que    el profesor.
+                      valor inicial
+                                                                           corresponde        a       la
+                                                                           operacionalización        del
+                                                                           desafío planteado.
+                                                                           Se         entrega         la
+                                                                           retroalimentación final de la
+                                                                           actividad, enfatizando en
+                                                                           clase presencial aquellos
+                                                                           aspectos que se deberán
+                                                                           reforzar en las horas de
+                                                                           trabajo autónomo
+                                      Los      y        las     N/A        Se entrega APM de acuerdo       Los y las estudiantes             Transformada                                         Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                       Explica
+                                      estudiantes                          con el avance de la             deberán      revisar     el        Inversa     y      su                                Formativa               Diferenciales          con
+                    ecuaciones
+                                      participarán      de                 asignatura                      Capítulo 6, Páginas: 314 –         aplicación a        la                                                       aplicaciones de modelado.
+        14        haciendo uso de
+                                      una            clase                 El APM contempla un             350 del texto Zill, Denis.         resolución         de    Los y las estudiantes       Procedimiento:          Décima edición. CENGAGE
+                  Laplace inversa
+                                      expositiva          –                desafío a resolver que se       Ecuaciones Diferenciales           Ecuaciones               encontrarán una actividad   Revisión del desafío    Learning.
+                                      participativa,                       vincula con los contenidos      con    aplicaciones     de         Diferenciales.                                       planteado
+
+3
+    Completar las estrategias metodológicas y actividades de acuerdo con la distribución de horas que tenga la asignatura. Es decir, si ésta no contempla trabajo en Laboratorio/Taller, no completar la columna asociada
+
+--- Página 19 de 25 ---
+
+                        realizando                    estudiados.                     modelado.         Décima                                 de aprendizaje mediado en
+                        consultas          y          El     estudiante    deberá     edición.        CENGAGE          Convolución,           plataforma CANVAS para la   Instrumento:
+                        resolviendo                   ingresar a la plataforma en     Learning.                         función escalón y      semana, que deberán         Rúbrica de evaluación
+                        ejercicios.                   el horario indicado por el                                        función impulso.       responder. Esta actividad
+                                                      docente, para realizar una      Los y las estudiantes                                    es de carácter formativo.   Retroalimentación:
+                                                      tarea que consiste en un        contarán con una guía de         Series de potencias:                               Asincrónica
+                                                      problema contextualizado        aprendizaje con ejercicios        Funciones analíticas
+                                                      que estará ubicado en el        para      reforzar     los        de un intervalo,
+                                                      nivel cognitivo 3 y 4 de la     contenidos elaborada por          Puntos ordinarios.
+                                                      taxonomía de Marzano            el profesor.
+                                                      (metacognición)          que
+                                                      corresponde        a       la
+                                                      operacionalización        del
+                                                      desafío planteado.
+                                                      Se         entrega         la
+                                                      retroalimentación final de la
+                                                      actividad, enfatizando en
+                                                      clase presencial aquellos
+                                                      aspectos que se deberán
+                                                      reforzar en las horas de
+                                                      trabajo autónomo
+                        Los       y       las   N/A   Se entrega APM de acuerdo       Los y las estudiantes             Control 3                                          Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                        estudiantes                   con el avance de la             deberán      revisar     el                                                          Formativa               Diferenciales          con
+                        participarán      de          asignatura                      Capítulo 6, Páginas: 268 –                                                                                   aplicaciones de modelado.
+                        una            clase          El APM contempla un             280 del texto Zill, Denis.       Puntos singulares,                                 Procedimiento:          Décima edición. CENGAGE
+                        expositiva          –         desafío a resolver que se       Ecuaciones Diferenciales          regulares       e      Los y las estudiantes       Revisión del desafío    Learning.
+                        participativa,                vincula con los contenidos      con    aplicaciones     de        irregulares.           encontrarán una actividad   planteado
+                        realizando                    estudiados.                     modelado.          Décima                                de aprendizaje mediado en
+     Utiliza Serie de
+                        consultas           y         El     estudiante    deberá     edición.        CENGAGE          Solución   en    la    plataforma CANVAS para la   Instrumento:
+     potencias para
+                        resolviendo                   ingresar a la plataforma en     Learning.                         vecindad de un         semana, que deberán         Rúbrica de evaluación
+         resolver
+15                      ejercicios.                   el horario indicado por el                                        punto    ordinario,    responder. Esta actividad
+       Ecuaciones
+                                                      docente, para realizar una      Los y las estudiantes             punto      singular                                Retroalimentación:
+      Diferenciales                                                                                                                            es de carácter formativo.
+                                                      tarea que consiste en un        deberán desarrollar las           regular                                            Asincrónica
+                                                      problema contextualizado        actividades propuestas en
+                                                      que estará ubicado en el        CANVAS y presentar un
+                                                      nivel cognitivo 3 y 4 de la     desarrollo en MATLAB.
+                                                      taxonomía de Marzano
+                                                      (metacognición)          que
+                                                      corresponde        a       la
+                                                      operacionalización        del   Los y las estudiantes
+
+--- Página 20 de 25 ---
+
+                                                         desafío planteado.              contarán con una guía de
+                                                         Se         entrega         la   aprendizaje con ejercicios
+                                                         retroalimentación final de la   para      reforzar     los
+                                                         actividad, enfatizando en       contenidos elaborada por
+                                                         clase presencial aquellos       el profesor.
+                                                         aspectos que se deberán
+                                                         reforzar en las horas de
+                                                         trabajo autónomo
+                           Los       y       las   N/A   Se entrega APM de acuerdo       Los y las estudiantes              Taller 3                                              Tipo de evaluación:     Zill,   Denis.  Ecuaciones
+                           estudiantes                   con el avance de la             deberán      revisar     el       Método              de                                Formativa               Diferenciales          con
+                           participarán      de          asignatura                      Capítulo 6, Páginas: 280 –         Frobenius                 Los y las estudiantes                               aplicaciones de modelado.
+                           una            clase          El APM contempla un             292 del texto Zill, Denis.                                   encontrarán una actividad   Procedimiento:          Décima edición. CENGAGE
+                           expositiva          –         desafío a resolver que se       Ecuaciones Diferenciales          Ecuaciones                de aprendizaje mediado en   Revisión del desafío    Learning.
+                           participativa,                vincula con los contenidos      con    aplicaciones     de         diferenciales             plataforma CANVAS para la   planteado
+                                                         estudiados.                                                        Parciales EDP.
+                           realizando                                                    modelado.          Décima                                    semana, que deberán
+           Resuelve                                      El     estudiante    deberá                                                                                              Instrumento:
+                           consultas           y                                         edición.        CENGAGE           Clasificación: orden,     responder. Esta actividad
+          problemas                                      ingresar a la plataforma en                                                                                              Rúbrica de evaluación
+                           resolviendo                   el horario indicado por el      Learning.                          grado, linealidad.        es de carácter formativo.
+           utilizando      ejercicios.                   docente, para realizar una                                        Soluciones de una                                     Retroalimentación:
+          ecuaciones                                                                     Los y las estudiantes
+                                                         tarea que consiste en un                                           EDP                                                   Asincrónica
+        diferenciales                                                                    contarán con una guía de
+                                                         problema contextualizado                                          Ejemplos de EDP
+      parciales lineales                                 que estará ubicado en el        aprendizaje con ejercicios
+16                                                                                                                          lineales.
+       e Interpreta los                                  nivel cognitivo 3 y 4 de la     para      reforzar     los
+          resultados                                     taxonomía de Marzano            contenidos elaborada por
+      matemáticos en                                     (metacognición)          que    el profesor.
+      el contexto de la                                  corresponde        a       la
+     ingeniería o áreas                                  operacionalización        del
+            afines.                                      desafío planteado.
+                                                         Se         entrega         la
+                                                         retroalimentación final de la
+                                                         actividad, enfatizando en
+                                                         clase presencial aquellos
+                                                         aspectos que se deberán
+                                                         reforzar en las horas de
+                                                         trabajo autónomo
+         Resuelve          Los      y      las     N/A                                   Los y las estudiantes                                                                                            Zill,   Denis.  Ecuaciones
+        problemas          estudiantes                                                   deberán       revisar    el                                                                                      Diferenciales          con
+17       utilizando        participarán    de                                            Capítulo VII, Páginas: 160                                                                                       aplicaciones de modelado.
+        ecuaciones         una          clase                                            – 169 del texto Pajón P,      Ejercicios:      todos   los                                                       Décima edición. CENGAGE
+
+--- Página 21 de 25 ---
+
+                                   expositiva       –                                              Silva Y & Gálvez A.          contenidos de la unidad.                             Learning.
+                                   participativa,                                                  Ecuaciones Diferenciales
+                                   realizando                                                      ordinarias y en derivadas
+                                   consultas        y                                              parciales. 2022. Editorial
+                diferenciales      resolviendo                                                     Ciudad Educativa.
+              parciales lineales   ejercicios.
+               e Interpreta los
+                  resultados                                                                       Los y las estudiantes
+              matemáticos en                                                                       contarán con una guía de
+              el contexto de la                                                                    aprendizaje con ejercicios
+             ingeniería o áreas                                                                    para      reforzar     los
+                    afines.                                                                        contenidos elaborada por
+                                                                                                   el profesor.
+
+
+
+                                   Los     y      las    N/A                   N/A                 El estudiante deberá         Todos los contenidos de
+                                   estudiantes                                                     preparar           estudio          la unidad.
+                 Todos los
+                                   deberán realizar la                                             autónomo      para      la
+   18          criterios de la
+                                   Prueba Regular                                                  evaluación regular
+                   unidad.         N°3                                                                                             Prueba Regular 3
+
+                                     Examen de           N/A                   N/A                 El estudiante deberá         Todos los contenidos de             Siempre que
+                                     repetición                                                    preparar         estudio            la unidad.
+                                                                                                                                                                 su promedio final
+                                                                                                   autónomo para el examen
+                                                                                                   de repetición.
+                                                                                                                                                                  en la asignatura
+                 Todos los
+                                                                                                                                     Examen de                       sea igual o
+   19          criterios de la
+                                                                                                                                     repetición                   superior a 3,5 y
+                   unidad.
+                                                                                                                                                                  cumplan con la
+                                                                                                                                                                   asistencia del
+                                                                                                                                                                        60%
+   V.       SINTESIS DEL DESARROLLO DE LA ASIGNATURA
+
+              RESULTADO DE APRENDIZAJE                                   CRITERIOS DE EVALUACIÓN                                     EVIDENCIAS DE APRENDIZAJE            FECHA DE LOGRO
+
+                                                         1.1 Identifica una ecuación diferencial de primer orden y
+1. Aplica las ecuaciones diferenciales de primer orden                                                                                Respuesta del estudiante               Semana 6
+                                                         la resuelve con el método apropiado.
+para resolver problemas en el campo disciplinar de la
+
+--- Página 22 de 25 ---
+
+                                                           1.2 Resuelve problemas de aplicaciones crecimiento y
+economía, administración y finanzas.                       decrecimiento de población.
+
+                                                           1.3 Entiende la información que lee y escucha
+                                                           jerarquizando las ideas sobre un tema
+
+                                                           2.1 Calcula ecuaciones diferenciales de segundo orden
+                                                           y /o superior mediante teoremas y propiedades, con el
+                                                           fin de obtener la solución general
+
+                                                           2.2 Resuelve problemas utilizando ecuaciones
+2. Utiliza diferentes métodos para resolver ecuaciones
+                                                           diferenciales de segundo orden y/o superior e
+diferenciales de segundo orden y/o superior aplicados en                                                              Respuesta del estudiante   Semana 12
+                                                           Interpreta los resultados matemáticos en el contexto de
+diferentes contextos de la Ingeniería.
+                                                           la situación original del mundo real
+
+                                                           2.3 Estructura sistemáticamente la información de
+                                                           distintos medios para facilitar la interpretación de un
+                                                           fenómeno.
+
+                                                           3.1 Aplica la transformada de Laplace y su inversa en la
+                                                           resolución de ecuaciones diferenciales con problemas de
+                                                           valor inicial
+3. Resuelve Ecuaciones mediante la Transformada de
+Laplace o el desarrollo en Series de potencias en un       3.2 Utiliza Serie de potencias para resolver Ecuaciones    Respuesta del estudiante   Semana 18
+contexto teórico.                                          Diferenciales
+
+                                                           3.3 Entiende la información que lee y escucha
+                                                           jerarquizando las ideas sobre un tema
+
+--- Página 23 de 25 ---
+
+  VI.     CONVIVENCIA ACADÉMICA
+                      Los requisitos de Asistencia y las condiciones de Evaluación y Promoción para esta asignatura están normados por el Título IV del Reglamento General del Estudiante de Pregrado. En
+                      específico, es necesario tener en consideración lo siguiente:
+
+                          ● Artículo 14. Los estudiantes que cursen hasta el cuarto nivel de su plan de estudios deberán cumplir con una asistencia mínima del 70% del total de clases efectivamente
+                              realizadas para todas las asignaturas. En los niveles superiores a los indicados, los estudiantes deberán cumplir con una asistencia mínima del 50% del total de clases
+                              efectivamente realizadas. Excepcionalmente un alumno podrá cumplir con un nivel inferior de asistencia, sólo si la calificación final de la asignatura es igual o superior a 5.0.
+                              Independiente del nivel, en aquellas asignaturas con componente práctico en taller y/o terreno, la asistencia de este componente será del 100%.
+
+                          ● Artículo 17. Toda evaluación deberá ceñirse a los criterios previamente establecidos e informados con antelación a los estudiantes. Cada programa de asignatura establecerá los
+                              procedimientos e instrumentos de evaluación a realizar en cada asignatura o actividad docente y su ponderación. Además, el profesor deberá informar a los estudiantes la
+                              correspondiente calendarización y criterios de las evaluaciones, dentro de los 10 días hábiles siguientes al inicio de clases.
+
+                          ● Artículo 19. Los resultados de las evaluaciones serán traducidos a notas en una escala de calificaciones de uno coma cero (1,0) a siete comas cero (7,0). Todas las notas se
+                              expresarán hasta con un decimal. La centésima igual o superior a cero como cero cinco (0,05) se aproximará a la décima superior y si es inferior se desestimará.
+DISPOSICIONES
+REGLAMENTARIAS
+                          ● Artículo 20. Serán calificados con nota uno coma cero (1,0) aquellos estudiantes que no asistan a las evaluaciones establecidas, en cada una de ellas. Igualmente, lo serán
+                              aquellos estudiantes que sean sorprendidos copiando o utilizando medios no permitidos o no autorizados durante las evaluaciones.
+
+                          ● Artículo 21. En el plazo máximo de 10 días corridos de efectuada una evaluación regular o parcial, el académico deberá informar a los estudiantes la calificación obtenida y
+                              realizar una revisión con todo el curso de la evaluación efectuada, según su respectiva pauta de corrección.
+
+                          ● Artículo 22. Una vez publicada en el portal estudiantil la calificación, los estudiantes contarán con un plazo máximo de 3 días corridos, para solicitar al profesor la revisión, en su
+                              integridad o parte de la evaluación respectiva, estando éste facultado para revisarlas y eventualmente modificarlas. Los estudiantes solo podrán solicitar una revisión de la
+                              corrección y/o calificación cuando sus respuestas a la evaluación de que se trate se hayan escrito con un medio de escritura indeleble.
+
+                          ● Artículo 24. Se entenderá que el alumno ha aprobado la asignatura al momento de concurrir todos los requisitos definidos en el programa, incluyendo la asistencia. La nota final
+                              mínima para la aprobación de las asignaturas será cuatro comas cero (4,0), según las ponderaciones que se establezcan en el programa. En el caso de las asignaturas teórico-
+                              prácticas, el estudiante deberá obtener una nota mínima de cuatro comas cero (4,0), tanto en la parte teórica, como en la práctica, para poder aprobar la asignatura. La nota final
+                              de la asignatura será la que se obtenga del cálculo del promedio ponderado de las notas teóricas y prácticas, según lo establezca el respectivo reglamento de carrera. Sin
+                              embargo, no procederá esta ponderación cuando la calificación asignada en cada uno de los componentes teórico o práctico de la asignatura sea inferior a cuatro comas cero
+
+--- Página 24 de 25 ---
+
+                                   (4,0), caso en el cual, la nota de reprobación será precisamente ésta.
+
+
+
+                          Junto con esto, las fechas e hitos relevantes del periodo académico donde se desarrolla la asignatura, se encuentran definidos en el Calendario Académico institucional.
+
+
+
+                          La normativa vigente de la Universidad Autónoma de Chile define como un deber y obligación de sus Estudiantes el respetar las normas de conducta, éticas y reglamentarias que
+                          conforman su ordenamiento interno, como asimismo la moral, las buenas costumbres y la normativa legal vigente. En este marco, el Artículo 4 del Reglamento sobre Conducta y
+                          Convivencia Universitaria señala que: “…todo acto realizado por un alumno durante una actividad de evaluación que pudiere viciarlo será sancionado de inmediato con la suspensión de la
+                          respectiva evaluación, calificándose al alumno infractor con una nota (1.0). Además, se amonestará al alumno, registrándose dicha amonestación en la carpeta del alumno”.
+
+INTEGRIDAD ACADÉMICA      Para profundizar en estas disposiciones, se recomienda revisar los siguientes links:
+
+                              ● REGLAMENTO SOBRE DERECHOS Y OBLIGACIONES DE LOS ALUMNOS DE PREGRADO DE LA UNIVERSIDAD AUTÓNOMA DE CHILE
+
+
+                              ● REGLAMENTO SOBRE CONDUCTA Y CONVIVENCIA UNIVERSITARIA
+
+                          El desarrollo de actividades formativas en entornos virtuales, con tecnologías y modalidades de interacción entre estudiantes y entre estos con sus docentes, diferentes a las de un
+                          entorno presencial, requiere del respeto a normas de conducta y cortesía que cautelen una buena convivencia para el éxito del proceso de aprendizaje. En específico, es importante
+                          utilizar formas de comunicación oral y escrita claras, respetuosas con la diversidad y conscientes del bienestar de todos los involucrados. Para lograr esto, se recomienda revisar el
+NORMAS DE CONVIVENCIA Y   siguiente link:
+NETIQUETA
+
+                              ● NORMAS DE CONVIVENCIA ONLINE (para acceder a documento, es necesario haber ingresado previamente al Portal Cloud de la Universidad).
+
+
+
+                                                 Para acceder al aula de Canvas de esta asignatura y desarrollar en ella las actividades planificadas, se sugieren revisar las siguientes orientaciones: CANVAS |
+                          VÍA DE ACCESO          VIDEOS TUTORIALES
+ACCESO A PLATAFORMA LMS
+DE ASIGNATURA
+
+                                                 Para utilizar la plataforma LMS de la asignatura, se debiese disponer de un dispositivo electrónico con conexión a Internet. Para indagar más sobre estos
+                          REQUERIMIENTOS
+                                                 requerimientos, se sugiere revisar el siguiente documento:
+
+--- Página 25 de 25 ---
+
+                                    ● ORIENTACIONES PARA ESTUDIANTES: CLASES NO PRESENCIALES EN ENTORNOS VIRTUALES
+                         TÉCNICOS
+
+
+MODALIDAD DE TUTORÍA Y
+CONTACTO CON DOCENTE Y
+AYUDANTE
+
+
+
+
+VERSIÓN SYLLABUS                                      REVISADO POR               Dr. Patricio Rodriguez          FECHA DE REVISIÓN

@@ -1,0 +1,77 @@
+\input{plantillas/apuntes/base.tex}
+\renewcommand{\NombreMaterial}{Preparación docente}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Preparación docente - C15}}
+\begin{document}
+\encabezado{C15}{Aplicaciones de Laplace y series de potencias}
+{\small\color{gris}\textsf{Uso del profesor · Versión para revisión}}
+
+\cab{Preguntas para conducir la clase}
+¿Qué pasa al apagar una entrada? Restar la respuesta trasladada al segundo instante, no anular instantáneamente el estado. ¿Qué mide \(R\)? Distancia desde el centro, no extremo derecho. ¿Cómo alineamos \(y''\) con \(y\)? Cambiar el índice para empezar en la misma potencia. ¿Cuáles coeficientes fijan el PVI? \(a_0,a_1\) en el centro.
+\cab{Ejercicios alternativos con solución}
+\textbf{1.} Resuelva \(y''+4y=H(t-1),\,y(0)=y'(0)=0\).
+\begin{solucion}
+\(Y=e^{-s}/[s(s^2+4)]\), \(f=(1-\cos2t)/4\). \(f(t-1)=\left.f(t)\right|_{t\to t-1}\), \(y=H(t-1)(1-\cos(2(t-1)))/4\).
+\end{solucion}
+
+\textbf{2.} Halle radio e intervalo abierto de \(\sum_{n\ge1}(x-4)^n/(n2^n)\).
+\begin{solucion}
+\(L=|x-4|/2,\ R=2\), intervalo abierto \((2,6)\).
+\end{solucion}
+
+\textbf{3.} Para \(y''-4y=0,\ y(0)=1,y'(0)=0\), obtenga recurrencia y tres términos no nulos.
+\begin{solucion}
+\(a_{n+2}=4a_n/[(n+2)(n+1)]\); \(a_0=1,a_1=0,a_2=2,a_4=2/3\); \(y=1+2x^2+\frac23x^4+\cdots=\cosh2x\), converge en \(\R\).
+\end{solucion}
+\cab{Errores frecuentes y decisiones de conducción}
+Omitir los dos retardos; declarar divergencia en los extremos sin estudiarlos; confundir centro con radio; olvidar factoriales al derivar; perder el término inicial al reindexar. Dedicar los primeros 30 minutos a Laplace y no exigir pruebas de series numéricas ni análisis de extremos.
+Los ejercicios alternativos sustituyen o refuerzan actividades del Beamer según necesidad; no se agregan automáticamente al tiempo previsto.
+
+\refmetodo{Referencia: Zill, §§ 7.2–7.5; §§ 6.1–6.2, pp. 241–255. Beamer aprobado y guía original de la unidad.}
+\clearpage
+\encabezado{C15}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos}}
+Sesión de 120 minutos: 110 planificados y 10 de reserva. Los minutos indican el inicio previsto, no plazos rígidos.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto}&\textbf{Actividad}\\
+\midrule
+0 & Portada\\
+0 & Repaso y objetivos\\
+4 & Ejemplo: PVI con una entrada que se activa y desactiva\\
+9 & Ejemplo: recuperar e interpretar la respuesta\\
+11 & Ejemplo: combinar las dos traslaciones\\
+13 & Ejemplo: interpretar la respuesta\\
+15 & Ejercicio: aplicación integradora de Laplace\\
+24 & Solución del ejercicio: aplicación integradora de Laplace\\
+27 & Solución del ejercicio: aplicar la traslación\\
+30 & Motivación: resolver mediante series\\
+33 & Portada de tema: Series de potencias\\
+33 & Centro, radio e intervalo de convergencia\\
+36 & Cómo determinar el radio y el intervalo abierto\\
+39 & Ejemplo: cálculo del radio de convergencia\\
+42 & Gráfico: centro, radio e intervalo abierto\\
+43 & Ejercicio: radio e intervalo abierto\\
+49 & Solución del ejercicio: radio e intervalo abierto\\
+51 & Derivación de series de potencias\\
+53 & Cómo alinear las potencias\\
+55 & Ejemplo: reindexar una derivada\\
+58 & Ejercicio: derivación e índices\\
+63 & Solución del ejercicio: derivación e índices\\
+65 & Puntos ordinarios y soluciones analíticas\\
+68 & Cómo resolver una EDO por series\\
+73 & Ejemplo: obtener la recurrencia\\
+78 & Ejemplo: calcular coeficientes\\
+85 & Ejercicio: resolución mediante series\\
+97 & Solución del ejercicio: resolución mediante series\\
+100 & Cierre\\
+110 & Ejercicio propuesto: series de potencias\\
+110 & Referencia\\
+110--120 & Reserva de seguridad.\\
+\bottomrule
+\end{tabularx}
+}
+\end{document}

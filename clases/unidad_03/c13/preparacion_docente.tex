@@ -1,0 +1,79 @@
+\input{plantillas/apuntes/base.tex}
+\renewcommand{\NombreMaterial}{Preparación docente}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Preparación docente - C13}}
+\begin{document}
+\encabezado{C13}{Transformada de Laplace, inversa y PVI}
+{\small\color{gris}\textsf{Uso del profesor · Versión para revisión}}
+
+\cab{Preguntas para conducir la clase}
+¿Qué significa orden exponencial? Cota por alguna exponencial para tiempos grandes, no que la función sea exponencial. ¿Qué variable se deriva en \(\mathcal L\{tf\}\)? \(s\), no \(t\). ¿Dónde entran los datos iniciales? Al transformar las derivadas. Pedir la región de convergencia en transformadas directas.
+\cab{Ejercicios alternativos con solución}
+\textbf{1.} Calcule \(\mathcal L\{3t^4+2e^{-2t}\}\).
+\begin{solucion}
+\(72/s^5+2/(s+2)\), \(s>0\).
+\end{solucion}
+
+\textbf{2.} Invierta \(1/[s(s+2)^2]\).
+\begin{solucion}
+\(1/(4s)-1/[4(s+2)]-1/[2(s+2)^2]\); \(1/4-e^{-2t}/4-te^{-2t}/2\).
+\end{solucion}
+
+\textbf{3.} Resuelva \(y''+4y=0,\ y(0)=3,y'(0)=-2\).
+\begin{solucion}
+\(Y=(3s-2)/(s^2+4)\); \(y=3\cos2t-\sin2t\).
+\end{solucion}
+\cab{Errores frecuentes y decisiones de conducción}
+Omitir el límite impropio; perder signos de datos iniciales; confundir \(\mathcal L\{f'\}\) con \(F'\); olvidar ajustar el numerador del seno; omitir factores repetidos en fracciones parciales. No anticipar los teoremas de traslación de C14.
+Los ejercicios alternativos sustituyen o refuerzan actividades del Beamer según necesidad; no se agregan automáticamente al tiempo previsto.
+
+\refmetodo{Referencia: Zill, §§ 7.1–7.2, 7.4.1, pp. 285–301, 315–316. Beamer aprobado y guía original de la unidad.}
+\clearpage
+\encabezado{C13}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos}}
+Sesión de 120 minutos: 110 planificados y 10 de reserva. Los minutos indican el inicio previsto, no plazos rígidos.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto}&\textbf{Actividad}\\
+\midrule
+0 & Portada\\
+0 & Repaso y objetivos\\
+5 & Motivación y definición de la transformada de Laplace\\
+9 & Cuándo existe la transformada\\
+13 & Cómo calcular una transformada desde la definición\\
+16 & Ejemplo: calcular una transformada exponencial\\
+20 & Linealidad\\
+23 & Transformadas de potencias\\
+26 & Transformadas de seno y coseno\\
+29 & Tabla mínima de trabajo\\
+32 & Ejemplo: usar la tabla y la linealidad\\
+35 & Ejercicio: potencias y funciones trigonométricas\\
+42 & Solución del ejercicio: potencias y funciones trigonométricas\\
+44 & Derivada de la transformada\\
+48 & Ejemplo: multiplicación por t\\
+51 & Transformada de una derivada\\
+55 & Ejemplo: transformar una expresión diferencial\\
+58 & Ejercicio: distinguir las dos derivaciones\\
+64 & Solución del ejercicio: distinguir las dos derivaciones\\
+66 & Motivación: recuperar la función original\\
+69 & Cómo calcular una transformada inversa\\
+71 & Ejemplo: reconocer formas elementales\\
+74 & Fracciones parciales: motivación y procedimiento\\
+78 & Ejemplo: factores lineales distintos\\
+81 & Ejemplo: factores repetidos\\
+84 & Motivación: resolver un PVI por Laplace\\
+87 & Cómo resolver un PVI por Laplace\\
+90 & Ejemplo: ecuación de segundo orden\\
+93 & Ejercicio: resolver un PVI por Laplace\\
+100 & Solución del ejercicio: resolver un PVI por Laplace\\
+103 & Cierre\\
+110 & Ejercicio propuesto: transformadas y PVI\\
+110 & Referencia\\
+110--120 & Reserva de seguridad.\\
+\bottomrule
+\end{tabularx}
+}
+\end{document}

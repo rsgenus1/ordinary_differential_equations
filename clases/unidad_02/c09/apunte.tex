@@ -1,0 +1,59 @@
+\input{plantillas/apuntes/base.tex}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Apuntes en pocas palabras - C09}}
+\begin{document}
+\encabezado{C09}{Coeficientes indeterminados y anuladores}
+{\small\color{gris}\textsf{Material para estudiantes · Versión para revisión docente}}
+
+\cab{1. Operadores y ecuación no homogénea}
+\(Dy=y'\), \(D^2y=y''\), \(D^0y=y\). Si \(P(r)=a_nr^n+\cdots+a_0\), entonces \(P(D)y=a_ny^{(n)}+\cdots+a_0y\).
+Para \(P(D)y=g(x)\), resolver \(P(D)y_h=0\), encontrar una particular \(y_p\) y sumar \(\boxed{y=y_h+y_p}\).
+
+\cab{2. Elegir el ensayo}
+Antes de corregir por resonancia, usar la tabla:
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+\(g(x)\)& Forma de \(y_p\)\\
+\midrule
+\(c,\ p_m(x)\)& \(A,\ Q_m(x)\)\\
+\(ce^{ax},\ e^{ax}p_m(x)\)& \(Ae^{ax},\ e^{ax}Q_m(x)\)\\
+\(c\cos bx+d\sin bx\)& \(A\cos bx+B\sin bx\)\\
+\(e^{ax}\sin bx,\ e^{ax}\cos bx\)& \(e^{ax}(A\cos bx+B\sin bx)\)\\
+\(e^{ax}(p_m\cos bx+q_m\sin bx)\)& \(e^{ax}(Q_m\cos bx+R_m\sin bx)\)\\
+\bottomrule
+\end{tabularx}
+\(Q_m,R_m\) contienen todas las potencias hasta \(m\). Para sumas, combinar los ensayos correspondientes.
+
+\cab{3. Resonancia y procedimiento}
+Identificar \(a\) o \(a\pm ib\) (polinomio: \(a=0\)). Si es raíz de \(P\) con multiplicidad \(s\), multiplicar el ensayo por \(x^s\); si no, \(s=0\).
+Derivar el ensayo, sustituir en la EDO original, comparar coeficientes y sumar \(y_h\).
+
+\cab{4. Anuladores}
+Un operador no nulo \(A(D)\) es anulador de \(g\) si \(A(D)g=0\).
+Ejemplos: \(D^{m+1}p_m=0\), \((D-a)^{m+1}(e^{ax}p_m)=0\); \(D^2+b^2\) anula seno y coseno de frecuencia \(b\).
+\(A(D)P(D)y=0\) es una condición necesaria, no suficiente para la EDO original.
+
+\clearpage
+\encabezado{C09}{Aplicación y práctica}
+\cab{Ejemplo resuelto}
+Resolver \(y''-3y'+2y=e^x\).
+\(P(r)=(r-1)(r-2)\), de donde \(y_h=C_1e^x+C_2e^{2x}\). Para \(a=1\), \(s=1\), así \(y_p=x^s Ae^{ax}=Axe^x\).
+\[
+P(D)y_p=y_p''-3y_p'+2y_p=-Ae^x=e^x.
+\]
+Por tanto, \(A=-1\) y \(\boxed{y=C_1e^x+C_2e^{2x}-xe^x}\), en \(\R\).
+\cab{Ejercicios}
+\begin{enumerate}
+\item Halle una particular de \(y''+2y'+3y=6x+1\).
+\item Halle una particular de \(y''+2y'=4\sin x\).
+\item Determine un anulador de \(xe^{2x}\) y resuelva \(y''-4y'+4y=e^{2x}\).
+\end{enumerate}
+\cab{Soluciones}
+{\color{solucion}
+\textbf{1.} Sin resonancia, \(y_p=Ax+B\). \(3Ax+2A+3B=6x+1\); \(A=2,B=-1\). \(\boxed{y_p=2x-1}\).
+
+\textbf{2.} \(a=0,b=1,s=0\). \(y_p=A\cos x+B\sin x\). \(-A+2B=0,\ -B-2A=4\). \(A=-8/5,B=-4/5\); \(\boxed{y_p=-\tfrac85\cos x-\tfrac45\sin x}\).
+
+\textbf{3.} \((D-2)^2\) anula \(xe^{2x}\). Para la EDO, \(r=2\) tiene \(s=2\); \(y_p=Ax^2e^{2x}\), \((D-2)^2y_p=2Ae^{2x}\). \(A=1/2\). \(\boxed{y=e^{2x}(C_1+C_2x+x^2/2)}\).
+}
+\refmetodo{Referencia: Zill, §§ 4.1.3, 4.4–4.5, pp. 127–131, 142–158. Beamer aprobado C09.}
+\end{document}

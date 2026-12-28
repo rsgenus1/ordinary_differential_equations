@@ -1,0 +1,71 @@
+\input{plantillas/apuntes/base.tex}
+\renewcommand{\NombreMaterial}{Preparación docente}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Preparación docente - C09}}
+\begin{document}
+\encabezado{C09}{Coeficientes indeterminados y anuladores}
+{\small\color{gris}\textsf{Uso del profesor · Versión para revisión}}
+
+\cab{Preguntas para conducir la clase}
+¿Por qué se incluyen seno y coseno aunque aparezca solo uno? Al derivar se intercambian. ¿Por qué falla el ensayo resonante? Parte de él está en el núcleo de \(P(D)\). ¿Por qué se vuelve a la ecuación original después de anular? El anulador pierde información.
+\cab{Ejercicios alternativos con solución}
+\textbf{1.} Halle \(y_p\) de \(y''+4y'+5y=10e^x\).
+\begin{solucion}
+\(y_p=Ae^x\); \(P(1)A=10A=10\), \(y_p=e^x\).
+\end{solucion}
+
+\textbf{2.} Halle \(y_p\) de \(y''+9y=\sin3x\).
+\begin{solucion}
+\(s=1\), \(y_p=x(A\cos3x+B\sin3x)\). \(P(D)y_p=-6A\sin3x+6B\cos3x\); \(A=-1/6,B=0\).
+\end{solucion}
+
+\textbf{3.} Resuelva \(y''-y'=2\).
+\begin{solucion}
+\(P=r(r-1)\), \(y_h=C_1+C_2e^x\). \(a=0,s=1,\ y_p=Ax\); \(-A=2\); \(y=C_1+C_2e^x-2x\).
+\end{solucion}
+\cab{Errores frecuentes y decisiones de conducción}
+No confundir el número \(r\) con el operador \(D\); no omitir términos de grado menor del polinomio ensayo; no multiplicar por \(x\) sin comprobar multiplicidad. Mantener la tabla antes de resolver y recuperar la fórmula general de ensayo. Control al inicio según planificación.
+Los ejercicios alternativos sustituyen o refuerzan actividades del Beamer según necesidad; no se agregan automáticamente al tiempo previsto.
+
+\refmetodo{Referencia: Zill, §§ 4.1.3, 4.4–4.5, pp. 127–131, 142–158. Beamer aprobado y guía original de la unidad.}
+\clearpage
+\encabezado{C09}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos}}
+Sesión de 120 minutos: 110 planificados y 10 de reserva. Los minutos indican el inicio previsto, no plazos rígidos.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto}&\textbf{Actividad}\\
+\midrule
+0 & Control 2 (instrumento independiente, no aparece en Beamer)\\
+30 & Portada\\
+30 & Repaso y objetivos\\
+34 & Operador diferencial lineal\\
+37 & Ejemplo: escribir y aplicar operadores\\
+40 & Motivación: pasar de homogénea a no homogénea\\
+43 & Cómo construir la solución general\\
+45 & Motivación: coeficientes indeterminados\\
+48 & Forma de la particular según el término no homogéneo\\
+51 & Cómo determinar los coeficientes\\
+54 & Ejemplo: término polinómico\\
+57 & Ejercicio: solución general no homogénea\\
+63 & Solución del ejercicio: solución general no homogénea\\
+66 & Ejemplo: respuesta trigonométrica\\
+70 & Ejercicio: coeficientes indeterminados\\
+77 & Solución del ejercicio: coeficientes indeterminados\\
+80 & Motivación: resonancia y anuladores\\
+83 & Cómo corregir el ensayo cuando hay resonancia\\
+87 & Ejemplo: resonancia\\
+91 & Ejercicio: resonancia trigonométrica\\
+98 & Solución del ejercicio: resonancia trigonométrica\\
+100 & Cierre\\
+110 & Ejercicio propuesto: coeficientes indeterminados\\
+110 & Limitaciones del método\\
+110 & Referencia\\
+110--120 & Reserva de seguridad.\\
+\bottomrule
+\end{tabularx}
+}
+\end{document}

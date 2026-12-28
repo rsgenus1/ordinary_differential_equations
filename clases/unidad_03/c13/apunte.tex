@@ -1,0 +1,72 @@
+\input{plantillas/apuntes/base.tex}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Apuntes en pocas palabras - C13}}
+\begin{document}
+\encabezado{C13}{Transformada de Laplace, inversa y PVI}
+{\small\color{gris}\textsf{Material para estudiantes · Versión para revisión docente}}
+
+\cab{1. Definición y existencia}
+\[
+F(s)=\mathcal L\{f(t)\}=\lim_{b\to\infty}\int_0^b e^{-st}f(t)\,\dd t.
+\]
+Si \(f\) es continua a trozos en compactos y de orden exponencial (\(|f(t)|\le Me^{ct}\) para \(t\) suficientemente grande), existe para \(s>c\). Esencialmente, no crece más que alguna exponencial en valor absoluto.
+
+\cab{2. Tabla y propiedades}
+\[
+\begin{array}{c|c|c}
+f(t)&F(s)&\text{región suficiente}\\\hline
+t^n&n!/s^{n+1}&s>0\\
+e^{at}&1/(s-a)&s>a\\
+\sin bt&b/(s^2+b^2)&s>0\\
+\cos bt&s/(s^2+b^2)&s>0
+\end{array}
+\]
+Linealidad: \(\mathcal L\{\alpha f+\beta g\}=\alpha F+\beta G\).
+Con regularidad y convergencia correspondientes,
+\[
+\mathcal L\{t^nf\}=(-1)^nF^{(n)}(s),\qquad
+\mathcal L\{f'\}=sF-f(0),
+\]
+\[
+\mathcal L\{f''\}=s^2F-sf(0)-f'(0).
+\]
+Distinguir derivar \(F(s)\) de transformar \(f'(t)\).
+
+\cab{3. Inversa y fracciones parciales}
+Reconocer cada término de la tabla, ajustar constantes y usar linealidad.
+Si hace falta, factorizar el denominador de una fracción propia. Para \((s+a)^m\), incluir \(A_j/(s+a)^j\) para \(1\le j\le m\); para cuadráticos irreducibles, numeradores lineales.
+
+\cab{4. PVI mediante Laplace}
+Transformar la EDO, introducir datos iniciales, despejar \(Y(s)\), descomponer e invertir. Para \(y''+ay'+by=g\),
+\[
+Y(s)=\frac{G(s)+(s+a)y(0)+y'(0)}{s^2+as+b}.
+\]
+
+\clearpage
+\encabezado{C13}{Aplicación y práctica}
+\cab{Ejemplo resuelto}
+Resolver \(y'+3y=6,\ y(0)=1\) por Laplace. Por linealidad y \(\mathcal L\{y'\}=sY-y(0)\):
+\[
+(sY-1)+3Y=6/s,\qquad
+Y=\frac{s+6}{s(s+3)}=\frac2s-\frac1{s+3}.
+\]
+Al invertir término a término,
+\(\boxed{y=2-e^{-3t}}\), \(t\ge0\).
+\cab{Ejercicios}
+\begin{enumerate}
+\item Calcule por definición \(\mathcal L\{e^{-3t}\}\) y su región de convergencia.
+\item Calcule \(\mathcal L\{2t^2-3\cos2t\}\) y \(\mathcal L\{t\sin4t\}\).
+\item Invierta \((3s+7)/[(s+1)(s+3)]\).
+\item Resuelva \(y''+9y=0,\ y(0)=2,y'(0)=3\) por Laplace.
+\end{enumerate}
+\cab{Soluciones}
+{\color{solucion}
+\textbf{1.} \(\lim_{b\to\infty}\int_0^b e^{-(s+3)t}\dd t=\lim_{b\to\infty}(1-e^{-(s+3)b})/(s+3)=\boxed{1/(s+3)}\), \(s>-3\).
+
+\textbf{2.} Por tabla y linealidad, \(4/s^3-3s/(s^2+4)\). Para la segunda, \(-F'(s)=-\frac{\dd}{\dd s}\frac4{s^2+16}=\boxed{8s/(s^2+16)^2}\), \(s>0\).
+
+\textbf{3.} \(A/(s+1)+B/(s+3)\), \(A+B=3,3A+B=7\); \(A=2,B=1\). \(\boxed{2e^{-t}+e^{-3t}}\).
+
+\textbf{4.} \((s^2+9)Y=2s+3\). Invirtiendo \(2s/(s^2+9)+3/(s^2+9)\), \(\boxed{y=2\cos3t+\sin3t}\).
+}
+\refmetodo{Referencia: Zill, §§ 7.1–7.2, 7.4.1, pp. 285–301, 315–316. Beamer aprobado C13.}
+\end{document}

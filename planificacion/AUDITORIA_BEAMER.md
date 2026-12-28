@@ -1,6 +1,6 @@
 # Checklist de auditoría docente de los Beamer
 
-**Estado:** clases 01, 02, 03, 04 y 07 aprobadas por el profesor para una clase real; las seis restantes fueron adecuadas al estándar pedagógico y visual acordado. Compilación exitosa no equivale a validación matemática.
+**Estado:** las 11 presentaciones (01–04, 07–10 y 13–15) están aprobadas explícitamente por el docente para uso en clase, con fecha 2026-12-28. Versión de contenido aprobada: `f73985d`. La aprobación global no equivale a una nueva comprobación independiente de cada casilla del checklist. Los apuntes mantienen su auditoría separada.
 
 **Cómo auditar:** abrir el PDF indicado y marcar cada criterio solo si se cumple. Registrar página/frame y corrección en observaciones. Clasificar hallazgos como crítico (error matemático, enunciado irresoluble o contenido obligatorio ausente), mayor (hipótesis incompleta, ejemplo o tiempo inadecuado) o menor (estilo/legibilidad). No aprobar mientras haya críticos o mayores abiertos. Registrar commit/versión auditada. En cada lista, marcar no aplicable en observaciones si corresponde.
 
@@ -8,17 +8,17 @@
 
 | Clase | PDF | Aprobación docente |
 |---|---|---|
-| 01 | [Introducción y variables separables](../material_compilado/presentaciones/c01.pdf) | Aprobada; ajustes de idioma por el docente |
+| 01 | [Introducción y variables separables](../material_compilado/presentaciones/c01.pdf) | Aprobada |
 | 02 | [Homogéneas, exactas y lineales](../material_compilado/presentaciones/c02.pdf) | Aprobada |
 | 03 | [Leibniz, Bernoulli y reducción de orden](../material_compilado/presentaciones/c03.pdf) | Aprobada |
 | 04 | [Reducción de orden y crecimiento](../material_compilado/presentaciones/c04.pdf) | Aprobada |
 | 07 | [EDO de orden superior y Wronskiano](../material_compilado/presentaciones/c07.pdf) | Aprobada |
-| 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Revisada; ajustes pedagógicos solicitados, pendiente de confirmación |
-| 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Revisada con definición y ejemplos de operadores; pendiente de aprobación |
-| 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Revisada; fórmulas explícitas, pendiente de confirmación |
-| 13 | [Transformada de Laplace, inversa y PVI](../material_compilado/presentaciones/c13.pdf) | Revisión favorable; nota sobre orden exponencial, pendiente de confirmación |
-| 14 | [Traslaciones, convolución e impulsos](../material_compilado/presentaciones/c14.pdf) | Redistribuida; pendiente de aprobación docente |
-| 15 | [Aplicaciones de Laplace y series de potencias](../material_compilado/presentaciones/c15.pdf) | Redistribuida; pendiente de aprobación docente |
+| 08 | [Abel y polinomio característico](../material_compilado/presentaciones/c08.pdf) | Aprobada |
+| 09 | [Coeficientes indeterminados y anuladores](../material_compilado/presentaciones/c09.pdf) | Aprobada |
+| 10 | [Variación de parámetros y resorte](../material_compilado/presentaciones/c10.pdf) | Aprobada |
+| 13 | [Transformada de Laplace, inversa y PVI](../material_compilado/presentaciones/c13.pdf) | Aprobada |
+| 14 | [Traslaciones, convolución e impulsos](../material_compilado/presentaciones/c14.pdf) | Aprobada |
+| 15 | [Aplicaciones de Laplace y series de potencias](../material_compilado/presentaciones/c15.pdf) | Aprobada |
 
 ## Clase 01 — Introducción y variables separables
 
@@ -140,7 +140,7 @@
 
 ### Observaciones
 
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
+- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Revisión preparatoria anterior a la aprobación final.
 - Commit / fecha: `175fefb`, 2026-12-15. Aprobada explícitamente por el docente.
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
@@ -173,9 +173,9 @@
 
 ### Observaciones
 
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
-- Revisión docente favorable del contenido restante; se explicita la definición de EDO lineal de orden superior y se escriben los coeficientes como funciones de x. Pendiente de confirmación final.
-- Segunda revisión docente: reducir existencia y unicidad a 13 minutos de teoría y un ejemplo breve; priorizar independencia por definición, memoria activa de W y cálculo de determinantes de orden 2 y 3. Pendiente de aprobación de la versión revisada.
+- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Revisión preparatoria anterior a la aprobación final.
+- Revisión docente favorable del contenido restante; se explicita la definición de EDO lineal de orden superior y se escriben los coeficientes como funciones de x. Confirmada en la aprobación global del 2026-12-28.
+- Segunda revisión docente: reducir existencia y unicidad a 13 minutos de teoría y un ejemplo breve; priorizar independencia por definición, memoria activa de W y cálculo de determinantes de orden 2 y 3. Versión revisada aprobada el 2026-12-28.
 - Commit / fecha: `ee9266e`, 2026-12-28. Versión revisada aprobada por el docente.
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
@@ -207,13 +207,13 @@
 
 ### Observaciones
 
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
-- Revisión docente favorable del contenido. Ajuste solicitado: recordar las fórmulas generales y hacer explícita la identificación de parámetros y la sustitución en los ejemplos y soluciones. Pendiente de confirmación de esta versión.
+- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Revisión preparatoria anterior a la aprobación final.
+- Revisión docente favorable del contenido. Ajuste solicitado: recordar las fórmulas generales y hacer explícita la identificación de parámetros y la sustitución en los ejemplos y soluciones. Versión aprobada el 2026-12-28.
 - [ ] Verificar que las aplicaciones recuperen la fórmula general antes de sustituir los datos particulares.
-- Commit / fecha:
+- Commit / fecha: `f73985d`, 2026-12-28 (aprobación global explícita del docente).
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 09 — Coeficientes indeterminados y anuladores
 
@@ -242,13 +242,13 @@
 
 ### Observaciones
 
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
-- Ajuste solicitado por el docente: incorporar definición de operador diferencial, ejemplos de escritura y aplicación antes del método de coeficientes indeterminados. Recuperar fórmulas generales antes de sustituir en ejemplos y soluciones. Pendiente de aprobación de la versión revisada.
+- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Revisión preparatoria anterior a la aprobación final.
+- Ajuste solicitado por el docente: incorporar definición de operador diferencial, ejemplos de escritura y aplicación antes del método de coeficientes indeterminados. Recuperar fórmulas generales antes de sustituir en ejemplos y soluciones. Versión revisada aprobada el 2026-12-28.
 - Ajuste adicional: tabla de referencia explícita g(x) frente a la forma esperada de y_p(x), con casos concretos, productos y regla de resonancia; se ubica antes del primer ejemplo de coeficientes indeterminados.
-- Commit / fecha:
+- Commit / fecha: `f73985d`, 2026-12-28 (aprobación global explícita del docente).
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 10 — Variación de parámetros y resorte
 
@@ -276,12 +276,12 @@
 
 ### Observaciones
 
-- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
-- Ajuste solicitado: recuperar explícitamente las fórmulas de W, u₁', u₂', y_p y y_h+y_p; en masa-resorte recuperar modelo, polinomio, frecuencia, amplitud, período y discriminante antes de sustituir. Sin cambios de contenidos ni tiempos. Pendiente de confirmación docente.
-- Commit / fecha:
+- Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Revisión preparatoria anterior a la aprobación final.
+- Ajuste solicitado: recuperar explícitamente las fórmulas de W, u₁', u₂', y_p y y_h+y_p; en masa-resorte recuperar modelo, polinomio, frecuencia, amplitud, período y discriminante antes de sustituir. Sin cambios de contenidos ni tiempos. Confirmada el 2026-12-28.
+- Commit / fecha: `f73985d`, 2026-12-28 (aprobación global explícita del docente).
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 13 — Transformada de Laplace, inversa y PVI
 
@@ -308,12 +308,12 @@
 
 ### Observaciones
 
-- Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
-- Revisión docente favorable del resto de la presentación. Ajuste solicitado: explicar intuitivamente que el orden exponencial significa estar acotada en valor absoluto por alguna exponencial para t suficientemente grande. Pendiente de confirmación final.
-- Commit / fecha:
+- Unidad ER3 compactada en tres sesiones según decisión docente; aprobada globalmente el 2026-12-28.
+- Revisión docente favorable del resto de la presentación. Ajuste solicitado: explicar intuitivamente que el orden exponencial significa estar acotada en valor absoluto por alguna exponencial para t suficientemente grande. Confirmada en la aprobación global del 2026-12-28.
+- Commit / fecha: `f73985d`, 2026-12-28 (aprobación global explícita del docente).
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 14 — Traslaciones, convolución e impulsos
 
@@ -340,13 +340,13 @@
 
 ### Observaciones
 
-- Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
-- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Se usa la barra de sustitución con flecha en ambos teoremas y sus aplicaciones. Pendiente de confirmación docente.
+- Unidad ER3 compactada en tres sesiones según decisión docente; aprobada globalmente el 2026-12-28.
+- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Se usa la barra de sustitución con flecha en ambos teoremas y sus aplicaciones. Confirmada el 2026-12-28.
 - Ajuste visual: dividir el ejemplo de impulso en dos diapositivas tras incorporar la barra de sustitución, sin eliminar pasos.
-- Commit / fecha:
+- Commit / fecha: `f73985d`, 2026-12-28 (aprobación global explícita del docente).
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 ## Clase 15 — Aplicaciones de Laplace y series de potencias
 
@@ -373,13 +373,13 @@
 
 ### Observaciones
 
-- Unidad ER3 compactada en tres sesiones según decisión docente; pendiente de aprobación individual.
-- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Se usa la barra de sustitución con flecha en ambos teoremas y sus aplicaciones. Pendiente de confirmación docente.
+- Unidad ER3 compactada en tres sesiones según decisión docente; aprobada globalmente el 2026-12-28.
+- Ajuste docente: hacer explícita en cada ejemplo y solución la función base, su inversa sin traslado, el parámetro a, la sustitución y la fórmula del teorema de traslación. Se agrega una diapositiva de continuación para mantener legibilidad. Se usa la barra de sustitución con flecha en ambos teoremas y sus aplicaciones. Confirmada el 2026-12-28.
 - Ajuste solicitado: portada de tema «Series de potencias», excluir estudio de extremos, ejemplo desarrollado del criterio del cociente y ejercicio de aula con solución separada. La convergencia en los extremos queda indeterminada, no se afirma divergencia. Mantener 30 minutos iniciales de Laplace y 10 de reserva.
-- Commit / fecha:
+- Commit / fecha: `f73985d`, 2026-12-28 (aprobación global explícita del docente).
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.
-- [ ] Aprobación docente.
+- [x] Aprobación docente.
 
 
 ## Apuntes en pocas palabras

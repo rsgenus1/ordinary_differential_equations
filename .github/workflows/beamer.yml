@@ -28,18 +28,18 @@ jobs:
         uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: beamer-auditoria
+          name: beamer-compilados
           path: |
             material_compilado/presentaciones/*.pdf
             .build/**/*.log
           if-no-files-found: warn
-      - name: Publicar PDFs de borrador
+      - name: Publicar PDFs compilados
         if: github.ref == 'refs/heads/main' && success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add material_compilado/presentaciones
           if ! git diff --cached --quiet; then
-            git commit -m "Compilar presentaciones Beamer para auditoría"
+            git commit -m "Compilar presentaciones Beamer"
             git push origin HEAD:main
           fi

@@ -1,0 +1,32 @@
+name: Precompilar clase 10 con fórmulas explícitas
+on:
+  push:
+    branches: [revision-c10-formulas]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar XeLaTeX y STIX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended texlive-fonts-extra lmodern poppler-utils
+      - name: Compilar y verificar clase 10
+        run: |
+          mkdir -p .build/c10
+          for pass in 1 2; do
+            xelatex -halt-on-error -file-line-error -interaction=nonstopmode -output-directory=.build/c10 -jobname=c10 clases/unidad_02/c10/presentacion.tex > ".build/c10/pass-$pass.txt" || { tail -80 ".build/c10/pass-$pass.txt"; exit 1; }
+          done
+          if grep -E 'Overfull|Missing character' .build/c10/c10.log; then exit 1; fi
+          cp .build/c10/c10.pdf material_compilado/presentaciones/c10.pdf
+          pdfinfo material_compilado/presentaciones/c10.pdf | grep Pages
+          pdffonts material_compilado/presentaciones/c10.pdf | grep -i stix
+      - name: Publicar PDF validado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones/c10.pdf
+          git commit -m "Precompilar clase 10 con fórmulas explícitas [skip ci]"
+          git push origin HEAD:revision-c10-formulas

@@ -244,6 +244,7 @@
 
 - Revisión preparatoria: motivación, procedimiento, ejemplos desarrollados, ejercicios y soluciones separados, marcas temporales y cierre. Sin aprobación docente aún.
 - Ajuste solicitado por el docente: incorporar definición de operador diferencial, ejemplos de escritura y aplicación antes del método de coeficientes indeterminados. Recuperar fórmulas generales antes de sustituir en ejemplos y soluciones. Pendiente de aprobación de la versión revisada.
+- Ajuste adicional: tabla de referencia explícita g(x) frente a la forma esperada de y_p(x), con casos concretos, productos y regla de resonancia; se ubica antes del primer ejemplo de coeficientes indeterminados.
 - Commit / fecha:
 - Páginas o frames / hallazgos / correcciones:
 - [ ] Correcciones críticas y mayores resueltas y verificadas en PDF recompilado.

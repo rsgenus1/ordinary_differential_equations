@@ -72,12 +72,55 @@ Así basta encontrar una particular y la familia general de la homogénea asocia
 \end{enumerate}\par\medskip La diferencia de dos particulares resuelve la homogénea. Por eso no necesitamos todas las particulares.
 \end{frame}
 
-\Actividad{46}{ejemplo}
+\Actividad{45}{tema}
+\begin{frame}{Motivación: coeficientes indeterminados}
+Si el término derecho es un polinomio, una exponencial o una combinación trigonométrica, sus derivadas permanecen en un conjunto de funciones del mismo tipo.
+\par\medskip
+Queremos elegir una expresión con coeficientes desconocidos que pueda producir el término derecho al derivarla y combinarla.
+\par\medskip
+Por ejemplo, aunque \(g=\cos x\), incluimos \(A\cos x+B\sin x\) porque la derivada del coseno introduce un seno.
+\end{frame}
+
+\Actividad{48}{tema}
+\begin{frame}{Forma de la particular según el término no homogéneo}
+Antes de corregir por resonancia, elegimos el ensayo de \(y_p(x)\) según \(g(x)\):
+\[
+{\small
+\renewcommand{\arraystretch}{1.15}
+\begin{array}{l|l}
+\boldsymbol{g(x)} & \textbf{Forma esperada de } \boldsymbol{y_p(x)}\\ \hline
+5 & A\\
+2x+3 & Ax+B\\
+x^2-4 & Ax^2+Bx+C\\
+p_m(x) & Q_m(x)\\
+ce^{ax} & Ae^{ax}\\
+e^{ax}p_m(x) & e^{ax}Q_m(x)\\
+c\cos bx+d\sin bx & A\cos bx+B\sin bx\\
+e^{2x}\sin 3x & e^{2x}(A\cos3x+B\sin3x)\\
+e^{ax}(p_m(x)\cos bx+q_m(x)\sin bx) &
+e^{ax}(Q_m(x)\cos bx+R_m(x)\sin bx)
+\end{array}}
+\]
+{\small \(Q_m,R_m\) son polinomios completos de grado a lo más \(m\), con coeficientes desconocidos. Para sumas, combinar ensayos; si hay resonancia, multiplicar el ensayo correspondiente por \(x^s\) (se verá a continuación).}
+\end{frame}
+
+\Actividad{51}{tema}
+\begin{frame}{Cómo determinar los coeficientes}
+\begin{enumerate}
+\item Identificar el tipo de \(g(x)\) y el polinomio característico.
+\item Elegir el ensayo completo de la tabla. Si coincide con soluciones homogéneas, corregirlo según la multiplicidad (lo estudiaremos a continuación).
+\item Derivar el ensayo y sustituirlo en la EDO original.
+\item Comparar los coeficientes de las funciones correspondientes y resolver el sistema.
+\item Concluir con \(y_p\); si se pide la general, agregar \(y_h\).
+\end{enumerate}
+\end{frame}
+
+\Actividad{54}{ejemplo}
 \begin{frame}{Ejemplo: término polinómico}
 \textbf{Objetivo.} Resolver \(y''+y=2x+3\).
 \par\medskip
 \textbf{Resolución.} La homogénea \(P(D)y=(D^2+1)y=0\) da \(y_h=C_1\cos x+C_2\sin x\).
-Ensayamos \(y_p=Ax+B\) porque el término derecho es lineal en \(x\). Entonces
+Según la tabla, \(g(x)=2x+3\) da \(y_p=Q_1(x)=Ax+B\). Como \(0\) no es raíz de \(P(r)=r^2+1\), no hay resonancia. Entonces
 \[
 P(D)y_p=y_p''+y_p=0+(Ax+B)=2x+3,
 \]
@@ -89,14 +132,14 @@ de donde \(A=2,\ B=3\).
 \]
 \end{frame}
 
-\Actividad{49}{ejercicio}
+\Actividad{57}{ejercicio}
 \begin{frame}{Ejercicio: solución general no homogénea}
 \E{Halle una particular de \(y''-y=4x\) y escriba la familia general.}
 \end{frame}
 
-\Actividad{55}{solucion}
+\Actividad{63}{solucion}
 \begin{frame}{Solución del ejercicio: solución general no homogénea}
-La homogénea tiene \(P(r)=r^2-1=(r-1)(r+1)\); luego \(y_h=C_1e^x+C_2e^{-x}\). Ensayamos \(y_p=Ax+B\):
+La homogénea tiene \(P(r)=r^2-1=(r-1)(r+1)\); luego \(y_h=C_1e^x+C_2e^{-x}\). Según la tabla, \(y_p=Q_1(x)=Ax+B\):
 \[
 P(D)y_p=y_p''-y_p=-(Ax+B)=4x.
 \]
@@ -104,41 +147,6 @@ Así \(A=-4,\ B=0\) y \(y_p=-4x\). Por tanto,
 \[
 \boxed{y=y_h+y_p=C_1e^x+C_2e^{-x}-4x.}
 \]
-\end{frame}
-
-\Actividad{57}{tema}
-\begin{frame}{Motivación: coeficientes indeterminados}
-Si el término derecho es un polinomio, una exponencial o una combinación trigonométrica, sus derivadas permanecen en un conjunto de funciones del mismo tipo.
-\par\medskip
-Queremos elegir una expresión con coeficientes desconocidos que pueda producir el término derecho al derivarla y combinarla.
-\par\medskip
-Por ejemplo, aunque \(g=\cos x\), incluimos \(A\cos x+B\sin x\) porque la derivada del coseno introduce un seno.
-\end{frame}
-
-\Actividad{60}{tema}
-\begin{frame}{Elegir el ensayo sin resonancia}
-\[
-\begin{array}{c|c}
-g(x)&\text{ensayo para }y_p\\ \hline
-p_m(x)&Q_m(x)\\
-e^{ax}p_m(x)&e^{ax}Q_m(x)\\
-e^{ax}\cos bx,\ e^{ax}\sin bx&e^{ax}(A\cos bx+B\sin bx)
-\end{array}
-\]
-\(p_m,Q_m\) son polinomios de grado a lo más \(m\); \(Q_m\) incluye todas las potencias hasta \(m\).
-\par\medskip
-Si el término trigonométrico lleva un polinomio de grado \(m\), use dos polinomios de grado a lo más \(m\) en lugar de \(A,B\). Para sumas, combine los ensayos.
-\end{frame}
-
-\Actividad{63}{tema}
-\begin{frame}{Cómo determinar los coeficientes}
-\begin{enumerate}
-\item Identificar el tipo de \(g(x)\) y el polinomio característico.
-\item Elegir el ensayo completo de la tabla. Si coincide con soluciones homogéneas, corregirlo según la multiplicidad (lo estudiaremos a continuación).
-\item Derivar el ensayo y sustituirlo en la EDO original.
-\item Comparar los coeficientes de las funciones correspondientes y resolver el sistema.
-\item Concluir con \(y_p\); si se pide la general, agregar \(y_h\).
-\end{enumerate}
 \end{frame}
 
 \Actividad{66}{ejemplo}

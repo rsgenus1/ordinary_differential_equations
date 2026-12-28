@@ -234,12 +234,12 @@ Los ejercicios propuestos son para casa. Los contenidos complementarios pueden o
 | 37 | Ejemplo: escribir y aplicar operadores |
 | 40 | Motivación: pasar de homogénea a no homogénea |
 | 43 | Cómo construir la solución general |
-| 46 | Ejemplo: término polinómico |
-| 49 | Ejercicio: solución general no homogénea |
-| 55 | Solución del ejercicio: solución general no homogénea |
-| 57 | Motivación: coeficientes indeterminados |
-| 60 | Elegir el ensayo sin resonancia |
-| 63 | Cómo determinar los coeficientes |
+| 45 | Motivación: coeficientes indeterminados |
+| 48 | Forma de la particular según el término no homogéneo |
+| 51 | Cómo determinar los coeficientes |
+| 54 | Ejemplo: término polinómico |
+| 57 | Ejercicio: solución general no homogénea |
+| 63 | Solución del ejercicio: solución general no homogénea |
 | 66 | Ejemplo: respuesta trigonométrica |
 | 70 | Ejercicio: coeficientes indeterminados |
 | 77 | Solución del ejercicio: coeficientes indeterminados |
@@ -253,7 +253,7 @@ Los ejercicios propuestos son para casa. Los contenidos complementarios pueden o
 | 110 | Limitaciones del método |
 | 110 | Referencia |
 
-Distribución: 0–30 control; 30–34 repaso; 34–40 definición y ejemplos de operadores diferenciales; 40–57 estructura de la solución no homogénea; 57–80 coeficientes indeterminados; 80–100 resonancia y anuladores; 100–110 cierre; 110–120 reserva. Los tiempos son orientativos. La notación de operadores se explica antes de utilizarla en el método.
+Distribución: 0–30 control; 30–34 repaso; 34–40 operadores diferenciales; 40–45 estructura de la solución; 45–54 motivación, tabla de ensayos y procedimiento; 54–80 ejemplos y ejercicios; 80–100 resonancia y anuladores; 100–110 cierre; 110–120 reserva. La tabla precede a la primera aplicación del método.
 
 ## Clase 10
 

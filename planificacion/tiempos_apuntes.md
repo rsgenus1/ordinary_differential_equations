@@ -373,6 +373,7 @@ Distribución: 0–30 control; 30–64 traslaciones y escalones; 64–84 convolu
 | 13 | Ejemplo: interpretar la respuesta |
 | 15 | Ejercicio: aplicación integradora de Laplace |
 | 24 | Solución del ejercicio: aplicación integradora de Laplace |
+| 27 | Solución del ejercicio: aplicar la traslación |
 | 30 | Motivación: resolver mediante series |
 | 33 | Portada de tema: Series de potencias |
 | 33 | Centro, radio e intervalo de convergencia |

@@ -1,0 +1,71 @@
+\input{plantillas/apuntes/base.tex}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Apuntes en pocas palabras - C14}}
+\begin{document}
+\encabezado{C14}{Traslaciones, convolución e impulsos}
+{\small\color{gris}\textsf{Material para estudiantes · Versión para revisión docente}}
+
+\cab{1. Primer teorema: traslación en \(s\)}
+Si \(F=\mathcal L\{f\}\),
+\[
+\boxed{\mathcal L\{e^{at}f(t)\}=F(s-a)},\qquad
+F(s-a)=\left.F(s)\right|_{s\to s-a}.
+\]
+Identificar la función base \(F(s)\) y \(a\); invertir \(F\) sin trasladar; multiplicar \(f(t)\) por \(e^{at}\).
+
+\cab{2. Segundo teorema: traslación en \(t\)}
+Para \(a>0\), \(H(t-a)=0\) si \(t<a\), y \(1\) si \(t\ge a\).
+\[
+\boxed{\mathcal L\{H(t-a)f(t-a)\}=e^{-as}F(s).}
+\]
+Separar \(e^{-as}F(s)\), calcular \(f=\mathcal L^{-1}\{F\}\), sustituir explícitamente \(f(t-a)=\left.f(t)\right|_{t\to t-a}\) y multiplicar por \(H(t-a)\).
+En particular, \(\mathcal L\{H(t-a)\}=e^{-as}/s\). No confundir los dos teoremas.
+
+\cab{3. Convolución}
+Para funciones continuas a trozos y de orden exponencial,
+\[
+\boxed{(f*g)(t)=\int_0^t f(u)g(t-u)\,\dd u},\qquad
+\mathcal L\{f*g\}=FG.
+\]
+Para invertir \(FG\), hallar las dos inversas, sustituir en la integral y calcularla.
+
+\cab{4. Impulsos}
+La delta de Dirac \(\delta(t-a)\), \(a>0\), representa un impulso unitario:
+\[
+\boxed{\mathcal L\{\delta(t-a)\}=e^{-as}}.
+\]
+Transformar el PVI, despejar \(Y=e^{-as}F\) cuando proceda, invertir \(F\) y trasladar en \(t\). Interpretar los saltos en sentido distribucional.
+
+\clearpage
+\encabezado{C14}{Aplicación y práctica}
+\cab{Ejemplo resuelto}
+Invierta \(G(s)=e^{-3s}/(s^2+4)\).
+\[
+a=3,\quad F(s)=\frac1{s^2+4},\quad
+f(t)=\mathcal L^{-1}\{F\}=\tfrac12\sin2t.
+\]
+\[
+f(t-3)=\left.\tfrac12\sin2t\right|_{t\to t-3}
+=\tfrac12\sin(2(t-3)).
+\]
+Por el segundo teorema,
+\(\boxed{\mathcal L^{-1}\{G\}=H(t-3)f(t-3)=\tfrac12H(t-3)\sin(2(t-3))}\).
+\cab{Ejercicios}
+\begin{enumerate}
+\item Invierta \(G(s)=(s-3)/[(s-3)^2+16]\).
+\item Calcule \(\mathcal L^{-1}\{1/[s(s+2)]\}\) por convolución.
+\item Resuelva \(y'+2y=\delta(t-4),\ y(0)=0\). Indique el salto.
+\end{enumerate}
+\cab{Soluciones}
+{\color{solucion}
+\textbf{1.} \(F(s)=s/(s^2+16)\), \(f(t)=\cos4t\).
+\(G(s)=\left.\frac{s}{s^2+16}\right|_{s\to s-3}\). Como \(a=3\), \(\mathcal L^{-1}\{G\}=e^{at}f(t)=\boxed{e^{3t}\cos4t}\).
+
+\textbf{2.} \(f=1,g=e^{-2t}\).
+\((f*g)(t)=\int_0^t1\cdot e^{-2(t-u)}\dd u=\boxed{(1-e^{-2t})/2}\).
+
+\textbf{3.} \((s+2)Y=e^{-4s}\), \(F=1/(s+2)\), \(f=e^{-2t}\).
+\(f(t-4)=\left.e^{-2t}\right|_{t\to t-4}=e^{-2(t-4)}\).
+\(\boxed{y=H(t-4)e^{-2(t-4)}}\). Salto \(1-0=1\).
+}
+\refmetodo{Referencia: Zill, §§ 7.3, 7.4.2, 7.5, pp. 302–314, 317–322, 328–331. Beamer aprobado C14.}
+\end{document}

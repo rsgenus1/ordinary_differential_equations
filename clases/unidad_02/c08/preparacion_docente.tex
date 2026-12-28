@@ -1,0 +1,74 @@
+\input{plantillas/apuntes/base.tex}
+\renewcommand{\NombreMaterial}{Preparación docente}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Preparación docente - C08}}
+\begin{document}
+\encabezado{C08}{Abel y polinomio característico}
+{\small\color{gris}\textsf{Uso del profesor · Versión para revisión}}
+
+\cab{Preguntas para conducir la clase}
+¿Por qué se exige \(y_1\ne0\) al aplicar Abel? Para dividir por \(y_1^2\) en el intervalo. ¿Por qué una raíz doble produce \(xe^{rx}\)? Se necesita una segunda función independiente. ¿Cuántas soluciones reales aporta un par complejo de multiplicidad dos? Cuatro.
+
+\cab{Ejercicios alternativos con solución}
+\textbf{1.} Use Abel en \(y''-6y'+9y=0\), \(y_1=e^{3x}\).
+\begin{solucion}
+\(p=-6,\ v'=e^{6x}/e^{6x}=1\); \(y_2=xe^{3x}\).
+\end{solucion}
+
+\textbf{2.} Para \(P(r)=r(r-2)^2\), determine la base.
+\begin{solucion}
+\(1,e^{2x},xe^{2x}\).
+\end{solucion}
+
+\textbf{3.} Resuelva \(y''-2y'+17y=0,\ y(0)=1,\ y'(0)=5\).
+\begin{solucion}
+\(r=1\pm4i\); \(A=1,\ A+4B=5\). \(y=e^x(\cos4x+\sin4x)\).
+\end{solucion}
+
+\cab{Errores frecuentes y decisiones de conducción}
+Olvidar normalizar para Abel; omitir la multiplicidad; escribir una sola función real para un par complejo; usar \(\alpha\) como frecuencia. Evitar pasar al método característico antes de terminar la segunda solución; pedir el polinomio y las raíces antes de escribir la base.
+Los ejercicios alternativos sustituyen o refuerzan actividades del Beamer según necesidad; no se agregan automáticamente al tiempo previsto.
+
+\refmetodo{Referencia: Zill, §§ 4.1.2, 4.2–4.3, pp. 121–126, 132–141. Beamer aprobado y guía original de la unidad.}
+
+\clearpage
+\encabezado{C08}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos}}
+Sesión de 120 minutos: 110 planificados y 10 de reserva. Los minutos indican el inicio previsto, no plazos rígidos.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto}&\textbf{Actividad}\\
+\midrule
+0 & Portada\\
+0 & Repaso y objetivos\\
+10 & Identidad de Abel: motivación\\
+14 & Identidad de Abel\\
+18 & Cómo obtener una segunda solución\\
+21 & Por qué la segunda solución funciona\\
+24 & Ejemplo: reducción mediante Abel\\
+28 & Ejercicio: identidad de Abel\\
+37 & Solución del ejercicio: identidad de Abel\\
+40 & Motivación: ecuaciones de coeficientes constantes\\
+44 & Polinomio característico y notación de operadores\\
+48 & Cómo resolver con raíces reales\\
+52 & Ejemplo: raíces reales distintas\\
+55 & Ejemplo: raíces reales repetidas\\
+58 & Ejercicio: raíces reales\\
+67 & Solución del ejercicio: raíces reales\\
+70 & Raíces complejas: obtener soluciones reales\\
+74 & Cómo construir una base con todas las raíces\\
+78 & Ejemplo: raíces complejas\\
+82 & Ejemplo: un PVI con raíces complejas\\
+87 & Ejercicio: raíces reales y complejas\\
+97 & Solución del ejercicio: raíces reales y complejas\\
+100 & Cierre\\
+110 & Ejercicio propuesto: polinomio característico\\
+110 & Referencia\\
+110--120 & Reserva de seguridad.\\
+\bottomrule
+\end{tabularx}
+}
+\end{document}

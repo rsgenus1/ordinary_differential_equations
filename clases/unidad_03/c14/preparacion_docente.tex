@@ -1,0 +1,72 @@
+\input{plantillas/apuntes/base.tex}
+\renewcommand{\NombreMaterial}{Preparación docente}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Preparación docente - C14}}
+\begin{document}
+\encabezado{C14}{Traslaciones, convolución e impulsos}
+{\small\color{gris}\textsf{Uso del profesor · Versión para revisión}}
+
+\cab{Preguntas para conducir la clase}
+¿Dónde ocurre la traslación? \(F(s-a)\) introduce \(e^{at}\); \(e^{-as}F(s)\) retrasa la función. ¿Por qué no basta Heaviside? También debe cambiar el argumento. ¿Por qué la delta no es una función ordinaria? Es una distribución que modela masa puntual.
+\cab{Ejercicios alternativos con solución}
+\textbf{1.} Invierta \(1/[(s+2)^2+25]\).
+\begin{solucion}
+\(F=1/(s^2+25), f=\sin5t/5\), \(G=\left.F\right|_{s\to s+2}\), \(a=-2\). Inversa \(e^{-2t}\sin5t/5\).
+\end{solucion}
+
+\textbf{2.} Transforme una entrada de valor 5 en \(2\le t<6\), cero fuera.
+\begin{solucion}
+\(5[H(t-2)-H(t-6)]\); \(5(e^{-2s}-e^{-6s})/s\).
+\end{solucion}
+
+\textbf{3.} Resuelva \(y''+9y=\delta(t-2),\,y(0)=y'(0)=0\).
+\begin{solucion}
+\(Y=e^{-2s}/(s^2+9)\), \(f=\sin3t/3\); \(f(t-2)=\left.\sin3t/3\right|_{t\to t-2}\). \(y=H(t-2)\sin(3(t-2))/3\), salto de velocidad 1.
+\end{solucion}
+\cab{Errores frecuentes y decisiones de conducción}
+Trasladar solo parte de la expresión; confundir el signo del desplazamiento; olvidar Heaviside; multiplicar las funciones en vez de convolucionar. Escribir siempre la barra de sustitución y el paso intermedio antes de combinar. Control al inicio.
+Los ejercicios alternativos sustituyen o refuerzan actividades del Beamer según necesidad; no se agregan automáticamente al tiempo previsto.
+
+\refmetodo{Referencia: Zill, §§ 7.3, 7.4.2, 7.5, pp. 302–314, 317–322, 328–331. Beamer aprobado y guía original de la unidad.}
+\clearpage
+\encabezado{C14}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos}}
+Sesión de 120 minutos: 110 planificados y 10 de reserva. Los minutos indican el inicio previsto, no plazos rígidos.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto}&\textbf{Actividad}\\
+\midrule
+0 & Control 3 (instrumento independiente)\\
+30 & Portada\\
+30 & Repaso y objetivos\\
+34 & Primer teorema de traslación: motivación\\
+38 & Ejemplo: traslación en s\\
+41 & Heaviside: encender una entrada\\
+45 & Segundo teorema de traslación\\
+48 & Cómo invertir una transformada con retardo\\
+51 & Ejemplo: traslación en t\\
+54 & Ejercicio: escalones y traslaciones\\
+61 & Solución del ejercicio: escalones y traslaciones\\
+62 & Solución del ejercicio: traslación en s\\
+64 & Motivación y definición de convolución\\
+68 & Cómo invertir un producto mediante convolución\\
+71 & Ejemplo: producto de transformadas\\
+74 & Ejercicio: convolución\\
+81 & Solución del ejercicio: convolución\\
+84 & Motivación: una entrada impulsiva\\
+88 & Cómo resolver PVI con entradas escalón o impulso\\
+91 & Ejemplo: impulso en segundo orden\\
+93 & Ejemplo: recuperar la respuesta al impulso\\
+95 & Ejercicio: impulsos\\
+102 & Solución del ejercicio: impulsos\\
+105 & Cierre\\
+110 & Ejercicio propuesto: traslaciones y convolución\\
+110 & Referencia\\
+110--120 & Reserva de seguridad.\\
+\bottomrule
+\end{tabularx}
+}
+\end{document}

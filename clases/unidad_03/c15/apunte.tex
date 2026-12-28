@@ -1,0 +1,71 @@
+\input{plantillas/apuntes/base.tex}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Apuntes en pocas palabras - C15}}
+\begin{document}
+\encabezado{C15}{Aplicaciones de Laplace y series de potencias}
+{\small\color{gris}\textsf{Material para estudiantes · Versión para revisión docente}}
+
+\cab{1. PVI con entradas que se activan y desactivan}
+Transformar la EDO e introducir condiciones iniciales. Separar cada retardo \(Y=\sum_j e^{-a_js}F_j(s)\) (con signos o constantes correspondientes).
+Primero obtener \(f_j=\mathcal L^{-1}\{F_j\}\), después
+\[
+f_j(t-a_j)=\left.f_j(t)\right|_{t\to t-a_j},\qquad
+y=\sum_j H(t-a_j)f_j(t-a_j).
+\]
+No omitir la sustitución antes de multiplicar por Heaviside.
+
+\cab{2. Series de potencias: radio e intervalo abierto}
+Una serie centrada en \(a\) es \(\sum_{n=0}^\infty c_n(x-a)^n\).
+Sea \(u_n=c_n(x-a)^n\). Si procede, para \(x\ne a\),
+\[
+L(x)=\lim_{n\to\infty}\left|\frac{u_{n+1}}{u_n}\right|
+=|x-a|\lim_{n\to\infty}\left|\frac{c_{n+1}}{c_n}\right|.
+\]
+Resolver \(L(x)<1\) para obtener \(|x-a|<R\) e intervalo abierto \((a-R,a+R)\). Si \(R=0\), solo converge en \(a\); si \(R=\infty\), en \(\R\). No estudiaremos los extremos.
+
+\cab{3. Derivación y recurrencia}
+Dentro del intervalo abierto,
+\[
+y=\sum_{n\ge0}a_n(x-a)^n,\quad
+y'=\sum_{n\ge1}na_n(x-a)^{n-1},
+\]
+\[
+y''=\sum_{n\ge0}(n+2)(n+1)a_{n+2}(x-a)^n.
+\]
+Un punto \(a\) es ordinario si los coeficientes normalizados son analíticos cerca de \(a\). Elegir ese centro, proponer la serie, derivar, sustituir, alinear índices, igualar coeficientes a cero y obtener una recurrencia. Para un PVI, \(a_0=y(a),a_1=y'(a)\).
+
+\clearpage
+\encabezado{C15}{Aplicación y práctica}
+\cab{Ejemplo resuelto}
+Halle radio e intervalo abierto de \(\sum_{n=1}^\infty (x+2)^n/(n5^n)\). Centro \(a=-2\); para \(x\ne-2\),
+\[
+L(x)=\lim_{n\to\infty}\left|\frac{u_{n+1}}{u_n}\right|
+=\lim_{n\to\infty}\frac{n}{n+1}\frac{|x+2|}{5}
+=\frac{|x+2|}{5}.
+\]
+\(L<1\iff |x+2|<5\). Así \(R=5,\ \boxed{I_{\rm abierto}=(-7,3)}\), sin estudiar extremos.
+\cab{Ejercicios}
+\begin{enumerate}
+\item Resuelva \(y'+3y=H(t-2)-H(t-4),\ y(0)=0\), por Laplace.
+\item Halle centro, radio e intervalo abierto de \(\sum_{n=1}^\infty n(x-3)^n/6^n\).
+\item Resuelva por series \(y''+y=0,\ y(0)=0,y'(0)=1\); obtenga recurrencia y tres términos no nulos.
+\end{enumerate}
+\cab{Soluciones}
+{\color{solucion}
+\textbf{1.} \(Y=(e^{-2s}-e^{-4s})F,\ F=1/[s(s+3)]\). \(f=(1-e^{-3t})/3\).
+\[
+\begin{aligned}
+f(t-2)&=\left.f(t)\right|_{t\to t-2}=(1-e^{-3(t-2)})/3,\\
+f(t-4)&=\left.f(t)\right|_{t\to t-4}=(1-e^{-3(t-4)})/3.
+\end{aligned}
+\]
+\(\boxed{y=H(t-2)f(t-2)-H(t-4)f(t-4)}\).
+
+\textbf{2.} \(L=\lim (n+1)|x-3|/(6n)=|x-3|/6\). \(L<1\) da \(\boxed{a=3,R=6,I_{\rm abierto}=(-3,9)}\).
+
+\textbf{3.} Al sustituir, \(\sum_{n\ge0}[(n+2)(n+1)a_{n+2}+a_n]x^n=0\).
+\(a_{n+2}=-a_n/[(n+2)(n+1)]\).
+\(a_0=0,a_1=1\); \(a_3=-1/6,a_5=1/120\).
+\(\boxed{y=x-x^3/6+x^5/120+\cdots=\sin x}\), converge en \(\R\).
+}
+\refmetodo{Referencia: Zill, §§ 7.2–7.5; §§ 6.1–6.2, pp. 241–255. Beamer aprobado C15.}
+\end{document}

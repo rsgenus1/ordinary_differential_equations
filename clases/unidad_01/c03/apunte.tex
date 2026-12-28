@@ -1,0 +1,67 @@
+\input{plantillas/apuntes/base.tex}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Apuntes en pocas palabras - C03}}
+\begin{document}
+\encabezado{C03}{Leibniz, Bernoulli y reducción de orden}
+{\small\color{gris}\textsf{Material para estudiantes · Versión para revisión docente}}
+
+\cab{1. Fórmula de Leibniz}
+Normalizar \(y'+p(x)y=q(x)\), con \(p,q\) continuas en el intervalo. El factor integrante \(\mu=e^{\int p(x)\dd x}\) convierte el lado izquierdo en \((\mu y)'\).
+\[
+\boxed{y=e^{-\int p(x)\dd x}
+\left(\int e^{\int p(x)\dd x}q(x)\,\dd x+C\right).}
+\]
+Identificar \(p,q\); calcular \(\int p(x)\dd x\) sin agregar constante; sustituir, integrar y despejar. Si hay PVI, determinar \(C\).
+
+\cab{2. Ecuación de Bernoulli}
+Es de la forma \(y'+p(x)y=q(x)y^n,\ n\ne0,1\). Considerar \(y=0\) si la ecuación original está definida allí y la admite.
+En una rama no nula donde las potencias estén definidas,
+\[
+u=y^{1-n},\qquad u'=(1-n)y^{-n}y'.
+\]
+Dividiendo por \(y^n\) y multiplicando por \(1-n\), obtenemos
+\[
+\boxed{u'+(1-n)p(x)u=(1-n)q(x).}
+\]
+Resolver esta lineal mediante Leibniz; recuperar \(y\) usando \(u=y^{1-n}\), las ramas y los casos excluidos.
+
+\cab{3. Reducción de orden si no aparece \(y\)}
+Si \(y''=F(x,y')\), sustituir
+\[
+u=y',\qquad u'=y'',\qquad u'=F(x,u).
+\]
+Resolver la EDO de primer orden para \(u\) y recuperar
+\[
+\boxed{y=\int u(x)\,\dd x+C_2.}
+\]
+Con dos datos iniciales, usar \(u(x_0)=y'(x_0)\) para fijar una constante y \(y(x_0)=y_0\) para la otra. No aplicar esta sustitución como método general cuando aparece \(y\).
+
+\clearpage
+\encabezado{C03}{Aplicación y práctica}
+\cab{Ejemplo resuelto}
+Resolver \(y'+2y=2xy^2\). Es Bernoulli con \(p=2,q=2x,n=2\). \(y=0\) es solución. Para \(y\ne0\), \(u=y^{1-n}=1/y\):
+\[
+u'+(1-n)pu=(1-n)q\ \Longrightarrow\ u'-2u=-2x.
+\]
+Por Leibniz,
+\[
+u=e^{2x}\left(\int -2xe^{-2x}\,\dd x+C\right)
+=x+\tfrac12+Ce^{2x}.
+\]
+Así \(y=0\) o \(\boxed{y=1/(x+1/2+Ce^{2x})}\) en intervalos donde el denominador no se anule.
+\cab{Ejercicios}
+\begin{enumerate}
+\item Resuelva \(xy'+3y=x^2\), \(x>0\), mediante Leibniz.
+\item Resuelva \(y'+y=2/y,\ y(0)=2\) por Bernoulli.
+\item Resuelva \(y''=5y',\ y(0)=1,\ y'(0)=5\) usando \(u=y'\).
+\end{enumerate}
+\cab{Soluciones}
+{\color{solucion}
+\textbf{1.} \(p=3/x,q=x\). \(y=x^{-3}(\int x^4\dd x+C)=\boxed{x^2/5+C/x^3}\).
+
+\textbf{2.} \(n=-1,u=y^2\), \(u'+2u=4\). Por Leibniz, \(u=2+Ce^{-2x}\). \(u(0)=4\) da \(C=2\); \(\boxed{y=\sqrt{2+2e^{-2x}}}\) en \(\R\), rama positiva.
+
+\textbf{3.} \(u'=5u,\ u(0)=5\), luego \(u=5e^{5x}\). \(y=e^{5x}+C_2\), \(C_2=0\); \(\boxed{y=e^{5x}}\) en \(\R\).
+}
+
+\refmetodo{Referencia: Zill, §§ 2.3, 2.5, 4.10, pp. 56–64, 73–76, 188–192. Beamer aprobado C03.}
+\end{document}

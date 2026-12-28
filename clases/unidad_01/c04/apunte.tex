@@ -1,0 +1,70 @@
+\input{plantillas/apuntes/base.tex}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Apuntes en pocas palabras - C04}}
+\begin{document}
+\encabezado{C04}{Reducción de orden y crecimiento}
+{\small\color{gris}\textsf{Material para estudiantes · Versión para revisión docente}}
+
+\cab{1. Reducción de orden}
+Cuando no aparece la variable dependiente \(y\), la forma \(y''=F(x,y')\) permite usar
+\[
+\boxed{u=y',\qquad u'=F(x,u).}
+\]
+La ecuación para \(u\) puede ser separable o lineal. Resolverla con el método correspondiente; conservar las soluciones excluidas al dividir.
+Luego \(y=\int u(x)\dd x+C_2\). Si hay datos iniciales, primero usar \(u(x_0)=y'(x_0)\) y después \(y(x_0)=y_0\).
+
+\cab{2. Modelo de tasa relativa constante}
+Si la tasa de variación es proporcional a la cantidad \(P(t)>0\),
+\[
+P'=kP,\quad P(0)=P_0,\qquad
+\boxed{P(t)=P_0e^{kt}.}
+\]
+\(k>0\) indica crecimiento y \(k<0\), decrecimiento. El modelo supone que \(k\) permanece constante. Medir \(t\) en una unidad fija.
+
+\cab{3. Cómo determinar el modelo}
+\begin{enumerate}
+\item Identificar \(P_0\) y otra medición \(P(t_1)>0\), con \(t_1>0\).
+\item Despejar \(k\) de \(P(t_1)=P_0e^{kt_1}\):
+\[
+\boxed{k=\frac{\ln(P(t_1)/P_0)}{t_1}.}
+\]
+\item Sustituir en \(P(t)=P_0e^{kt}\) y responder con unidades.
+\end{enumerate}
+Si se conocen dos mediciones en instantes \(t_1,t_2\), el mismo razonamiento aplicado al intervalo de tiempo da \(k=\ln(P(t_2)/P(t_1))/(t_2-t_1)\).
+
+\cab{4. Tiempo de duplicación y vida media}
+\[
+T_{\rm dup}=\frac{\ln 2}{k}\ (k>0),\qquad
+T_{1/2}=-\frac{\ln 2}{k}\ (k<0).
+\]
+Tras \(n\) vidas medias queda \(P_0/2^n\). Una predicción de población puede no ser entera: se trata de un modelo continuo.
+
+\clearpage
+\encabezado{C04}{Aplicación y práctica}
+\cab{Ejemplo resuelto}
+Resolver \(y''+3y'=6,\ y(0)=y'(0)=0\).
+Con \(u=y'\), \(u'=y''\), resulta \(u'+3u=6\). Por Leibniz,
+\[
+u=e^{-3x}\left(\int6e^{3x}\dd x+C_1\right)=2+C_1e^{-3x}.
+\]
+Como \(u(0)=0\), \(C_1=-2\). Recuperamos
+\[
+y=\int u\,\dd x=2x+\tfrac23e^{-3x}+C_2.
+\]
+\(y(0)=0\) da \(C_2=-2/3\). Así \(\boxed{y=2x+\tfrac23(e^{-3x}-1)}\).
+\cab{Ejercicios}
+\begin{enumerate}
+\item Resuelva \(y''=3y'/x,\ y(1)=2,\ y'(1)=4\), \(x>0\).
+\item Una población pasa de 300 a 600 unidades en 3 h. Determine \(k\), \(P(9)\) y el tiempo de duplicación.
+\item Una muestra de 96 g tiene vida media de 5 h. Halle \(k\) y la masa a las 15 h.
+\end{enumerate}
+\cab{Soluciones}
+{\color{solucion}
+\textbf{1.} \(u'=3u/x\) da \(u=C_1x^3\); \(u(1)=4\). \(y=x^4+C_2\), \(C_2=1\); \(\boxed{y=x^4+1}\).
+
+\textbf{2.} \(k=\ln(600/300)/3=\ln2/3\ {\rm h}^{-1}\); \(P(t)=300\,2^{t/3}\). \(P(9)=2400\), \(T_{\rm dup}=3\) h.
+
+\textbf{3.} \(k=-\ln2/5\ {\rm h}^{-1}\); \(P(15)=96e^{15k}=96/2^3=\boxed{12\ {\rm g}}\).
+}
+
+\refmetodo{Referencia: Zill, §§ 4.10 y 3.1, pp. 188–192 y 85–95. Beamer aprobado C04.}
+\end{document}

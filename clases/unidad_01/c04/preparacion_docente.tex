@@ -1,0 +1,74 @@
+\input{plantillas/apuntes/base.tex}
+\renewcommand{\NombreMaterial}{Preparación docente}
+\hypersetup{pdftitle={Ecuaciones diferenciales - Preparación docente - C04}}
+\begin{document}
+\encabezado{C04}{Reducción de orden y crecimiento}
+{\small\color{gris}\textsf{Uso del profesor · Versión para revisión}}
+
+\cab{Preguntas para conducir la clase}
+¿Por qué hay dos constantes después de reducir? Una proviene de \(u\) y otra de integrar \(y'=u\). ¿Qué significa tasa relativa? \(P'/P=k\), no una tasa absoluta fija. ¿Por qué la vida media no depende de \(P_0\)? La razón \(P(t)/P_0\) depende solo del tiempo.
+
+\cab{Ejercicios alternativos con solución}
+\textbf{1.} Resuelva \(y''-2y'=4,\ y(0)=0,\ y'(0)=2\).
+\begin{solucion}
+\(u'-2u=4\), \(u=-2+4e^{2x}\); \(y=-2x+2e^{2x}-2\).
+\end{solucion}
+
+\textbf{2.} Una población es 200 a las 2 h y 800 a las 6 h. Halle \(P_0\).
+\begin{solucion}
+\(k=\ln4/4=\ln2/2\), \(P_0=200e^{-2k}=100\).
+\end{solucion}
+
+\textbf{3.} Una cantidad conserva un cuarto de su masa tras 12 días. Halle la vida media.
+\begin{solucion}
+\(k=\ln(1/4)/12=-\ln2/6\); \(T_{1/2}=6\) días.
+\end{solucion}
+
+\cab{Errores frecuentes y decisiones de conducción}
+Confundir \(u(x_0)\) con \(y(x_0)\); dividir por \(u\) sin considerar cero; dar una tasa positiva en un decrecimiento; mezclar unidades. No incorporar enfriamiento de Newton ni mezclas de la guía original, ni reducción por ausencia de la variable independiente.
+Los ejercicios alternativos sustituyen o refuerzan actividades del Beamer según necesidad; no se agregan automáticamente al tiempo previsto.
+
+\refmetodo{Referencia: Zill, §§ 4.10 y 3.1, pp. 188–192 y 85–95. Beamer aprobado y guía original de la unidad.}
+
+\clearpage
+\encabezado{C04}{Planificación docente}
+{\small\color{gris}\textsf{Uso del profesor · No proyectar los tiempos}}
+Sesión de 120 minutos: 110 planificados y 10 de reserva. Los minutos indican el inicio previsto, no plazos rígidos.
+
+{\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}rX@{}}
+\toprule
+\textbf{Minuto}&\textbf{Actividad}\\
+\midrule
+0 & Portada\\
+0 & Repaso y objetivos\\
+10 & Reducir el orden cuando no aparece la función\\
+13 & Cómo resolver cuando no aparece la variable dependiente\\
+17 & Ejemplo: reducción a una ecuación separable\\
+21 & Ejemplo: resolver el PVI\\
+25 & Ejercicio: ausencia de la variable dependiente\\
+35 & Solución del ejercicio: ausencia de la variable dependiente\\
+37 & Ejemplo: reducción a una ecuación lineal\\
+42 & Ejercicio: reducción y ecuación lineal\\
+48 & Solución del ejercicio: reducción y ecuación lineal\\
+50 & Modelar crecimiento y decrecimiento\\
+54 & Cómo usar el modelo exponencial\\
+59 & Comparación gráfica: crecimiento y decrecimiento\\
+64 & Ejemplo: predicción de una población\\
+68 & Ejercicio: crecimiento exponencial\\
+75 & Solución del ejercicio: crecimiento exponencial\\
+78 & Decrecimiento exponencial y vida media\\
+82 & Ejemplo: interpretar una vida media\\
+87 & Ejercicio: crecimiento y decrecimiento\\
+97 & Solución del ejercicio: crecimiento y decrecimiento\\
+100 & Cierre\\
+110 & Ejercicio propuesto: reducción y modelación\\
+110 & Ejemplo: una solución no elemental\\
+110 & Referencia\\
+110--120 & Reserva de seguridad.\\
+\bottomrule
+\end{tabularx}
+}
+\end{document}

@@ -1,12 +1,12 @@
 # Ecuaciones Diferenciales
 
-Curso para ingeniería: 17 sesiones regulares, 11 presentaciones Beamer, tres talleres y tres evaluaciones regulares. Material **en revisión docente**: presentaciones 01, 02, 03, 04 y 07 aprobadas para uso en clase; las restantes adaptadas al estándar acordado y pendientes de revisión docente individual.
+Curso para ingeniería: 17 sesiones regulares, 11 presentaciones Beamer, tres talleres y tres evaluaciones regulares. **Las 11 presentaciones Beamer están aprobadas por el docente para uso en clase (28 de diciembre de 2026).** La aprobación corresponde a las presentaciones; los apuntes, guías y evaluaciones tienen un proceso de revisión independiente.
 
 ## Presentaciones
 
 La ER3 se prepara en las clases 13–15; la semana 16 es taller, sin contenido nuevo.
 
-Los PDF se generan con `bash scripts/compilar.sh` desde la raíz. La compilación automatizada, si está habilitada, guarda los PDF como artefactos y publica los resultados en `material_compilado/presentaciones/`. Los enlaces PDF pueden no existir hasta completar la compilación.
+Los PDF se generan con `bash scripts/compilar.sh` desde la raíz. La compilación automatizada, si está habilitada, guarda los PDF como artefactos y publica los resultados en `material_compilado/presentaciones/`. Los PDF de las once presentaciones aprobadas están disponibles en el repositorio.
 
 | Clase | Tema | Fuente | PDF |
 |---|---|---|---|

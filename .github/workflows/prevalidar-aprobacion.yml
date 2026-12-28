@@ -1,0 +1,45 @@
+name: Precompilar todas las presentaciones aprobadas
+on:
+  push:
+    branches: [revision-beamer-aprobacion-final]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Instalar XeLaTeX y STIX
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-lang-spanish texlive-fonts-recommended texlive-fonts-extra lmodern poppler-utils
+      - name: Compilar y verificar las once presentaciones
+        run: |
+          bash scripts/compilar.sh
+          for n in 01 02 03 04 07 08 09 10 13 14 15; do
+            pdf="material_compilado/presentaciones/c$n.pdf"
+            test -s "$pdf"
+            pages=$(pdfinfo "$pdf" | awk '/^Pages:/ {print $2}')
+            before=$(git show f73985dbf1eb7a40a59639f9fe3745136fdc9d9c:"$pdf" > "/tmp/old-c$n.pdf"; pdfinfo "/tmp/old-c$n.pdf" | awk '/^Pages:/ {print $2}')
+            test "$pages" = "$before"
+            if grep -E 'Overfull|Missing character' ".build/c$n/c$n.log"; then exit 1; fi
+            for page in 1 "$pages"; do
+              pdftotext -f "$page" -l "$page" "$pdf" - | grep -F 'Versión aprobada por el docente'
+            done
+            pdffonts "$pdf" | grep -i stix
+            echo "Validada: c$n ($pages paginas)"
+            if [ "$pages" -gt 2 ]; then
+              pdftotext -f 2 -l "$((pages-1))" "/tmp/old-c$n.pdf" "/tmp/old-c$n.txt"
+              pdftotext -f 2 -l "$((pages-1))" "$pdf" "/tmp/new-c$n.txt"
+              diff -u "/tmp/old-c$n.txt" "/tmp/new-c$n.txt"
+            fi
+          done
+      - name: Publicar PDF validados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add material_compilado/presentaciones/*.pdf
+          git commit -m "Compilar las once presentaciones aprobadas [skip ci]"
+          git push origin HEAD:revision-beamer-aprobacion-final

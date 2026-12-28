@@ -24,13 +24,21 @@ Los PDF se generan con `bash scripts/compilar.sh` desde la raíz. La compilació
 
 Talleres: 5, 11, 16. Evaluaciones regulares: 6, 12, 17. Semana 19: examen de repetición según cronograma. Controles: 3, 9, 14.
 
-## Apuntes en pocas palabras (uso docente)
+## Apuntes en pocas palabras (estudiantes)
 
 | Clase | Tema | Fuente | PDF | Estado |
 |---|---|---|---|---|
 | 01 | Introducción y variables separables | [TeX](clases/unidad_01/c01/apunte.tex) | [PDF](material_compilado/apuntes/c01.pdf) | Pendiente de revisión docente |
 
-Compilar los apuntes disponibles con `bash scripts/compilar_apuntes.sh` desde la raíz. Los tiempos de enseñanza se incluyen en estos apuntes, no en las diapositivas estudiantiles.
+Material breve de consulta y práctica: conceptos, procedimiento, ejemplo resuelto, ejercicios y soluciones en gris. Sin instrucciones ni tiempos internos de enseñanza.
+
+## Preparación docente (uso del profesor)
+
+| Clase | Tema | Fuente | PDF | Estado |
+|---|---|---|---|---|
+| 01 | Introducción y variables separables | [TeX](clases/unidad_01/c01/preparacion_docente.tex) | [PDF](material_compilado/preparacion_docente/c01.pdf) | Pendiente de revisión docente |
+
+Se conserva el material docente anterior con preguntas de conducción, ejercicios alternativos, errores frecuentes y planificación temporal. Compilar ambos tipos de documentos con `bash scripts/compilar_apuntes.sh` desde la raíz.
 
 ## Auditoría y desarrollo
 
